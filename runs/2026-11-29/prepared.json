@@ -1,0 +1,81 @@
+{
+  "date": "2026-11-29",
+  "started_at": "2026-11-29T03:10:20+09:00",
+  "local_validated_before": "2026-11-29T03:18:10+09:00",
+  "remote_verified_at": "2026-11-29T03:18:10+09:00",
+  "prepared_complete": false,
+  "delivery_ready": true,
+  "delivered": false,
+  "goal": 3,
+  "completed": 2,
+  "counts": {
+    "bronze": 95,
+    "silver": 0,
+    "gold": 0
+  },
+  "original_verified_total": 28,
+  "original_verified_new": 2,
+  "bronze_commit": "036fce0cb1ce9fe8e59058e944cca477d7fcc209",
+  "previous_head": "adc4c499c00afcea306da073d7f803df1ec83f62",
+  "templates": [
+    {
+      "firm": "Bain",
+      "path": "bronze/2026-11-29/bain_healthcare_digital_benchmark_fig4",
+      "payload_sha256": "98a38fd67e9e39fd78c93c9e4d832e9db57ddf16ce896ae13e084afc298205a0",
+      "source_url": "https://www.bain.com/insights/in-us-healthcare-consumer-loyalty-is-up-for-grabs-us-front-line-of-healthcare-2026/",
+      "published_date": "2026-11-16",
+      "figure_ref": "Figure 4",
+      "validation_status": "verified",
+      "fidelity_score": 4.71
+    },
+    {
+      "firm": "BCG",
+      "path": "bronze/2026-11-29/bcg_western_europe_jobs_waterfall_ex5",
+      "payload_sha256": "360e0132c105083eeb80cfec1134ba815312ab0d62d3a5c333defa4eb16a452c",
+      "source_url": "https://www.bcg.com/publications/2026/ai-automation-reshape-manufacturing",
+      "published_date": "2026-11-23",
+      "figure_ref": "Exhibit 5",
+      "validation_status": "verified",
+      "fidelity_score": 4.57
+    }
+  ],
+  "excluded": [
+    {
+      "firm": "McKinsey",
+      "reason": "7일→30일 후보: 최근 SVGZ 원본 접근 제한, Investing PDF 스크린샷 크기 제한과 원글 발행일 범위 밖, risk PDF 정량 그림 기존 중복 및 운영모형 개념도, 기존 banking PDF 전 정량 그림 중복. 적격 신규 원본을 확보하지 못해 제외."
+    }
+  ],
+  "validation": {
+    "local_tests_passed": 5,
+    "local_tests_total": 5,
+    "local_png_count": 4,
+    "dpi": 200,
+    "visual_inspection": true,
+    "render_iterations_per_chart": 2,
+    "manifest_files_verified": 14,
+    "manifest_payloads_verified": 2,
+    "remote_files_git_blob_sha_identical": 16,
+    "remote_manifest_contents_identical": 2,
+    "remote_catalog_rows": 95,
+    "remote_catalog_jsonl_match": true,
+    "medallion_ingest_catalog": "Executed eight source-identical functions (SHA256 matched current repository) in isolated root, then merged script-generated entries preserving previous 93 rows. Full repository local clone unavailable due to network restrictions.",
+    "full_repo_ci_local": false,
+    "actions": {
+      "id": 46175066211,
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/UnemployedUncle/McKinseyGraphTemplates/actions/runs/46175066211"
+    }
+  },
+  "package": {
+    "filename": "Consulting_Graph_Template_2026-11-29_PREPARED.zip",
+    "sha256": "db76c606171ec26ce0835c1deb6b301c42c5bedc611814c5e8617fee0208484a",
+    "file_count": 24,
+    "bytes": 841071,
+    "persistent_copy": "user library /consulting-graph-template",
+    "persistent_copy_confirmed": true
+  },
+  "human_review": "pending",
+  "training_eligible": false,
+  "notes": "Two verified templates available for delivery; target incomplete. No duplicate research, approval, promotion or training."
+}
