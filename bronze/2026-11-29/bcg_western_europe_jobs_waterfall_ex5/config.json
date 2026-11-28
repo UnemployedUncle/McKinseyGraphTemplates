@@ -1,0 +1,108 @@
+{
+  "THEME": {
+    "source": {
+      "figsize": [
+        14,
+        9.9
+      ],
+      "margins": {
+        "left": 0.015,
+        "right": 0.985,
+        "bottom": 0.23,
+        "top": 0.81
+      },
+      "colors": {
+        "total": "#d9d4c7",
+        "gain": "#53d48c",
+        "loss": "#f5a66d",
+        "panel": "#eeeeee",
+        "connector": "#d0d0c8",
+        "text": "#23372f"
+      },
+      "font_size": 11,
+      "tick_size": 9,
+      "title_size": 22,
+      "note_size": 8,
+      "title_x": 0.015,
+      "bar_width": 0.67
+    },
+    "neutral": {
+      "figsize": [
+        14,
+        9.9
+      ],
+      "margins": {
+        "left": 0.015,
+        "right": 0.985,
+        "bottom": 0.23,
+        "top": 0.81
+      },
+      "colors": {
+        "total": "#b9c2c8",
+        "gain": "#62b49d",
+        "loss": "#d79573",
+        "panel": "#f1f3f5",
+        "connector": "#b7c0c9",
+        "text": "#28323a"
+      },
+      "font_size": 11,
+      "tick_size": 9,
+      "title_size": 22,
+      "note_size": 8,
+      "title_x": 0.015,
+      "bar_width": 0.67
+    }
+  },
+  "CONTEXT": {
+    "title": "Factory productivity could help Western Europe retain manufacturing jobs",
+    "subtitle": "Modeled relocation impact on 2025 jobs, millions",
+    "panels": {
+      "base": "Employment baseline",
+      "s1": "Scenario 1\nNo productivity gain",
+      "s2": "Scenario 2\nModerate productivity gain",
+      "s3": "Scenario 3\nRadical productivity gain",
+      "final": ""
+    },
+    "labels": {
+      "direct": "Direct\nmanufacturing\njobs",
+      "indirect": "Indirect\njobs",
+      "today": "Total jobs\ntoday",
+      "direct_lost": "Direct jobs\nlost",
+      "indirect_lost": "Indirect\njobs lost",
+      "no_gain": "Total jobs\nwithout gains",
+      "direct_medium": "Direct jobs\ncreated / lost",
+      "indirect_medium": "Indirect jobs\nprotected",
+      "medium": "Total jobs\nwith moderate\ngains",
+      "direct_radical": "Direct jobs\ncreated / lost",
+      "indirect_radical": "Indirect jobs\nprotected",
+      "radical": "Total jobs\nwith radical\ngains¹",
+      "economy": "Wider economy\nproductivity\neffect",
+      "final": "Total\njobs"
+    },
+    "brackets": [
+      {
+        "from": "today",
+        "to": "no_gain",
+        "offset": 3.1,
+        "label": "−14.6",
+        "color": "loss"
+      },
+      {
+        "from": "no_gain",
+        "to": "final",
+        "offset": 5.5,
+        "label": "+13–18",
+        "color": "gain"
+      }
+    ],
+    "relocation_mva": {
+      "s1": -991,
+      "s2": 464,
+      "s3": 1199
+    },
+    "relocation_unit": "USD billion, 2025 MVA",
+    "relocation_provenance": "reported",
+    "footer_label": "Net relocation vs. previous\nscenario (USD bn)",
+    "note": "Source: BCG Manufacturing Competitiveness Advisor Tool; BCG Institute analysis. Rounded subtotals are retained as published.\n¹ Excludes wider-economy productivity effects. Scenario simulation, not a forecast."
+  }
+}

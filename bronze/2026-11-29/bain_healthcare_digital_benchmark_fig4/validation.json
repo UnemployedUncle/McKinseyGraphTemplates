@@ -1,0 +1,62 @@
+{
+  "validation_status": "verified",
+  "fidelity_score": 4.71,
+  "original_visual_checked": true,
+  "original_visual_locator": "https://public.flourish.studio/visualisation/30558136/thumbnail",
+  "render_passed": true,
+  "data_checks_passed": true,
+  "reuse_test_passed": true,
+  "human_review": "pending",
+  "python_version": "3.13.5",
+  "matplotlib_version": "3.10.8",
+  "dpi": 200,
+  "iterations": 2,
+  "commands": [
+    "python chart.py --data data.csv --config config.json --theme source --output source.png --dpi 200",
+    "python chart.py --data data.csv --config config.json --theme neutral --output neutral.png --dpi 200"
+  ],
+  "iteration_notes": [
+    "initial render visually inspected; long left label too close to edge",
+    "adjusted labels/margins; re-rendered both themes; visual inspection passed"
+  ],
+  "checks": {
+    "data_semantics": "passed; reported values and rounding retained",
+    "reuse": "passed; changed data alters bar geometry",
+    "png": "passed; both PNG files read and checked for 200dpi",
+    "medallion_revision_tampering": "passed in isolated test",
+    "repository_full_ci": "not tested locally"
+  },
+  "test_count": 5,
+  "scores": {
+    "chart_type": {
+      "score": 5,
+      "reason": "원본과 동일한 4개 가로막대"
+    },
+    "data_and_order": {
+      "score": 5,
+      "reason": "32,48,15,6 및 순서 일치"
+    },
+    "axes": {
+      "score": 5,
+      "reason": "0 기준선·숫자 눈금 없음"
+    },
+    "color_and_emphasis": {
+      "score": 5,
+      "reason": "원본의 회색/빨강 구분 근사"
+    },
+    "labels_and_annotations": {
+      "score": 5,
+      "reason": "직접 백분율 및 다중 행 레이블 유지"
+    },
+    "title_and_legend": {
+      "score": 4,
+      "reason": "단위 제목 및 카테고리 문구 재작성; 원본 외부 캡션 미포함"
+    },
+    "proportion_and_spacing": {
+      "score": 4,
+      "reason": "원본 비율 약 1000:301 유지; 여백과 글꼴 근사"
+    }
+  },
+  "diff_notes": "Flourish 정적 도형을 재현했다. 글꼴, 문구와 미세 여백이 다르며 인터랙션은 제외했다. 1차의 좌측 긴 레이블 여백을 2차에 수정했다.",
+  "score_mean_threshold": 4.5
+}

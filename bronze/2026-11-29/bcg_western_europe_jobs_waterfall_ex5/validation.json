@@ -1,0 +1,62 @@
+{
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "original_visual_checked": true,
+  "original_visual_locator": "https://web-assets.bcg.com/dims4/default/de6a634/2147483647/strip/true/crop/3600x2547%2B0%2B0/resize/499x353!/format/webp/quality/80/?url=http://boston-consulting-group-brightspot.s3.amazonaws.com/ee/74/b677c8e74a56a5172566046f70e8/technology-geopolitics-energy-the-new-map-of-manufacturing-ex05.png",
+  "render_passed": true,
+  "data_checks_passed": true,
+  "reuse_test_passed": true,
+  "human_review": "pending",
+  "python_version": "3.13.5",
+  "matplotlib_version": "3.10.8",
+  "dpi": 200,
+  "iterations": 2,
+  "commands": [
+    "python chart.py --data data.csv --config config.json --theme source --output source.png --dpi 200",
+    "python chart.py --data data.csv --config config.json --theme neutral --output neutral.png --dpi 200"
+  ],
+  "iteration_notes": [
+    "initial render visually inspected; footer label overlaps first MVA badge",
+    "adjusted labels/margins; re-rendered both themes; visual inspection passed"
+  ],
+  "checks": {
+    "data_semantics": "passed; reported values and rounding retained",
+    "reuse": "passed; changed data alters bar geometry",
+    "png": "passed; both PNG files read and checked for 200dpi",
+    "medallion_revision_tampering": "passed in isolated test",
+    "repository_full_ci": "not tested locally"
+  },
+  "test_count": 5,
+  "scores": {
+    "chart_type": {
+      "score": 5,
+      "reason": "직접/간접 고용 및 시나리오 waterfall 구조 유지"
+    },
+    "data_and_order": {
+      "score": 5,
+      "reason": "공개 값·순서·gross/net·총량과 원문 범위 보존"
+    },
+    "axes": {
+      "score": 5,
+      "reason": "0 기준 및 눈금 없는 높이 표현"
+    },
+    "color_and_emphasis": {
+      "score": 5,
+      "reason": "beige/green/orange 및 패널 색상 근사"
+    },
+    "labels_and_annotations": {
+      "score": 4,
+      "reason": "범위와 괄호, 하단 별도 MVA 주석 포함하되 위치·박스 스타일 차이"
+    },
+    "title_and_legend": {
+      "score": 4,
+      "reason": "제목·부제 재작성, 레전드 없는 구조 유지"
+    },
+    "proportion_and_spacing": {
+      "score": 4,
+      "reason": "원본 499:353 비율 근사, 타이포·패널 간격·상단 여백 차이"
+    }
+  },
+  "diff_notes": "공식 499×353 정적 도형과 비교했다. 최종 범위의 상단을 반투명 구간으로 표현해 불확실성을 명시했다. 레이블·괄호·하단 배지 스타일 및 글꼴 차이가 남아 있다. 1차 MVA 주석 겹침을 2차에서 수정했다.",
+  "score_mean_threshold": 4.5
+}

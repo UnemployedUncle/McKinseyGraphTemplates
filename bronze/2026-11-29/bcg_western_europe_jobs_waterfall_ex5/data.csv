@@ -1,0 +1,15 @@
+order,panel,category,kind,value,high,positive,negative,value_provenance,high_provenance,positive_provenance,negative_provenance,unit,period,denominator
+1,base,direct,baseline_component,23.4,,,,reported,missing,missing,missing,million_jobs,2025 baseline scenario,Western Europe modeled manufacturing and indirect jobs
+2,base,indirect,baseline_component,18.7,,,,reported,missing,missing,missing,million_jobs,2025 baseline scenario,Western Europe modeled manufacturing and indirect jobs
+3,base,today,total,42.1,,,,reported,missing,missing,missing,million_jobs,2025 baseline scenario,Western Europe modeled manufacturing and indirect jobs
+4,s1,direct_lost,change,-8.1,,,,reported,missing,missing,missing,million_jobs,2025 baseline scenario,Western Europe modeled manufacturing and indirect jobs
+5,s1,indirect_lost,change,-6.5,,,,reported,missing,missing,missing,million_jobs,2025 baseline scenario,Western Europe modeled manufacturing and indirect jobs
+6,s1,no_gain,total,27.6,,,,reported,missing,missing,missing,million_jobs,2025 baseline scenario,Western Europe modeled manufacturing and indirect jobs
+7,s2,direct_medium,gross_change,4.1,,6.3,-2.2,reported,missing,reported,reported,million_jobs,2025 baseline scenario,Western Europe modeled manufacturing and indirect jobs
+8,s2,indirect_medium,change,3.3,,,,reported,missing,missing,missing,million_jobs,2025 baseline scenario,Western Europe modeled manufacturing and indirect jobs
+9,s2,medium,total,34.9,,,,reported,missing,missing,missing,million_jobs,2025 baseline scenario,Western Europe modeled manufacturing and indirect jobs
+10,s3,direct_radical,gross_change,2.8,,5.8,-3.0,reported,missing,reported,reported,million_jobs,2025 baseline scenario,Western Europe modeled manufacturing and indirect jobs
+11,s3,indirect_radical,change,2.3,,,,reported,missing,missing,missing,million_jobs,2025 baseline scenario,Western Europe modeled manufacturing and indirect jobs
+12,s3,radical,total,40.0,,,,reported,missing,missing,missing,million_jobs,2025 baseline scenario,Western Europe modeled manufacturing and indirect jobs
+13,s3,economy,range_change,0,5,,,reported,reported,missing,missing,million_jobs,2025 baseline scenario,Western Europe modeled manufacturing and indirect jobs
+14,final,final,range_total,40,45,,,reported,reported,missing,missing,million_jobs,2025 baseline scenario,Western Europe modeled manufacturing and indirect jobs

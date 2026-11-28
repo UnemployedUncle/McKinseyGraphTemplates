@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261129_bcg_western_europe_jobs_waterfall_ex5",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-11-28T18:16:38.789254+00:00",
+  "source_url": "https://www.bcg.com/publications/2026/ai-automation-reshape-manufacturing",
+  "figure_ref": "Exhibit 5",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "chart.py": "1094f71961ce3acfc4eb1f0a57ce4bd28021d3c65f6bcb26f4f5023b8a1e842a",
+    "card.md": "e74178549d85e0f64186432a7bdce0533d3b58007997d025885d43c228f89e28",
+    "record.json": "fda3181a16f5acdb9f3210676bfeecf326794d16a428c3344be39ea50882ce53",
+    "data.csv": "b78d92a1abb846acafe069f1d97f836bf76c20aa4d4dfa6349c93f6a961fc48c",
+    "config.json": "e7fc0d5a1a45afb8450d734c5b7139def2d9991dfbcec0240d8f6d6332187980",
+    "requirements.txt": "be923c642695914a2c78b1fe8cd465496994e45d41c89ae86b5962883f01eb27",
+    "validation.json": "7c5b8f0e9dea99bd4e65664fd024c9e13244a8eb6662a731f805880773e9bc53"
+  },
+  "payload_sha256": "360e0132c105083eeb80cfec1134ba815312ab0d62d3a5c333defa4eb16a452c"
+}

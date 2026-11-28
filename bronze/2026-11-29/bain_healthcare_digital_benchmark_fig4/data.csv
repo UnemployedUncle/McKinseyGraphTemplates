@@ -1,0 +1,5 @@
+order,category,value,group,unit,provenance,period,denominator
+1,behind,32,other,percent,reported,2026-06,US consumer survey n=500
+2,on_par,48,focus,percent,reported,2026-06,US consumer survey n=500
+3,ahead,15,focus,percent,reported,2026-06,US consumer survey n=500
+4,nonuser,6,other,percent,reported,2026-06,US consumer survey n=500

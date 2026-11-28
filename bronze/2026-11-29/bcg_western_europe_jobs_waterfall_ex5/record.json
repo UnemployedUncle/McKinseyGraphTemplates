@@ -1,0 +1,226 @@
+{
+  "firm": "BCG",
+  "source_url": "https://www.bcg.com/publications/2026/ai-automation-reshape-manufacturing",
+  "published_date": "2026-11-23",
+  "collected_date": "2026-11-29",
+  "source_title": "How AI and Automation Could Reshape Global Manufacturing",
+  "figure_ref": "Exhibit 5",
+  "chart_key": "https://www.bcg.com/publications/2026/ai-automation-reshape-manufacturing#Exhibit 5",
+  "split_group": "https://www.bcg.com/publications/2026/ai-automation-reshape-manufacturing",
+  "data_observation_period": "2025 MVA and employment baseline; hypothetical productivity scenarios",
+  "business_context": "서유럽의 제조 경쟁력 약화에 따른 생산 이전과 자동화에 따른 노동집약도 변화가 고용에 미치는 영향을 함께 모델링한다.",
+  "key_message": "자동화가 생산 단위당 노동을 줄여도 생산 이전 방지 및 경쟁력 회복을 통해 고용 손실을 일부 상쇄할 수 있으므로 직접 절감과 사업 규모 효과를 구분해야 한다.",
+  "insight_type": "Scenario decomposition / counterfactual bridge",
+  "chart_type": "scenario_waterfall_gross_net_range",
+  "encoding": {
+    "x": "baseline, sequential scenario bridge and total categories",
+    "y": "million jobs, zero baseline, no numeric ticks",
+    "color": "muted totals, green gains, orange losses, pale scenario panels",
+    "size": "height = total or change; positive/negative gross components around previous total",
+    "order": "baseline → no gain → medium → radical → economy-wide effect",
+    "labels": "reported direct/indirect components, gross/net changes, subtotal and range",
+    "annotations": "scenario delta brackets and net relocation MVA badges (separate USD bn unit)"
+  },
+  "data_spec": {
+    "fields": [
+      "order",
+      "panel",
+      "category",
+      "kind",
+      "value",
+      "high",
+      "positive",
+      "negative",
+      "value_provenance",
+      "high_provenance",
+      "positive_provenance",
+      "negative_provenance",
+      "unit",
+      "period",
+      "denominator"
+    ],
+    "period": "2025 MVA and employment baseline; hypothetical productivity scenarios",
+    "source": "BCG Manufacturing Competitiveness Advisor Tool; BCG Institute analysis (54 countries, 47 industries; model details not fully public)",
+    "unit": "million jobs; net relocation separately USD billion, 2025 real MVA",
+    "limitations": [
+      "2025년 세계 MVA를 고정하는 재배치 모형이며 미래 특정 시점의 예측이 아니다.",
+      "기술·물류·노동시장 가정이 달라지면 결과도 달라진다.",
+      "중간 생산성 2.5배, 급진적 5배 시나리오다.",
+      "27.6과 34.9의 공개 총량은 표시된 변화 합계와 0.1m씩 차이가 난다.",
+      "+13–18m은 원문 표시 범위이며 공개 끝값 27.6→40–45의 산술 차이 12.4–17.4m과 다르다. 원문 레이블을 보존하며 원인 미확인.",
+      "경제 전체 추가 효과 0–5m은 가정 범위이지 신뢰구간이 아니다. 제조 고용과 경제 전체 고용을 혼동하지 않는다.",
+      "모형의 상세 계수·재배치 알고리즘·가중치 미공개. 관련 1,000명 임원 조사는 별도 근거이며 모형 고용 수치의 표본 수는 아니다."
+    ],
+    "additional_reported_values": {
+      "net_relocation_mva": {
+        "s1": -991,
+        "s2": 464,
+        "s3": 1199,
+        "provenance": "reported",
+        "unit": "USD billion"
+      },
+      "brackets": [
+        {
+          "value": -14.6,
+          "provenance": "reported",
+          "unit": "million jobs"
+        },
+        {
+          "low": 13,
+          "high": 18,
+          "provenance": "reported",
+          "unit": "million jobs"
+        }
+      ]
+    }
+  },
+  "data_recipe": [
+    "같은 기준 시점의 직접·간접 고용 또는 FTE를 합산한다.",
+    "대안별로 생산량 변화에 따른 보호·창출 효과와 생산성 변화에 따른 감소 효과를 별도 계산한다.",
+    "시나리오 간 증분을 signed change 또는 gross_change로 기록한다.",
+    "독립 공개 총량은 total 행에서 기준을 재설정한다. 반올림 차이는 감추지 않는다.",
+    "불확실한 추가 효과는 range_change와 range_total로 표현하며 통계 신뢰구간과 구별한다.",
+    "별도 단위의 사업 규모 지표와 공개 비교 주석은 CONTEXT에 기록한다."
+  ],
+  "message_conditions": [
+    "2025년 세계 MVA를 고정하는 재배치 모형이며 미래 특정 시점의 예측이 아니다.",
+    "기술·물류·노동시장 가정이 달라지면 결과도 달라진다.",
+    "중간 생산성 2.5배, 급진적 5배 시나리오다.",
+    "27.6과 34.9의 공개 총량은 표시된 변화 합계와 0.1m씩 차이가 난다.",
+    "+13–18m은 원문 표시 범위이며 공개 끝값 27.6→40–45의 산술 차이 12.4–17.4m과 다르다. 원문 레이블을 보존하며 원인 미확인.",
+    "경제 전체 추가 효과 0–5m은 가정 범위이지 신뢰구간이 아니다. 제조 고용과 경제 전체 고용을 혼동하지 않는다.",
+    "모형의 상세 계수·재배치 알고리즘·가중치 미공개. 관련 1,000명 임원 조사는 별도 근거이며 모형 고용 수치의 표본 수는 아니다."
+  ],
+  "design_moves": [
+    "baseline, sequential scenario bridge and total categories",
+    "million jobs, zero baseline, no numeric ticks",
+    "muted totals, green gains, orange losses, pale scenario panels",
+    "height = total or change; positive/negative gross components around previous total",
+    "baseline → no gain → medium → radical → economy-wide effect",
+    "reported direct/indirect components, gross/net changes, subtotal and range",
+    "scenario delta brackets and net relocation MVA badges (separate USD bn unit)"
+  ],
+  "reuse": "AI Agent 도입으로 절약되는 FTE와 신규 업무량·사업 성장으로 필요한 FTE를 분리한 시나리오 브리지로 응용한다.",
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "original_visual_checked": true,
+  "diff_notes": "공식 499×353 정적 도형과 비교했다. 최종 범위의 상단을 반투명 구간으로 표현해 불확실성을 명시했다. 레이블·괄호·하단 배지 스타일 및 글꼴 차이가 남아 있다. 1차 MVA 주석 겹침을 2차에서 수정했다.",
+  "human_review": "pending",
+  "training_eligible": false,
+  "training_pair": {
+    "instruction": "Recreate the reported chart structure with the included CSV, themes and context; preserve reported rounding and provenance.",
+    "response": {
+      "code": "import argparse\nimport csv\nimport json\nfrom pathlib import Path\nimport matplotlib\nmatplotlib.use('Agg')\nimport matplotlib.pyplot as plt\nfrom matplotlib.patches import Rectangle\n\n\ndef number(row,key):\n    v=row.get(key,'');return float(v) if v not in ('',None) else None\n\n\ndef render(data,theme,context):\n    rows=sorted(data,key=lambda r:int(r['order']))\n    fig,ax=plt.subplots(figsize=theme['figsize']);fig.subplots_adjust(**theme['margins'])\n    c=theme['colors']; fs=theme['font_size']; w=theme['bar_width']; prev=0; ends=[]; starts=[]\n    panels=context['panels']; groups={p:[] for p in panels}\n    for i,r in enumerate(rows): groups[r['panel']].append(i)\n    maxv=max([number(r,'high') or number(r,'value') or 0 for r in rows]+[1])\n    for panel,ix in groups.items():\n        if not ix: continue\n        ax.axvspan(min(ix)-.48,max(ix)+.48,ymin=0,ymax=.91,color=c['panel'],zorder=0)\n        ax.text((min(ix)+max(ix))/2,1.012,panels[panel],ha='center',va='bottom',transform=ax.get_xaxis_transform(),fontsize=fs,fontweight='bold')\n    for i,r in enumerate(rows):\n        kind=r['kind'];v=number(r,'value');hi=number(r,'high');pos=number(r,'positive');neg=number(r,'negative'); start=prev\n        if kind=='total':\n            ax.bar(i,v,width=w,color=c['total'],zorder=3); end=v\n            ax.text(i,v+.45,f'{v:.1f}',ha='center',va='bottom',fontsize=fs,fontweight='bold')\n        elif kind=='range_total':\n            ax.bar(i,v,width=w,color=c['total'],zorder=3);ax.bar(i,hi-v,bottom=v,width=w,color=c['total'],alpha=.43,zorder=3);end=hi\n            ax.text(i,hi+.5,f'{v:g}–{hi:g}',ha='center',fontsize=fs,fontweight='bold')\n        elif kind=='range_change':\n            ax.bar(i,hi-v,bottom=prev+v,width=w,color=c['gain'],alpha=.35,zorder=3);end=prev+hi\n            ax.text(i,prev+(v+hi)/2,f'+{v:g}–{hi:g}',ha='center',va='center',fontsize=fs,fontweight='bold')\n        elif kind=='gross_change':\n            ax.bar(i,pos,bottom=prev,width=w,color=c['gain'],zorder=3)\n            ax.bar(i,abs(neg),bottom=prev+neg,width=w,color=c['loss'],zorder=3)\n            end=prev+v\n            ax.text(i,prev+pos/2,f'{pos:+.1f}',ha='center',va='center',fontsize=fs)\n            ax.text(i,prev+neg/2,f'{neg:+.1f}',ha='center',va='center',fontsize=fs)\n            ax.text(i,prev+pos+.65,f'{v:+.1f}',ha='center',fontsize=fs,fontweight='bold')\n        else:\n            end=prev+v; color=c['gain'] if v>=0 else c['loss']\n            if kind=='baseline_component': color=c['total']\n            ax.bar(i,abs(v),bottom=min(prev,end),width=w,color=color,zorder=3)\n            label=f'{v:.1f}' if kind=='baseline_component' else f'{v:+.1f}'\n            if kind=='baseline_component': ax.text(i,end+.4,label,ha='center',fontsize=fs,fontweight='bold')\n            else: ax.text(i,(prev+end)/2,label,ha='center',va='center',fontsize=fs,fontweight='bold')\n        if i and kind not in ('total','range_total'):\n            ax.plot([i-1+w/2,i-w/2],[start,start],color=c['connector'],lw=.8,zorder=2)\n        if i and kind in ('total','range_total'):\n            ax.plot([i-1+w/2,i-w/2],[v,v],color=c['connector'],lw=.8,zorder=2)\n        prev=end;ends.append(end);starts.append(start)\n    # Publication-reported net scenario changes, explicitly not recalculated from rounded totals.\n    for a in context.get('brackets',[]):\n        i=next(i for i,r in enumerate(rows) if r['category']==a['from']);j=next(i for i,r in enumerate(rows) if r['category']==a['to'])\n        y=max(ends[i:j+1])+a['offset'];col=c[a['color']]\n        ax.plot([i,i,j,j],[ends[i]+.8,y,y,ends[j]+.8],color=col,lw=1,zorder=1)\n        ax.text((i+j)/2,y,a['label'],ha='center',va='center',fontsize=fs,fontweight='bold',bbox=dict(boxstyle='round,pad=.25',fc=col,ec='none',alpha=.75))\n    ax.set_xlim(-.55,len(rows)-.45);ax.set_ylim(0,max(maxv+10,max(ends)+10));ax.set_yticks([])\n    ax.set_xticks(range(len(rows)),[context['labels'].get(r['category'],r['category']) for r in rows],fontsize=theme['tick_size']);ax.tick_params(axis='x',length=0,pad=4)\n    for spine in ax.spines.values(): spine.set_visible(False)\n    fig.text(theme['title_x'],.97,context['title'],va='top',fontsize=theme['title_size'],fontweight='bold',color=c['text'])\n    fig.text(theme['title_x'],.91,context['subtitle'],va='top',fontsize=fs+1,color=c['text'])\n    ax.text(-.35,-.21,context['footer_label'],transform=ax.get_xaxis_transform(),ha='left',va='center',fontsize=fs,fontweight='bold')\n    for p,ix in groups.items():\n        if p not in context['relocation_mva']: continue\n        v=context['relocation_mva'][p]; ax.text((min(ix)+max(ix))/2,-.21,f'{v:+,g}',transform=ax.get_xaxis_transform(),ha='center',va='center',fontsize=fs,fontweight='bold',bbox=dict(boxstyle='round,pad=.28',fc=c['gain'] if v>=0 else c['loss'],ec='none'))\n    fig.text(theme['title_x'],.018,context['note'],ha='left',va='bottom',fontsize=theme['note_size'],color=c['text'])\n    return fig\n\n\ndef main():\n    p=argparse.ArgumentParser();p.add_argument('--data',default='data.csv');p.add_argument('--config',default='config.json');p.add_argument('--theme',choices=['source','neutral'],default='source');p.add_argument('--output',required=True);p.add_argument('--dpi',type=int,default=200)\n    a=p.parse_args();cfg=json.loads(Path(a.config).read_text());\n    with open(a.data,newline='',encoding='utf-8') as f: data=list(csv.DictReader(f))\n    fig=render(data,cfg['THEME'][a.theme],cfg['CONTEXT']);Path(a.output).parent.mkdir(parents=True,exist_ok=True);fig.savefig(a.output,dpi=a.dpi,facecolor='white');plt.close(fig)\nif __name__=='__main__':main()\n",
+      "data_csv": "order,panel,category,kind,value,high,positive,negative,value_provenance,high_provenance,positive_provenance,negative_provenance,unit,period,denominator\n1,base,direct,baseline_component,23.4,,,,reported,missing,missing,missing,million_jobs,2025 baseline scenario,Western Europe modeled manufacturing and indirect jobs\n2,base,indirect,baseline_component,18.7,,,,reported,missing,missing,missing,million_jobs,2025 baseline scenario,Western Europe modeled manufacturing and indirect jobs\n3,base,today,total,42.1,,,,reported,missing,missing,missing,million_jobs,2025 baseline scenario,Western Europe modeled manufacturing and indirect jobs\n4,s1,direct_lost,change,-8.1,,,,reported,missing,missing,missing,million_jobs,2025 baseline scenario,Western Europe modeled manufacturing and indirect jobs\n5,s1,indirect_lost,change,-6.5,,,,reported,missing,missing,missing,million_jobs,2025 baseline scenario,Western Europe modeled manufacturing and indirect jobs\n6,s1,no_gain,total,27.6,,,,reported,missing,missing,missing,million_jobs,2025 baseline scenario,Western Europe modeled manufacturing and indirect jobs\n7,s2,direct_medium,gross_change,4.1,,6.3,-2.2,reported,missing,reported,reported,million_jobs,2025 baseline scenario,Western Europe modeled manufacturing and indirect jobs\n8,s2,indirect_medium,change,3.3,,,,reported,missing,missing,missing,million_jobs,2025 baseline scenario,Western Europe modeled manufacturing and indirect jobs\n9,s2,medium,total,34.9,,,,reported,missing,missing,missing,million_jobs,2025 baseline scenario,Western Europe modeled manufacturing and indirect jobs\n10,s3,direct_radical,gross_change,2.8,,5.8,-3.0,reported,missing,reported,reported,million_jobs,2025 baseline scenario,Western Europe modeled manufacturing and indirect jobs\n11,s3,indirect_radical,change,2.3,,,,reported,missing,missing,missing,million_jobs,2025 baseline scenario,Western Europe modeled manufacturing and indirect jobs\n12,s3,radical,total,40.0,,,,reported,missing,missing,missing,million_jobs,2025 baseline scenario,Western Europe modeled manufacturing and indirect jobs\n13,s3,economy,range_change,0,5,,,reported,reported,missing,missing,million_jobs,2025 baseline scenario,Western Europe modeled manufacturing and indirect jobs\n14,final,final,range_total,40,45,,,reported,reported,missing,missing,million_jobs,2025 baseline scenario,Western Europe modeled manufacturing and indirect jobs\n",
+      "config": {
+        "THEME": {
+          "source": {
+            "figsize": [
+              14,
+              9.9
+            ],
+            "margins": {
+              "left": 0.015,
+              "right": 0.985,
+              "bottom": 0.23,
+              "top": 0.81
+            },
+            "colors": {
+              "total": "#d9d4c7",
+              "gain": "#53d48c",
+              "loss": "#f5a66d",
+              "panel": "#eeeeee",
+              "connector": "#d0d0c8",
+              "text": "#23372f"
+            },
+            "font_size": 11,
+            "tick_size": 9,
+            "title_size": 22,
+            "note_size": 8,
+            "title_x": 0.015,
+            "bar_width": 0.67
+          },
+          "neutral": {
+            "figsize": [
+              14,
+              9.9
+            ],
+            "margins": {
+              "left": 0.015,
+              "right": 0.985,
+              "bottom": 0.23,
+              "top": 0.81
+            },
+            "colors": {
+              "total": "#b9c2c8",
+              "gain": "#62b49d",
+              "loss": "#d79573",
+              "panel": "#f1f3f5",
+              "connector": "#b7c0c9",
+              "text": "#28323a"
+            },
+            "font_size": 11,
+            "tick_size": 9,
+            "title_size": 22,
+            "note_size": 8,
+            "title_x": 0.015,
+            "bar_width": 0.67
+          }
+        },
+        "CONTEXT": {
+          "title": "Factory productivity could help Western Europe retain manufacturing jobs",
+          "subtitle": "Modeled relocation impact on 2025 jobs, millions",
+          "panels": {
+            "base": "Employment baseline",
+            "s1": "Scenario 1\nNo productivity gain",
+            "s2": "Scenario 2\nModerate productivity gain",
+            "s3": "Scenario 3\nRadical productivity gain",
+            "final": ""
+          },
+          "labels": {
+            "direct": "Direct\nmanufacturing\njobs",
+            "indirect": "Indirect\njobs",
+            "today": "Total jobs\ntoday",
+            "direct_lost": "Direct jobs\nlost",
+            "indirect_lost": "Indirect\njobs lost",
+            "no_gain": "Total jobs\nwithout gains",
+            "direct_medium": "Direct jobs\ncreated / lost",
+            "indirect_medium": "Indirect jobs\nprotected",
+            "medium": "Total jobs\nwith moderate\ngains",
+            "direct_radical": "Direct jobs\ncreated / lost",
+            "indirect_radical": "Indirect jobs\nprotected",
+            "radical": "Total jobs\nwith radical\ngains¹",
+            "economy": "Wider economy\nproductivity\neffect",
+            "final": "Total\njobs"
+          },
+          "brackets": [
+            {
+              "from": "today",
+              "to": "no_gain",
+              "offset": 3.1,
+              "label": "−14.6",
+              "color": "loss"
+            },
+            {
+              "from": "no_gain",
+              "to": "final",
+              "offset": 5.5,
+              "label": "+13–18",
+              "color": "gain"
+            }
+          ],
+          "relocation_mva": {
+            "s1": -991,
+            "s2": 464,
+            "s3": 1199
+          },
+          "relocation_unit": "USD billion, 2025 MVA",
+          "relocation_provenance": "reported",
+          "footer_label": "Net relocation vs. previous\nscenario (USD bn)",
+          "note": "Source: BCG Manufacturing Competitiveness Advisor Tool; BCG Institute analysis. Rounded subtotals are retained as published.\n¹ Excludes wider-economy productivity effects. Scenario simulation, not a forecast."
+        }
+      },
+      "run": "python chart.py --data data.csv --config config.json --theme source --output source.png --dpi 200"
+    }
+  }
+}

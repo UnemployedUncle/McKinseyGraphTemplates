@@ -1,0 +1,62 @@
+{
+  "THEME": {
+    "source": {
+      "figsize": [
+        10,
+        3.01
+      ],
+      "margins": {
+        "left": 0.24,
+        "right": 0.985,
+        "bottom": 0.09,
+        "top": 0.78
+      },
+      "bar_height": 0.8,
+      "colors": {
+        "other": "#ccccca",
+        "focus": "#cc0000"
+      },
+      "axis_color": "#aaaaaa",
+      "text": "#202020",
+      "label_size": 10.5,
+      "label_pad": 9,
+      "title_x": 0.01,
+      "title_y": 0.94,
+      "title_size": 12
+    },
+    "neutral": {
+      "figsize": [
+        10,
+        3.01
+      ],
+      "margins": {
+        "left": 0.24,
+        "right": 0.985,
+        "bottom": 0.09,
+        "top": 0.78
+      },
+      "bar_height": 0.8,
+      "colors": {
+        "other": "#c7ccd1",
+        "focus": "#247b69"
+      },
+      "axis_color": "#aaaaaa",
+      "text": "#202020",
+      "label_size": 10.5,
+      "label_pad": 9,
+      "title_x": 0.01,
+      "title_y": 0.94,
+      "title_size": 12
+    }
+  },
+  "CONTEXT": {
+    "title": "Share of consumers",
+    "suffix": "%",
+    "labels": {
+      "behind": "Healthcare lags\nother industries",
+      "on_par": "Healthcare broadly on par\nwith other industries",
+      "ahead": "Healthcare leads\nother industries",
+      "nonuser": "No use of healthcare\ndigital tools"
+    }
+  }
+}
