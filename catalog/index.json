@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "counts": {
-    "bronze": 95,
+    "bronze": 97,
     "silver": 0,
     "gold": 0
   },
@@ -1332,6 +1332,34 @@
       "source_url": "https://www.bcg.com/publications/2026/ai-automation-reshape-manufacturing",
       "figure_ref": "Exhibit 5",
       "key_message": "자동화가 생산 단위당 노동을 줄여도 생산 이전 방지 및 경쟁력 회복을 통해 고용 손실을 일부 상쇄할 수 있으므로 직접 절감과 사업 규모 효과를 구분해야 한다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261130_bain_care_channel_preference_fig6",
+      "tier": "bronze",
+      "path": "bronze/2026-11-30/bain_care_channel_preference_fig6",
+      "contract": "render-v1",
+      "payload_sha256": "66cc3e253f3d42d058bc2dd07f606f09816c3810fe4fc37b028c691e5530d554",
+      "human_review": "pending",
+      "source_url": "https://www.bain.com/insights/in-us-healthcare-consumer-loyalty-is-up-for-grabs-us-front-line-of-healthcare-2026/",
+      "figure_ref": "Figure 6",
+      "key_message": "비대면 의료 수요 증가와 AI 단독 진료에 대한 선호는 동일하지 않으므로 채널별 수용성을 구분해야 한다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.71,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261130_bcg_tariff_productivity_ex7",
+      "tier": "bronze",
+      "path": "bronze/2026-11-30/bcg_tariff_productivity_ex7",
+      "contract": "render-v1",
+      "payload_sha256": "cf4d7db51ca71fcd6f58ffbbd3d16a147e86d501ad4b237285758144a01e900f",
+      "human_review": "pending",
+      "source_url": "https://www.bcg.com/publications/2026/ai-automation-reshape-manufacturing",
+      "figure_ref": "Exhibit 7",
+      "key_message": "생산성이 크게 향상되면 관세 보호의 상대적 가치가 양수에서 음수로 바뀔 수 있다.",
       "historical_agent_status": "verified",
       "historical_agent_score": 4.57,
       "training_eligible": false

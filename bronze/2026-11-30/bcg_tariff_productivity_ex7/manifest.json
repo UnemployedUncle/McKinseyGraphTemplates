@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261130_bcg_tariff_productivity_ex7",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-11-29T18:23:23.954949+00:00",
+  "source_url": "https://www.bcg.com/publications/2026/ai-automation-reshape-manufacturing",
+  "figure_ref": "Exhibit 7",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "requirements.txt": "c7985209d4590704ead1797f7f9375d1dae9c9780e60392386f2344ae4279fff",
+    "chart.py": "c9450df12524307dc45ff94a46285ab227e3273de03113825b0e071a75e2a5e7",
+    "data.csv": "be807cc520dc761e2047e6612d4f4cfaf82e78de42fbfd83e10c0a08b6b17de4",
+    "config.json": "c253226a5515500151abc3debaeffa369b2234e632f4c93d8f263c0827ac46c1",
+    "validation.json": "fd3d6ce288e42f2b40cb870590a19dd6f6de3e39d92b7ffc14d5176f9a694649",
+    "card.md": "5c0511ba1854cf8bd8dfc336a3f16022b9644c162deddf5a4c95eba769db44b7",
+    "record.json": "5edc4e139a60443e7d9f3001a722750374292cd663ed2788ba4d0d69743c2e49"
+  },
+  "payload_sha256": "cf4d7db51ca71fcd6f58ffbbd3d16a147e86d501ad4b237285758144a01e900f"
+}

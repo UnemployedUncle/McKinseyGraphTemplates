@@ -1,0 +1,41 @@
+{
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "original_visual_checked": true,
+  "render_passed": true,
+  "data_checks_passed": true,
+  "reuse_test_passed": true,
+  "human_review": "pending",
+  "training_eligible": false,
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200"
+  ],
+  "python_version": "3.13.5",
+  "matplotlib_version": "3.10.8",
+  "pandas_version": "2.2.3",
+  "render_iterations": 2,
+  "tests": {
+    "isolated_unittest": "5/5 passed",
+    "full_repo_local_tests": "not run: network DNS unavailable"
+  },
+  "scores": {
+    "chart_type": 5,
+    "data_order": 5,
+    "axes": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 4,
+    "title_legend": 4,
+    "aspect_margins": 4
+  },
+  "score_rationale": {
+    "chart_type": "same structure as inspected image",
+    "data_order": "all displayed values and order preserved",
+    "axes": "same zero origin or no numeric ticks and categorical sequence; BCG vertical range approximated",
+    "color_emphasis": "source palette and mapping approximated",
+    "labels_annotations": "direct labels; BCG annotations paraphrased",
+    "title_legend": "title rewritten and legend layout approximated",
+    "aspect_margins": "similar aspect, typography and whitespace approximate"
+  },
+  "diff_notes": "원문 499px 이미지의 표시값을 읽었다. 제목, 글꼴, 설명문은 재작성; 축과 주석 위치 근사. 가속 시나리오의 설명을 원문의 의미에 맞춰 재작성했다. 눈금 없는 축과 시나리오 간 동일 간격을 유지했으며, y축의 절대 범위는 공개되지 않아 근사했다."
+}

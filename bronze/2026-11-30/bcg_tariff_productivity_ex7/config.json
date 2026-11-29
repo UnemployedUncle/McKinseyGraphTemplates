@@ -1,0 +1,84 @@
+{
+  "THEME": {
+    "source": {
+      "figsize": [
+        12,
+        7.6
+      ],
+      "margins": {
+        "left": 0.075,
+        "right": 0.645,
+        "top": 0.79,
+        "bottom": 0.25
+      },
+      "title_size": 19,
+      "font_size": 10,
+      "note_color": "#616763",
+      "colors": [
+        "#20b77a",
+        "#d3a16a"
+      ],
+      "highlight": "#91ee91"
+    },
+    "neutral": {
+      "figsize": [
+        12,
+        7.6
+      ],
+      "margins": {
+        "left": 0.075,
+        "right": 0.645,
+        "top": 0.79,
+        "bottom": 0.25
+      },
+      "title_size": 19,
+      "font_size": 10,
+      "note_color": "#616763",
+      "colors": [
+        "#256d8e",
+        "#b87938"
+      ],
+      "highlight": "#d6dfeb"
+    }
+  },
+  "CONTEXT": {
+    "title": "Productivity can turn tariff protection into a liability",
+    "subtitle": "Simulated Western European 2025 manufacturing value added under productivity and tariff scenarios",
+    "xlabel": "LABOR PRODUCTIVITY GAIN",
+    "ylabel": "MANUFACTURING VALUE ADDED (USD BILLIONS)",
+    "series_labels": [
+      "No tariffs",
+      "Large tariff increase (+25pp)"
+    ],
+    "y_min": 1000,
+    "y_headroom": 400,
+    "delta_indices": [
+      1,
+      3,
+      5
+    ],
+    "callouts": [
+      {
+        "index": 1,
+        "title": "No productivity gain",
+        "body": "Tariffs protect ${abs_delta:,.0f}bn\notherwise at risk."
+      },
+      {
+        "index": 3,
+        "title": "Medium gain",
+        "body": "Tariff benefit drops to\n${abs_delta:,.0f}bn."
+      },
+      {
+        "index": 4,
+        "title": "Accelerated gain",
+        "body": "Export constraints largely\noffset tariff protection."
+      },
+      {
+        "index": 5,
+        "title": "Radical gain",
+        "body": "Tariffs reduce MVA by\n${abs_delta:,.0f}bn."
+      }
+    ],
+    "source_note": "Source: BCG Manufacturing Competitiveness Advisor Tool; BCG Institute analysis.\nSimulations hold global 2025 MVA, trade imbalances and exchange rates constant; not forecasts."
+  }
+}

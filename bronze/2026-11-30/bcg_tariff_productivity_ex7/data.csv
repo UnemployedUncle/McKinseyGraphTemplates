@@ -1,0 +1,12 @@
+order,category,no_tariffs,high_tariffs,unit,no_tariffs_provenance,high_tariffs_provenance,period
+0,Baseline,2595,2595,USD billion (real 2025),reported,reported,2025 MVA simulated redistribution
+1,"Current
+(1.0x)",1491,2179,USD billion (real 2025),reported,reported,2025 MVA simulated redistribution
+2,"Incremental
+(2.0x)",1726,2344,USD billion (real 2025),reported,reported,2025 MVA simulated redistribution
+3,"Medium
+(2.5x)",1963,2428,USD billion (real 2025),reported,reported,2025 MVA simulated redistribution
+4,"Accelerated
+(3.3x)",2801,2858,USD billion (real 2025),reported,reported,2025 MVA simulated redistribution
+5,"Radical
+(5.0x)",3603,3288,USD billion (real 2025),reported,reported,2025 MVA simulated redistribution

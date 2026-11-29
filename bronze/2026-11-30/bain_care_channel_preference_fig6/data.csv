@@ -1,0 +1,17 @@
+group_order,series_order,category,series,value,unit,provenance,period,denominator
+0,0,In-person clinical,Most prefer 2025,67,percent,reported,2025,500 US consumers per survey
+0,1,In-person clinical,Most prefer 2026,56,percent,reported,2026,500 US consumers per survey
+0,2,In-person clinical,Least prefer 2025,18,percent,reported,2025,500 US consumers per survey
+0,3,In-person clinical,Least prefer 2026,16,percent,reported,2026,500 US consumers per survey
+1,0,Virtual appointment,Most prefer 2025,27,percent,reported,2025,500 US consumers per survey
+1,1,Virtual appointment,Most prefer 2026,37,percent,reported,2026,500 US consumers per survey
+1,2,Virtual appointment,Least prefer 2025,20,percent,reported,2025,500 US consumers per survey
+1,3,Virtual appointment,Least prefer 2026,7,percent,reported,2026,500 US consumers per survey
+2,0,In-person pharmacy/retailer,Most prefer 2025,3,percent,reported,2025,500 US consumers per survey
+2,1,In-person pharmacy/retailer,Most prefer 2026,3,percent,reported,2026,500 US consumers per survey
+2,2,In-person pharmacy/retailer,Least prefer 2025,13,percent,reported,2025,500 US consumers per survey
+2,3,In-person pharmacy/retailer,Least prefer 2026,17,percent,reported,2026,500 US consumers per survey
+3,0,AI doctor chatbot,Most prefer 2025,3,percent,reported,2025,500 US consumers per survey
+3,1,AI doctor chatbot,Most prefer 2026,4,percent,reported,2026,500 US consumers per survey
+3,2,AI doctor chatbot,Least prefer 2025,49,percent,reported,2025,500 US consumers per survey
+3,3,AI doctor chatbot,Least prefer 2026,60,percent,reported,2026,500 US consumers per survey

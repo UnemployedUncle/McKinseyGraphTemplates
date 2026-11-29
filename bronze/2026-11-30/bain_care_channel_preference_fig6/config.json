@@ -1,0 +1,51 @@
+{
+  "THEME": {
+    "source": {
+      "figsize": [
+        10,
+        8.22
+      ],
+      "margins": {
+        "left": 0.035,
+        "right": 0.97,
+        "top": 0.85,
+        "bottom": 0.06
+      },
+      "title_size": 13,
+      "font_size": 11,
+      "note_color": "#606060",
+      "colors": [
+        "#d1d1ce",
+        "#a5a5a3",
+        "#ff666a",
+        "#cc0000"
+      ]
+    },
+    "neutral": {
+      "figsize": [
+        10,
+        8.22
+      ],
+      "margins": {
+        "left": 0.035,
+        "right": 0.97,
+        "top": 0.85,
+        "bottom": 0.06
+      },
+      "title_size": 13,
+      "font_size": 11,
+      "note_color": "#606060",
+      "colors": [
+        "#c6cbd0",
+        "#84909c",
+        "#a3c4b5",
+        "#39785f"
+      ]
+    }
+  },
+  "CONTEXT": {
+    "title": "Most and least preferred care channels for non-acute visits (%)",
+    "label_pad": 0.35,
+    "source_note": "Source: Bain US Front Line of Healthcare (June 2026) and Healthcare Consumer Survey (2025); n=500 each. Rounded values."
+  }
+}

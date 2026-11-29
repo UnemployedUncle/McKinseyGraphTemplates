@@ -1,0 +1,106 @@
+{
+  "firm": "Bain",
+  "source_url": "https://www.bain.com/insights/in-us-healthcare-consumer-loyalty-is-up-for-grabs-us-front-line-of-healthcare-2026/",
+  "published_date": "2026-11-16",
+  "collected_date": "2026-11-30",
+  "source_title": "In US Healthcare, Consumer Loyalty Is Up for Grabs",
+  "figure_ref": "Figure 6",
+  "chart_key": "bain_healthcare_fig6",
+  "split_group": "https://www.bain.com/insights/in-us-healthcare-consumer-loyalty-is-up-for-grabs-us-front-line-of-healthcare-2026/",
+  "data_observation_period": "2025 survey; June 2026 survey",
+  "business_context": "비응급 진료의 채널 선택을 비교하여 디지털 전환의 수용성을 판단한다. 각 연도 응답자 500명 기준 가장 선호/비선호하는 채널 비중이다.",
+  "key_message": "비대면 의료 수요 증가와 AI 단독 진료에 대한 선호는 동일하지 않으므로 채널별 수용성을 구분해야 한다.",
+  "insight_type": "Preference comparison over time",
+  "chart_type": "Grouped horizontal bar",
+  "encoding": "채널별 4개 가로막대를 묶고 회색은 선호, 빨강은 비선호, 명도는 연도를 구분한다. 축 눈금 없이 공통 영점과 직접 레이블을 사용하며 채널 제목을 각 그룹 위에 둔다.",
+  "data_spec": {
+    "fields": [
+      "group_order",
+      "series_order",
+      "category",
+      "series",
+      "value",
+      "unit",
+      "provenance",
+      "period",
+      "denominator"
+    ],
+    "rows": 16,
+    "provenance": "reported; differences computed from values",
+    "unit": "percent",
+    "period": "2025 survey; June 2026 survey"
+  },
+  "data_recipe": [
+    "동일 문항의 두 시점별 가장 선호/비선호 응답을 집계한다.",
+    "채널별 4개 비율을 long format으로 저장한다.",
+    "의미 순서 및 색상 계열을 유지하고 각각의 응답 합계와 반올림을 확인한다."
+  ],
+  "message_conditions": "조사 질문과 모집단이 비교 가능해야 한다. 선택지별 비중은 실제 이용량이나 개인의 전환을 뜻하지 않는다. 연도별 표본은 별개이며 2026 most 합계는 100, 2026 least 합계도 100, 2025 most/least 각각 100이다. 통계적 유의성 및 상세 가중치는 미공개.",
+  "design_moves": "채널별 4개 가로막대를 묶고 회색은 선호, 빨강은 비선호, 명도는 연도를 구분한다. 축 눈금 없이 공통 영점과 직접 레이블을 사용하며 채널 제목을 각 그룹 위에 둔다.",
+  "reuse": "Agent UI 채널 및 업무별 선호도/비선호도 추이를 비교한다.",
+  "validation_status": "verified",
+  "fidelity_score": 4.71,
+  "original_visual_checked": true,
+  "diff_notes": "원문 정적 썸네일과 비교; 제목 및 레이블 재작성, 글꼴과 여백 근사, 인터랙션 제외.",
+  "human_review": "pending",
+  "training_eligible": false,
+  "training_pair": {
+    "instruction": "비응급 진료의 채널 선택을 비교하여 디지털 전환의 수용성을 판단한다. 각 연도 응답자 500명 기준 가장 선호/비선호하는 채널 비중이다. 채널별 4개 가로막대를 묶고 회색은 선호, 빨강은 비선호, 명도는 연도를 구분한다. 축 눈금 없이 공통 영점과 직접 레이블을 사용하며 채널 제목을 각 그룹 위에 둔다.",
+    "response": {
+      "code": "from pathlib import Path\nimport argparse, json\nimport pandas as pd\nimport matplotlib\nmatplotlib.use('Agg')\nimport matplotlib.pyplot as plt\nimport numpy as np\nBASE = Path(__file__).resolve().parent\nCONFIG = json.loads((BASE / 'config.json').read_text())\nTHEME, CONTEXT = CONFIG['THEME'], CONFIG['CONTEXT']\n\ndef render(data, theme, context):\n    c, t = context, theme\n    groups = data.sort_values('group_order')['category'].unique()\n    series = data.sort_values('series_order')['series'].unique()\n    assert len(series) == len(t['colors'])\n    assert not data.duplicated(['category','series']).any()\n    assert data['value'].between(0,100).all()\n    fig, ax = plt.subplots(figsize=t['figsize'])\n    fig.subplots_adjust(**t['margins'])\n    from matplotlib.patches import Patch\n    ax.set_title(c['title'], loc='left', fontsize=t['title_size'], pad=42)\n    handles = [Patch(color=col, label=s) for s,col in zip(series,t['colors'])]\n    ax.legend(handles=handles, loc='lower left', bbox_to_anchor=(0,1.015), ncol=len(series), frameon=False, fontsize=t['font_size'], handlelength=.8, columnspacing=.8)\n    n=len(series); stride=n+1.8\n    for i,g in enumerate(groups):\n        sub=data[data.category==g].set_index('series').loc[series]\n        y=i*stride+np.arange(n)\n        ax.text(0,y[0]-.72,g,fontweight='bold',fontsize=t['font_size'],va='center')\n        ax.barh(y,sub.value,height=.86,color=t['colors'])\n        for yy,v in zip(y,sub.value):\n            ax.text(v+c['label_pad'],yy,f'{v:g}%',va='center',fontsize=t['font_size'])\n    ax.set_xlim(0,max(data.value.max()*1.08,1)); ax.set_ylim(-1.1,(len(groups)-1)*stride+n-.45); ax.invert_yaxis(); ax.axis('off')\n    fig.text(.03,.018,c['source_note'],fontsize=8,color=t['note_color'])\n    return fig\n\ndef main():\n    p = argparse.ArgumentParser()\n    p.add_argument('--data', type=Path, default=BASE / 'data.csv')\n    p.add_argument('--config', type=Path, default=BASE / 'config.json')\n    p.add_argument('--theme', choices=['source','neutral'], default='source')\n    p.add_argument('--output', type=Path, default=Path('source.png'))\n    p.add_argument('--dpi', type=int, default=200)\n    a = p.parse_args()\n    cfg = json.loads(a.config.read_text())\n    fig = render(pd.read_csv(a.data), cfg['THEME'][a.theme], cfg['CONTEXT'])\n    a.output.parent.mkdir(parents=True, exist_ok=True)\n    fig.savefig(a.output, dpi=a.dpi, facecolor=fig.get_facecolor())\n    plt.close(fig)\n\nif __name__ == '__main__':\n    main()\n",
+      "data_csv": "group_order,series_order,category,series,value,unit,provenance,period,denominator\r\n0,0,In-person clinical,Most prefer 2025,67,percent,reported,2025,500 US consumers per survey\r\n0,1,In-person clinical,Most prefer 2026,56,percent,reported,2026,500 US consumers per survey\r\n0,2,In-person clinical,Least prefer 2025,18,percent,reported,2025,500 US consumers per survey\r\n0,3,In-person clinical,Least prefer 2026,16,percent,reported,2026,500 US consumers per survey\r\n1,0,Virtual appointment,Most prefer 2025,27,percent,reported,2025,500 US consumers per survey\r\n1,1,Virtual appointment,Most prefer 2026,37,percent,reported,2026,500 US consumers per survey\r\n1,2,Virtual appointment,Least prefer 2025,20,percent,reported,2025,500 US consumers per survey\r\n1,3,Virtual appointment,Least prefer 2026,7,percent,reported,2026,500 US consumers per survey\r\n2,0,In-person pharmacy/retailer,Most prefer 2025,3,percent,reported,2025,500 US consumers per survey\r\n2,1,In-person pharmacy/retailer,Most prefer 2026,3,percent,reported,2026,500 US consumers per survey\r\n2,2,In-person pharmacy/retailer,Least prefer 2025,13,percent,reported,2025,500 US consumers per survey\r\n2,3,In-person pharmacy/retailer,Least prefer 2026,17,percent,reported,2026,500 US consumers per survey\r\n3,0,AI doctor chatbot,Most prefer 2025,3,percent,reported,2025,500 US consumers per survey\r\n3,1,AI doctor chatbot,Most prefer 2026,4,percent,reported,2026,500 US consumers per survey\r\n3,2,AI doctor chatbot,Least prefer 2025,49,percent,reported,2025,500 US consumers per survey\r\n3,3,AI doctor chatbot,Least prefer 2026,60,percent,reported,2026,500 US consumers per survey\r\n",
+      "config": {
+        "THEME": {
+          "source": {
+            "figsize": [
+              10,
+              8.22
+            ],
+            "margins": {
+              "left": 0.035,
+              "right": 0.97,
+              "top": 0.85,
+              "bottom": 0.06
+            },
+            "title_size": 13,
+            "font_size": 11,
+            "note_color": "#606060",
+            "colors": [
+              "#d1d1ce",
+              "#a5a5a3",
+              "#ff666a",
+              "#cc0000"
+            ]
+          },
+          "neutral": {
+            "figsize": [
+              10,
+              8.22
+            ],
+            "margins": {
+              "left": 0.035,
+              "right": 0.97,
+              "top": 0.85,
+              "bottom": 0.06
+            },
+            "title_size": 13,
+            "font_size": 11,
+            "note_color": "#606060",
+            "colors": [
+              "#c6cbd0",
+              "#84909c",
+              "#a3c4b5",
+              "#39785f"
+            ]
+          }
+        },
+        "CONTEXT": {
+          "title": "Most and least preferred care channels for non-acute visits (%)",
+          "label_pad": 0.35,
+          "source_note": "Source: Bain US Front Line of Healthcare (June 2026) and Healthcare Consumer Survey (2025); n=500 each. Rounded values."
+        }
+      },
+      "command": "python chart.py --theme source --output source.png --dpi 200"
+    }
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "firm": "BCG",
+  "source_url": "https://www.bcg.com/publications/2026/ai-automation-reshape-manufacturing",
+  "published_date": "2026-11-23",
+  "collected_date": "2026-11-30",
+  "source_title": "How Technology, Geopolitics, and Energy Could Redraw the Global Manufacturing Map",
+  "figure_ref": "Exhibit 7",
+  "chart_key": "bcg_manufacturing_ex7",
+  "split_group": "https://www.bcg.com/publications/2026/ai-automation-reshape-manufacturing",
+  "data_observation_period": "2025 baseline MVA; scenario assumptions September 2026 tariffs",
+  "business_context": "서유럽 제조 부가가치의 시나리오별 규모를 비교한다. 2025년 실질 USD billion, 동일한 글로벌 MVA를 재배분한 모형이며 기준 MVA 2,595이다.",
+  "key_message": "생산성이 크게 향상되면 관세 보호의 상대적 가치가 양수에서 음수로 바뀔 수 있다.",
+  "insight_type": "Scenario interaction and sign reversal",
+  "chart_type": "Two-series scenario line chart with callouts",
+  "encoding": "공통 기준점에서 두 정책별 선을 연결한다. 민트·황갈색으로 정책을 구분하고 직접 수치, 양방향 화살표, 번호와 오른쪽 설명으로 차이를 강조한다. y축 수치 눈금은 원본처럼 생략한다.",
+  "data_spec": {
+    "fields": [
+      "order",
+      "category",
+      "no_tariffs",
+      "high_tariffs",
+      "unit",
+      "no_tariffs_provenance",
+      "high_tariffs_provenance",
+      "period"
+    ],
+    "rows": 6,
+    "provenance": "reported; differences computed from values",
+    "unit": "USD billion (real 2025)",
+    "period": "2025 baseline MVA; scenario assumptions September 2026 tariffs"
+  },
+  "data_recipe": [
+    "같은 기준연도 및 통화의 두 정책 시나리오를 정의한다.",
+    "각 생산성 가정에서 다른 조건을 고정하고 결과 MVA를 산출한다.",
+    "두 결과를 동일 순서에 배치하고 차이 high_tariffs - no_tariffs를 계산한다.",
+    "차이의 부호 반전과 기준 수준 비교를 확인한다."
+  ],
+  "message_conditions": "시나리오는 동일 글로벌 MVA와 무역 불균형·환율 고정 가정에 의존한다. 실현 시점, 투자비용, 시장 성장 및 상세 모형 입력은 미공개이며 예측·인과 추정이 아니다. x축은 순서형 시나리오이므로 선의 기울기를 실제 생산성 단위당 효과로 읽지 않는다.",
+  "design_moves": "공통 기준점에서 두 정책별 선을 연결한다. 민트·황갈색으로 정책을 구분하고 직접 수치, 양방향 화살표, 번호와 오른쪽 설명으로 차이를 강조한다. y축 수치 눈금은 원본처럼 생략한다.",
+  "reuse": "Trading 원가 절감 수준별 관세/물류 전략 또는 Agent 생산성별 구축 대안의 손익 비교.",
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "original_visual_checked": true,
+  "diff_notes": "원문 499px 이미지의 표시값을 읽었다. 제목, 글꼴, 설명문은 재작성; 축과 주석 위치 근사. 가속 시나리오의 설명을 원문의 의미에 맞춰 재작성했다. 눈금 없는 축과 시나리오 간 동일 간격을 유지했으며, y축의 절대 범위는 공개되지 않아 근사했다.",
+  "human_review": "pending",
+  "training_eligible": false,
+  "training_pair": {
+    "instruction": "서유럽 제조 부가가치의 시나리오별 규모를 비교한다. 2025년 실질 USD billion, 동일한 글로벌 MVA를 재배분한 모형이며 기준 MVA 2,595이다. 공통 기준점에서 두 정책별 선을 연결한다. 민트·황갈색으로 정책을 구분하고 직접 수치, 양방향 화살표, 번호와 오른쪽 설명으로 차이를 강조한다. y축 수치 눈금은 원본처럼 생략한다.",
+    "response": {
+      "code": "from pathlib import Path\nimport argparse, json\nimport pandas as pd\nimport matplotlib\nmatplotlib.use('Agg')\nimport matplotlib.pyplot as plt\nimport numpy as np\nBASE = Path(__file__).resolve().parent\nCONFIG = json.loads((BASE / 'config.json').read_text())\nTHEME, CONTEXT = CONFIG['THEME'], CONFIG['CONTEXT']\n\ndef render(data, theme, context):\n    c,t=context,theme\n    data=data.sort_values('order')\n    assert not data.duplicated(['order']).any()\n    x=np.arange(len(data)); a=data['no_tariffs'].to_numpy(); b=data['high_tariffs'].to_numpy()\n    fig,ax=plt.subplots(figsize=t['figsize']); fig.subplots_adjust(**t['margins'])\n    fig.text(.035,.95,c['title'],fontsize=t['title_size'],fontweight='medium',va='top')\n    fig.text(.035,.89,c['subtitle'],fontsize=t['font_size'],va='top')\n    for y,color,label in zip([a,b],t['colors'],c['series_labels']):\n        ax.plot(x,y,marker='o',ms=3,lw=1.7,color=color,label=label)\n    span=max(np.max([a,b])-min(np.min([a,b]),0),1)\n    for i,(v,w) in enumerate(zip(a,b)):\n        if i==0 and v==w:\n            ax.annotate(f'{v:,.0f}',(i,v),xytext=(-8,4),textcoords='offset points',ha='right',fontsize=t['font_size'])\n        else:\n            ax.annotate(f'{v:,.0f}',(i,v),xytext=(0,-13 if v<w else 6),textcoords='offset points',ha='center',fontsize=t['font_size'])\n            ax.annotate(f'{w:,.0f}',(i,w),xytext=(0,6 if w>v else -13),textcoords='offset points',ha='center',fontsize=t['font_size'])\n    for i in c['delta_indices']:\n        v,w=a[i],b[i]; ax.annotate('',(i+.05,w),(i+.05,v),arrowprops={'arrowstyle':'<->','color':t['note_color'],'lw':.75})\n        ax.text(i+.12,(v+w)/2,f'{w-v:+,.0f}',va='center',fontsize=t['font_size']-1,color=t['note_color'])\n    ax.set_xlim(-.25,len(x)-.55); ax.set_ylim(c.get('y_min',min(a.min(),b.min())*.65),max(a.max(),b.max())+c.get('y_headroom',400))\n    ax.set_xticks(x,data['category'],fontsize=t['font_size']); ax.set_yticks([]); ax.tick_params(length=0)\n    for s in ['right','top']: ax.spines[s].set_visible(False)\n    ax.spines['left'].set_color('#b4b8b5'); ax.spines['bottom'].set_color('#b4b8b5')\n    ax.set_xlabel(c['xlabel'],loc='right',fontsize=t['font_size']); ax.set_title(c['ylabel'],loc='left',fontsize=t['font_size']-1,pad=10)\n    ax.legend(loc='upper center',bbox_to_anchor=(.5,-.24),ncol=2,frameon=False,fontsize=t['font_size'])\n    for j,item in enumerate(c['callouts']):\n        idx=item['index']; ax.text(idx,-.19,str(j+1),transform=ax.get_xaxis_transform(),ha='center',va='center',fontsize=9,bbox={'boxstyle':'circle,pad=.27','fc':t['highlight'],'ec':'none'})\n        fig.text(.69,.77-j*.155,str(j+1),fontsize=10,bbox={'boxstyle':'circle,pad=.25','fc':t['highlight'],'ec':'none'},va='top')\n        fig.text(.735,.77-j*.155,item['title'],fontsize=t['font_size'],weight='bold',va='top')\n        fig.text(.735,.725-j*.155,item['body'].format(delta=b[idx]-a[idx],abs_delta=abs(b[idx]-a[idx])),fontsize=t['font_size']-1,va='top',linespacing=1.25)\n    fig.text(.035,.035,c['source_note'],fontsize=8,color=t['note_color'],va='bottom')\n    return fig\n\ndef main():\n    p = argparse.ArgumentParser()\n    p.add_argument('--data', type=Path, default=BASE / 'data.csv')\n    p.add_argument('--config', type=Path, default=BASE / 'config.json')\n    p.add_argument('--theme', choices=['source','neutral'], default='source')\n    p.add_argument('--output', type=Path, default=Path('source.png'))\n    p.add_argument('--dpi', type=int, default=200)\n    a = p.parse_args()\n    cfg = json.loads(a.config.read_text())\n    fig = render(pd.read_csv(a.data), cfg['THEME'][a.theme], cfg['CONTEXT'])\n    a.output.parent.mkdir(parents=True, exist_ok=True)\n    fig.savefig(a.output, dpi=a.dpi, facecolor=fig.get_facecolor())\n    plt.close(fig)\n\nif __name__ == '__main__':\n    main()\n",
+      "data_csv": "order,category,no_tariffs,high_tariffs,unit,no_tariffs_provenance,high_tariffs_provenance,period\r\n0,Baseline,2595,2595,USD billion (real 2025),reported,reported,2025 MVA simulated redistribution\r\n1,\"Current\n(1.0x)\",1491,2179,USD billion (real 2025),reported,reported,2025 MVA simulated redistribution\r\n2,\"Incremental\n(2.0x)\",1726,2344,USD billion (real 2025),reported,reported,2025 MVA simulated redistribution\r\n3,\"Medium\n(2.5x)\",1963,2428,USD billion (real 2025),reported,reported,2025 MVA simulated redistribution\r\n4,\"Accelerated\n(3.3x)\",2801,2858,USD billion (real 2025),reported,reported,2025 MVA simulated redistribution\r\n5,\"Radical\n(5.0x)\",3603,3288,USD billion (real 2025),reported,reported,2025 MVA simulated redistribution\r\n",
+      "config": {
+        "THEME": {
+          "source": {
+            "figsize": [
+              12,
+              7.6
+            ],
+            "margins": {
+              "left": 0.075,
+              "right": 0.645,
+              "top": 0.79,
+              "bottom": 0.25
+            },
+            "title_size": 19,
+            "font_size": 10,
+            "note_color": "#616763",
+            "colors": [
+              "#20b77a",
+              "#d3a16a"
+            ],
+            "highlight": "#91ee91"
+          },
+          "neutral": {
+            "figsize": [
+              12,
+              7.6
+            ],
+            "margins": {
+              "left": 0.075,
+              "right": 0.645,
+              "top": 0.79,
+              "bottom": 0.25
+            },
+            "title_size": 19,
+            "font_size": 10,
+            "note_color": "#616763",
+            "colors": [
+              "#256d8e",
+              "#b87938"
+            ],
+            "highlight": "#d6dfeb"
+          }
+        },
+        "CONTEXT": {
+          "title": "Productivity can turn tariff protection into a liability",
+          "subtitle": "Simulated Western European 2025 manufacturing value added under productivity and tariff scenarios",
+          "xlabel": "LABOR PRODUCTIVITY GAIN",
+          "ylabel": "MANUFACTURING VALUE ADDED (USD BILLIONS)",
+          "series_labels": [
+            "No tariffs",
+            "Large tariff increase (+25pp)"
+          ],
+          "y_min": 1000,
+          "y_headroom": 400,
+          "delta_indices": [
+            1,
+            3,
+            5
+          ],
+          "callouts": [
+            {
+              "index": 1,
+              "title": "No productivity gain",
+              "body": "Tariffs protect ${abs_delta:,.0f}bn\notherwise at risk."
+            },
+            {
+              "index": 3,
+              "title": "Medium gain",
+              "body": "Tariff benefit drops to\n${abs_delta:,.0f}bn."
+            },
+            {
+              "index": 4,
+              "title": "Accelerated gain",
+              "body": "Export constraints largely\noffset tariff protection."
+            },
+            {
+              "index": 5,
+              "title": "Radical gain",
+              "body": "Tariffs reduce MVA by\n${abs_delta:,.0f}bn."
+            }
+          ],
+          "source_note": "Source: BCG Manufacturing Competitiveness Advisor Tool; BCG Institute analysis.\nSimulations hold global 2025 MVA, trade imbalances and exchange rates constant; not forecasts."
+        }
+      },
+      "command": "python chart.py --theme source --output source.png --dpi 200"
+    }
+  }
+}

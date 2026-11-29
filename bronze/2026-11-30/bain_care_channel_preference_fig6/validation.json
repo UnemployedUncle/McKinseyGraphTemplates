@@ -1,0 +1,41 @@
+{
+  "validation_status": "verified",
+  "fidelity_score": 4.71,
+  "original_visual_checked": true,
+  "render_passed": true,
+  "data_checks_passed": true,
+  "reuse_test_passed": true,
+  "human_review": "pending",
+  "training_eligible": false,
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200"
+  ],
+  "python_version": "3.13.5",
+  "matplotlib_version": "3.10.8",
+  "pandas_version": "2.2.3",
+  "render_iterations": 2,
+  "tests": {
+    "isolated_unittest": "5/5 passed",
+    "full_repo_local_tests": "not run: network DNS unavailable"
+  },
+  "scores": {
+    "chart_type": 5,
+    "data_order": 5,
+    "axes": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 5,
+    "title_legend": 4,
+    "aspect_margins": 4
+  },
+  "score_rationale": {
+    "chart_type": "same structure as inspected image",
+    "data_order": "all displayed values and order preserved",
+    "axes": "same zero origin or no numeric ticks and categorical sequence; BCG vertical range approximated",
+    "color_emphasis": "source palette and mapping approximated",
+    "labels_annotations": "direct labels; BCG annotations paraphrased",
+    "title_legend": "title rewritten and legend layout approximated",
+    "aspect_margins": "similar aspect, typography and whitespace approximate"
+  },
+  "diff_notes": "원문 정적 썸네일과 비교; 제목 및 레이블 재작성, 글꼴과 여백 근사, 인터랙션 제외."
+}

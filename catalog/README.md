@@ -99,5 +99,7 @@
 | bronze | [20261128_bcg_manufacturing_scenario_range_ex2](../bronze/2026-11-28/bcg_manufacturing_scenario_range_ex2) | pending | verified |
 | bronze | [20261129_bain_healthcare_digital_benchmark_fig4](../bronze/2026-11-29/bain_healthcare_digital_benchmark_fig4) | pending | verified |
 | bronze | [20261129_bcg_western_europe_jobs_waterfall_ex5](../bronze/2026-11-29/bcg_western_europe_jobs_waterfall_ex5) | pending | verified |
+| bronze | [20261130_bain_care_channel_preference_fig6](../bronze/2026-11-30/bain_care_channel_preference_fig6) | pending | verified |
+| bronze | [20261130_bcg_tariff_productivity_ex7](../bronze/2026-11-30/bcg_tariff_productivity_ex7) | pending | verified |
 
 검수할 정확한 payload_sha256은 각 manifest.json과 index.json에서 확인합니다.
