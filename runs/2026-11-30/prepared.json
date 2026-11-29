@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-30",
+  "started_at": "2026-11-30T03:17:26+09:00",
+  "completed_at": "2026-11-30T03:26:14+09:00",
+  "prepared_complete": false,
+  "delivery_ready": true,
+  "delivered": false,
+  "target": 3,
+  "completed": 2,
+  "new_original_verified": 2,
+  "counts": {
+    "bronze": 97,
+    "silver": 0,
+    "gold": 0
+  },
+  "original_verified_total": 30,
+  "bronze_commit": "5d81531d3635f2ce58462374eadf3da3df6090e3",
+  "base_head": "fce069cf96b5d94347956238625a9c76dee9676e",
+  "templates": [
+    {
+      "path": "bronze/2026-11-30/bain_care_channel_preference_fig6",
+      "payload_sha256": "66cc3e253f3d42d058bc2dd07f606f09816c3810fe4fc37b028c691e5530d554",
+      "fidelity_score": 4.71
+    },
+    {
+      "path": "bronze/2026-11-30/bcg_tariff_productivity_ex7",
+      "payload_sha256": "cf4d7db51ca71fcd6f58ffbbd3d16a147e86d501ad4b237285758144a01e900f",
+      "fidelity_score": 4.57
+    }
+  ],
+  "archive": {
+    "filename": "Consulting_Graph_Template_2026-11-30_PREPARED.zip",
+    "sha256": "4812b36bed5efd418f5bfafb2fd195e2b1980a8de04d46b3444c46cdf6ee8fc1",
+    "bytes": 829721,
+    "file_count": 23
+  },
+  "checks": {
+    "unit_tests": "5/5 passed (isolated)",
+    "png_count": 4,
+    "file_sha256_matches": 14,
+    "payload_sha256_matches": 2,
+    "remote_blob_sha_matches": 16,
+    "catalog_rows": 97,
+    "catalog_jsonl_match": true,
+    "full_repo_local_tests": "not run; network DNS unavailable",
+    "actions_run_id": 46295072106,
+    "actions_status": "in_progress"
+  },
+  "exclusions": {
+    "McKinsey": "No eligible new original quantitative image confirmed after 7/30-day search; existing banking PDF Exhibit 3 duplicate."
+  }
+}
