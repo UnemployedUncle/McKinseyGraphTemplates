@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-01",
+  "started_at": "2026-12-01T03:17:45+09:00",
+  "completed_at": "2026-12-01T03:26:44+09:00",
+  "prepared_complete": false,
+  "delivery_ready": true,
+  "delivered": false,
+  "target": 3,
+  "completed": 2,
+  "new_original_verified": 2,
+  "counts": {
+    "bronze": 99,
+    "silver": 0,
+    "gold": 0
+  },
+  "original_verified_total": 32,
+  "bronze_commit": "63cd038141541173f583452c980bcdfa62311165",
+  "base_head": "68bd18ef7706570d1d4e9f08e285dba075ba07d0",
+  "templates": [
+    {
+      "path": "bronze/2026-12-01/bain_healthcare_preference_drivers_fig1",
+      "payload_sha256": "e8f2056d010768081208b142f69a181733fe78187d96daf5478e8c9ba329e50a",
+      "fidelity_score": 4.57
+    },
+    {
+      "path": "bronze/2026-12-01/bcg_dc_supply_mix_slide2",
+      "payload_sha256": "61f96df20c7fe59d9716a648f7f9c2158aafba507437f374e5c011c6f772009a",
+      "fidelity_score": 4.57
+    }
+  ],
+  "archive": {
+    "filename": "Consulting_Graph_Template_2026-12-01_PREPARED.zip",
+    "sha256": "d607dc9c648eaa73ee0a5bc3413924af23d0585256ca98fb91cefaeb991a40be",
+    "bytes": 871104,
+    "file_count": 24
+  },
+  "checks": {
+    "unit_tests": "6/6 passed (isolated)",
+    "png_count": 4,
+    "file_sha256_matches": 14,
+    "payload_sha256_matches": 2,
+    "remote_blob_sha_matches": 16,
+    "catalog_rows": 99,
+    "catalog_jsonl_match": true,
+    "full_repo_local_tests": "not run; network DNS unavailable; remote ingest and catalog functions copied into isolated test; new catalog rows merged with existing remote catalog",
+    "actions_run_id": 46484308891,
+    "actions_status": "in_progress",
+    "actions_conclusion": null
+  },
+  "exclusions": {
+    "McKinsey": "No eligible original chart confirmed in 7/30-day search; banking PDF previously used exhibits 1–3, other web-only exhibits not accessible; rural healthcare PDF link returned HTML."
+  }
+}
