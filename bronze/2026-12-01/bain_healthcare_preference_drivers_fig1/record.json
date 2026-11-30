@@ -1,0 +1,118 @@
+{
+  "firm": "Bain",
+  "source_url": "https://www.bain.com/insights/in-us-healthcare-consumer-loyalty-is-up-for-grabs-us-front-line-of-healthcare-2026/",
+  "source_title": "In US Healthcare, Consumer Loyalty Is Up for Grabs",
+  "published_date": "2026-11-16",
+  "figure_ref": "Figure 1",
+  "chart_key": "bain_healthcare_fig1",
+  "split_group": "https://www.bain.com/insights/in-us-healthcare-consumer-loyalty-is-up-for-grabs-us-front-line-of-healthcare-2026/",
+  "data_observation_period": "June 2026",
+  "business_context": "의료기관 선택과 충성도",
+  "key_message": "신뢰하는 의료진(79%)과 진료 이력 이해(65%)가 가격(25%)보다 더 자주 선호 이유로 언급되므로 연속성과 신뢰를 우선 개선해야 한다.",
+  "insight_type": "ranked preference drivers",
+  "chart_type": "selectively highlighted horizontal bar",
+  "encoding": {
+    "x": "percent",
+    "y": "category descending",
+    "color": "highlight top two",
+    "size": "bar length",
+    "labels": "direct",
+    "axis": "common zero, no ticks"
+  },
+  "data_spec": {
+    "unit": "percent",
+    "survey_n": 500,
+    "denominator": "survey overall n=500; chart-specific eligible n not disclosed",
+    "provenance": "reported",
+    "period": "2026-06",
+    "sum_constraint": "none; multiple reasons"
+  },
+  "data_recipe": [
+    "동일한 설문 질문·분모를 정의한다.",
+    "응답 이유별 비중을 산출하고 내림차순 정렬한다.",
+    "전략적으로 같은 묶음을 highlight로 지정한다.",
+    "직접 레이블을 표시한다."
+  ],
+  "message_conditions": [
+    "동일 질문과 응답 모집단",
+    "빈도는 인과적 중요도나 지불 의사와 같지 않음",
+    "표본 오차 및 문항별 분모 상세 미공개"
+  ],
+  "design_moves": [
+    "색을 두 이유에만 집중",
+    "0부터 시작하는 길이 비교",
+    "긴 항목명 줄바꿈",
+    "축 눈금 대신 직접 백분율"
+  ],
+  "reuse": "Agent 선호 이유와 사용자 유지 요인 비교",
+  "diff_notes": "문구·글꼴·여백 근사, 정적 이미지이며 원본 상호작용 미구현",
+  "collected_date": "2026-12-01",
+  "human_review": "pending",
+  "training_eligible": false,
+  "original_visual_checked": true,
+  "training_pair": {
+    "instruction": "신뢰하는 의료진(79%)과 진료 이력 이해(65%)가 가격(25%)보다 더 자주 선호 이유로 언급되므로 연속성과 신뢰를 우선 개선해야 한다. selectively highlighted horizontal bar를 공개 데이터와 설정으로 재현한다.",
+    "response": {
+      "code": "from pathlib import Path\nimport argparse, json\nimport pandas as pd\nimport matplotlib\nmatplotlib.use('Agg')\nimport matplotlib.pyplot as plt\nimport numpy as np\nBASE = Path(__file__).resolve().parent\nCONFIG = json.loads((BASE / 'config.json').read_text(encoding='utf-8'))\nTHEME, CONTEXT = CONFIG['THEME'], CONFIG['CONTEXT']\n\ndef render(data, theme, context):\n    d = data.sort_values('order')\n    if d.category.duplicated().any() or not d.value.between(0, 100).all():\n        raise ValueError('Expected unique categories and percentages in [0,100]')\n    fig, ax = plt.subplots(figsize=theme['figsize'], facecolor=theme['background'])\n    ax.set_facecolor(theme['background'])\n    fig.subplots_adjust(**theme['margins'])\n    y = np.arange(len(d))\n    colors = [theme['highlight'] if flag else theme['base'] for flag in d.highlight]\n    ax.barh(y, d.value, color=colors, height=theme['bar_height'])\n    ax.set_yticks(y, d.category, fontsize=theme['font_size'])\n    ax.invert_yaxis()\n    ax.set_xlim(0, max(context['xmax'], float(d.value.max())*1.08))\n    ax.set_xticks([])\n    ax.tick_params(axis='y', length=0, pad=7)\n    for s in ax.spines.values(): s.set_visible(False)\n    ax.axvline(0, color=theme['baseline'], lw=.8)\n    for yy, val in zip(y,d.value):\n        ax.annotate(f'{val:g}{context[\"unit_suffix\"]}', (val,yy), xytext=(3,0),\n                    textcoords='offset points', va='center', fontsize=theme['font_size'])\n    fig.text(theme['title_x'], theme['title_y'], context['title'], fontsize=theme['title_size'], va='top')\n    return fig\n\nif __name__ == '__main__':\n    p = argparse.ArgumentParser()\n    p.add_argument('--data', type=Path, default=BASE/'data.csv')\n    p.add_argument('--config', type=Path, default=BASE/'config.json')\n    p.add_argument('--theme', choices=['source','neutral'], default='source')\n    p.add_argument('--output', type=Path, default=BASE/'source.png')\n    p.add_argument('--dpi', type=int, default=200)\n    a = p.parse_args()\n    cfg = json.loads(a.config.read_text(encoding='utf-8'))\n    fig = render(pd.read_csv(a.data), cfg['THEME'][a.theme], cfg['CONTEXT'])\n    a.output.parent.mkdir(parents=True, exist_ok=True)\n    fig.savefig(a.output, dpi=a.dpi, facecolor=fig.get_facecolor())\n    plt.close(fig)\n",
+      "data_csv": "order,category,value,highlight,unit,provenance,period,denominator\n0,Trusted provider,79,1,percent,reported,2026-06,500 US consumers (survey overall)\n1,\"Providers know my\ncomplete history\",65,1,percent,reported,2026-06,500 US consumers (survey overall)\n2,\"Care quality and\nreputation\",60,0,percent,reported,2026-06,500 US consumers (survey overall)\n3,\"Records and history\nin one place\",59,0,percent,reported,2026-06,500 US consumers (survey overall)\n4,\"Good experiences\nacross services\",55,0,percent,reported,2026-06,500 US consumers (survey overall)\n5,Coordinated care,50,0,percent,reported,2026-06,500 US consumers (survey overall)\n6,Convenient location,47,0,percent,reported,2026-06,500 US consumers (survey overall)\n7,\"Best financial\nchoice\",25,0,percent,reported,2026-06,500 US consumers (survey overall)\n",
+      "config": {
+        "THEME": {
+          "source": {
+            "figsize": [
+              10,
+              5
+            ],
+            "background": "#FFFFFF",
+            "margins": {
+              "left": 0.176,
+              "right": 0.995,
+              "bottom": 0.055,
+              "top": 0.885
+            },
+            "highlight": "#CC0000",
+            "base": "#D0D0CE",
+            "baseline": "#A4A4A4",
+            "font_size": 11,
+            "title_size": 13,
+            "title_x": 0.012,
+            "title_y": 0.97,
+            "bar_height": 0.8
+          },
+          "neutral": {
+            "figsize": [
+              10,
+              5
+            ],
+            "background": "#FFFFFF",
+            "margins": {
+              "left": 0.176,
+              "right": 0.995,
+              "bottom": 0.055,
+              "top": 0.885
+            },
+            "highlight": "#267A62",
+            "base": "#C4CECA",
+            "baseline": "#A4A4A4",
+            "font_size": 11,
+            "title_size": 13,
+            "title_x": 0.012,
+            "title_y": 0.97,
+            "bar_height": 0.8
+          }
+        },
+        "CONTEXT": {
+          "title": "Why consumers prefer a health system (% of respondents)",
+          "xmax": 83,
+          "unit_suffix": "%"
+        }
+      },
+      "commands": [
+        "pip install -r requirements.txt",
+        "python chart.py --theme source --output source.png --dpi 200",
+        "python chart.py --theme neutral --output neutral.png --dpi 200"
+      ]
+    }
+  },
+  "validation_status": "verified",
+  "fidelity_score": 4.57
+}

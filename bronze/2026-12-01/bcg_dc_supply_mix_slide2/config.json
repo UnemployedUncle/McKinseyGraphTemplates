@@ -1,0 +1,100 @@
+{
+  "THEME": {
+    "source": {
+      "figsize": [
+        12.4,
+        7.36
+      ],
+      "background": "#FAFBF7",
+      "panel_ratios": [
+        1.15,
+        1
+      ],
+      "margins": {
+        "left": 0.05,
+        "right": 0.97,
+        "top": 0.78,
+        "bottom": 0.19,
+        "wspace": 0.12
+      },
+      "colors": [
+        "#00565A",
+        "#00848B",
+        "#25A8AE",
+        "#8CD6DB"
+      ],
+      "label_colors": [
+        "#FFFFFF",
+        "#FFFFFF",
+        "#FFFFFF",
+        "#163B3E"
+      ],
+      "font_size": 10,
+      "label_size": 9,
+      "small_size": 8,
+      "title_size": 21,
+      "bar_width": 0.72
+    },
+    "neutral": {
+      "figsize": [
+        12.4,
+        7.36
+      ],
+      "background": "#FFFFFF",
+      "panel_ratios": [
+        1.15,
+        1
+      ],
+      "margins": {
+        "left": 0.05,
+        "right": 0.97,
+        "top": 0.78,
+        "bottom": 0.19,
+        "wspace": 0.12
+      },
+      "colors": [
+        "#245D4B",
+        "#417C69",
+        "#75A699",
+        "#BDD9CF"
+      ],
+      "label_colors": [
+        "white",
+        "white",
+        "#183C34",
+        "#183C34"
+      ],
+      "font_size": 10,
+      "label_size": 9,
+      "small_size": 8,
+      "title_size": 21,
+      "bar_width": 0.72
+    }
+  },
+  "CONTEXT": {
+    "title": "Global data center supply could reach\nabout 286 GW by 2031",
+    "left_title": "Base-case global data center supply (GW)",
+    "right_title": "Drivers of data center demand",
+    "cagr_title": "CAGR 2025–31",
+    "series": [
+      "ai_chips",
+      "hpc",
+      "traditional_other",
+      "cpu"
+    ],
+    "display_names": [
+      "AI chips",
+      "High-performance computing",
+      "Other traditional components",
+      "CPUs"
+    ],
+    "descriptions": [
+      "Training and inference",
+      "",
+      "Storage and other components",
+      "Including agentic orchestration"
+    ],
+    "rounding_tolerance": 1,
+    "footnote": "Source: BCG analysis (September 2026). Figures are modeled critical IT load; totals may differ from displayed components due to rounding.\nExcludes China DC supply and cryptocurrency systems shown in the source definition. CAGR on left is derived from reported 2025 and 2031 totals."
+  }
+}

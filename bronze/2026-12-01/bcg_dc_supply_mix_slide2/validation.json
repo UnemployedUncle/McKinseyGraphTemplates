@@ -1,0 +1,73 @@
+{
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "render_passed": true,
+  "data_checks_passed": true,
+  "reuse_test_passed": true,
+  "original_visual_checked": true,
+  "original_comparison_passed": true,
+  "human_review": "pending",
+  "iterations": 2,
+  "commands": [
+    "python chart.py --theme source --output <artifact>/source.png --dpi 200",
+    "python chart.py --theme neutral --output <artifact>/neutral.png --dpi 200",
+    "PYTHONDONTWRITEBYTECODE=1 python test_new.py"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5"
+  },
+  "checks": {
+    "unit_tests": "6/6 passed in isolated environment",
+    "visual_inspection": "Both themes inspected in contact sheet after rerender",
+    "data": "All 39 reported values; 1 GW rounding differences preserved; derived overall CAGR rounds to 22%",
+    "reuse": "Changed title and value rendered; negative input rejected"
+  },
+  "scores": {
+    "type": 5,
+    "data_and_order": 5,
+    "axes": 5,
+    "color_and_emphasis": 4,
+    "labels_and_annotations": 5,
+    "title_and_legend": 4,
+    "proportions_and_margins": 4
+  },
+  "score_rationale": [
+    "Chart type matches",
+    "All displayed numbers and order retained",
+    "Common zero baseline; no numeric ticks as original",
+    "Semantic color grouping matches; palette approximate",
+    "Direct component and total labels, CAGR arrow and cards",
+    "Title paraphrased; typography approximated",
+    "Margins and aspect ratio approximate"
+  ],
+  "diff_notes": "499px 원본에서 레이블 직접 확인; 원본 폰트·제목·카드 여백과 화살표 근사; 원본 +22% 전체 CAGR은 끝값에서 도출한 반올림 값과 일치",
+  "iteration_notes": [
+    "Initial render of both themes",
+    "Adjusted top/bottom and two-line headline; confirmed both themes"
+  ],
+  "images": [
+    {
+      "theme": "source",
+      "width": 2480,
+      "height": 1472,
+      "dpi": [
+        199.9996,
+        199.9996
+      ],
+      "sha256": "eb24141bcc767b2493aecc9e71451220862fa248614a5dccd097240cafc6a463"
+    },
+    {
+      "theme": "neutral",
+      "width": 2480,
+      "height": 1472,
+      "dpi": [
+        199.9996,
+        199.9996
+      ],
+      "sha256": "0bc9f546aae0f6338feba705f4e20aba4922877c2073f8e4f600626f4fd3df70"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "counts": {
-    "bronze": 97,
+    "bronze": 99,
     "silver": 0,
     "gold": 0
   },
@@ -1360,6 +1360,34 @@
       "source_url": "https://www.bcg.com/publications/2026/ai-automation-reshape-manufacturing",
       "figure_ref": "Exhibit 7",
       "key_message": "생산성이 크게 향상되면 관세 보호의 상대적 가치가 양수에서 음수로 바뀔 수 있다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261201_bain_healthcare_preference_drivers_fig1",
+      "tier": "bronze",
+      "path": "bronze/2026-12-01/bain_healthcare_preference_drivers_fig1",
+      "contract": "render-v1",
+      "payload_sha256": "e8f2056d010768081208b142f69a181733fe78187d96daf5478e8c9ba329e50a",
+      "human_review": "pending",
+      "source_url": "https://www.bain.com/insights/in-us-healthcare-consumer-loyalty-is-up-for-grabs-us-front-line-of-healthcare-2026/",
+      "figure_ref": "Figure 1",
+      "key_message": "신뢰하는 의료진(79%)과 진료 이력 이해(65%)가 가격(25%)보다 더 자주 선호 이유로 언급되므로 연속성과 신뢰를 우선 개선해야 한다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261201_bcg_dc_supply_mix_slide2",
+      "tier": "bronze",
+      "path": "bronze/2026-12-01/bcg_dc_supply_mix_slide2",
+      "contract": "render-v1",
+      "payload_sha256": "61f96df20c7fe59d9716a648f7f9c2158aafba507437f374e5c011c6f772009a",
+      "human_review": "pending",
+      "source_url": "https://www.bcg.com/publications/2026/ai-data-center-supply-demand-outlook",
+      "figure_ref": "Slideshow asset 02 — Global DC supply by workload, 2025–2031",
+      "key_message": "글로벌 데이터센터 공급은 2025년 88GW에서 2031년 약 286GW로 확대될 전망이며 AI 칩 관련 부하가 주요 증가 요인이다.",
       "historical_agent_status": "verified",
       "historical_agent_score": 4.57,
       "training_eligible": false

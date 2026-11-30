@@ -1,0 +1,166 @@
+{
+  "firm": "BCG",
+  "source_url": "https://www.bcg.com/publications/2026/ai-data-center-supply-demand-outlook",
+  "source_title": "How the AI Compute Shortage Will Create Winners and Losers",
+  "published_date": "2026-11-20",
+  "figure_ref": "Slideshow asset 02 — Global DC supply by workload, 2025–2031",
+  "chart_key": "https://www.bcg.com/publications/2026/ai-data-center-supply-demand-outlook#slideshow-asset-02",
+  "split_group": "https://www.bcg.com/publications/2026/ai-data-center-supply-demand-outlook",
+  "data_observation_period": "September 2026 model; 2025–2031",
+  "business_context": "AI compute 인프라 공급 규모와 구성",
+  "key_message": "글로벌 데이터센터 공급은 2025년 88GW에서 2031년 약 286GW로 확대될 전망이며 AI 칩 관련 부하가 주요 증가 요인이다.",
+  "insight_type": "growth and composition",
+  "chart_type": "stacked columns with aligned driver CAGR cards",
+  "encoding": {
+    "x": "year",
+    "y": "critical IT load GW",
+    "color": "workload",
+    "size": "component height",
+    "annotations": "reported totals, derived overall CAGR, reported driver CAGR"
+  },
+  "data_spec": {
+    "unit": "GW and CAGR percent",
+    "denominator": "global critical IT load excluding China and cryptocurrency systems per source",
+    "sample": "model, >18,000 tasks and >400 executives for enterprise adoption; exact component equations undisclosed",
+    "provenance": "reported for components, totals, right CAGR; overall CAGR derived from endpoints"
+  },
+  "data_recipe": [
+    "동일 부하 기준의 연도별 워크로드 구성요소를 수집한다.",
+    "공개 총량과 표시 구성 합계를 분리한다.",
+    "누적 막대의 bottom을 데이터로 계산한다.",
+    "기간과 끝값으로 전체 CAGR을 산출한다.",
+    "동일 분류의 수요 CAGR을 별도 패널에 표시한다."
+  ],
+  "message_conditions": [
+    "일관된 정의와 기간",
+    "전망은 모델 시나리오이며 실측 아님",
+    "공급 구성과 수요 CAGR은 서로 다른 지표",
+    "반올림 오차와 범위 제외를 유지"
+  ],
+  "design_moves": [
+    "누적 막대로 총량과 믹스를 함께 표현",
+    "동일 색상으로 오른쪽 수요 변수 대응",
+    "총량과 CAGR을 직접 표시",
+    "구성요소와 총량 반올림 차이 보존"
+  ],
+  "reuse": "Agent 인프라 capacity planning 및 워크로드별 성장 동인 비교",
+  "diff_notes": "499px 원본에서 레이블 직접 확인; 원본 폰트·제목·카드 여백과 화살표 근사; 원본 +22% 전체 CAGR은 끝값에서 도출한 반올림 값과 일치",
+  "collected_date": "2026-12-01",
+  "human_review": "pending",
+  "training_eligible": false,
+  "original_visual_checked": true,
+  "training_pair": {
+    "instruction": "글로벌 데이터센터 공급은 2025년 88GW에서 2031년 약 286GW로 확대될 전망이며 AI 칩 관련 부하가 주요 증가 요인이다. stacked columns with aligned driver CAGR cards를 공개 데이터와 설정으로 재현한다.",
+    "response": {
+      "code": "from pathlib import Path\nimport argparse, json\nimport pandas as pd\nimport matplotlib\nmatplotlib.use('Agg')\nimport matplotlib.pyplot as plt\nimport numpy as np\nBASE = Path(__file__).resolve().parent\nCONFIG = json.loads((BASE / 'config.json').read_text(encoding='utf-8'))\nTHEME, CONTEXT = CONFIG['THEME'], CONFIG['CONTEXT']\n\nfrom matplotlib.patches import FancyBboxPatch\n\ndef render(data, theme, context):\n    series = context['series']\n    stack = data[data.kind=='component'].pivot(index='year',columns='series',values='value').sort_index()[series]\n    totals = data[data.kind=='total'].set_index('year').value.reindex(stack.index)\n    cagr = data[data.kind=='cagr'].set_index('series').value.reindex(series)\n    if stack.isna().any().any() or totals.isna().any() or cagr.isna().any() or (stack<0).any().any():\n        raise ValueError('Incomplete or negative component data')\n    if (abs(stack.sum(axis=1)-totals)>context['rounding_tolerance']).any():\n        raise ValueError('Reported totals exceed rounding tolerance')\n    fig = plt.figure(figsize=theme['figsize'],facecolor=theme['background'])\n    gs = fig.add_gridspec(1,2,width_ratios=theme['panel_ratios'],**theme['margins'])\n    ax, side = fig.add_subplot(gs[0,0]), fig.add_subplot(gs[0,1])\n    for a in (ax,side): a.set_facecolor(theme['background'])\n    x=np.arange(len(stack)); bottom=np.zeros(len(stack))\n    for i,s in enumerate(series):\n        values=stack[s].to_numpy()\n        ax.bar(x,values,bottom=bottom,width=theme['bar_width'],color=theme['colors'][i])\n        for xx,lo,v in zip(x,bottom,values):\n            ax.text(xx,lo+v/2,f'{v:g}',ha='center',va='center',fontsize=theme['label_size'],color=theme['label_colors'][i])\n        bottom+=values\n    for xx,t,h in zip(x,totals,bottom):\n        ax.annotate(f'{t:g}',(xx,h),xytext=(0,4),textcoords='offset points',ha='center',fontsize=theme['font_size'],fontweight='bold')\n    ax.set_ylim(0,max(totals)*1.22); ax.set_xlim(-.65,len(x)-.35)\n    ax.set_xticks(x,stack.index.astype(int),fontsize=theme['font_size']); ax.set_yticks([]); ax.tick_params(length=0)\n    for sp in ax.spines.values(): sp.set_visible(False)\n    ax.spines['bottom'].set_visible(True); ax.spines['bottom'].set_color('#888888')\n    ax.set_title(context['left_title'],loc='left',fontsize=theme['font_size']+2,fontweight='bold')\n    slope=(totals.iloc[-1]/totals.iloc[0])**(1/(int(stack.index[-1])-int(stack.index[0])))-1\n    y0=totals.iloc[0]+max(totals)*.18; y1=totals.iloc[-1]+max(totals)*.12\n    ax.annotate('',xy=(x[-1],y1),xytext=(x[0],y0),arrowprops={'arrowstyle':'->','color':'#666666','lw':1})\n    ax.text(np.mean(x),(y0+y1)/2,f'+{slope:.0%} CAGR',ha='center',va='center',fontsize=theme['font_size'],fontweight='bold',color='white',bbox={'facecolor':theme['colors'][0],'edgecolor':'none','pad':3})\n    side.set_axis_off(); side.set_xlim(0,1); side.set_ylim(0,1)\n    side.text(0,1.025,context['right_title'],fontsize=theme['font_size']+2,fontweight='bold')\n    side.text(.99,1.025,context['cagr_title'],ha='right',fontsize=theme['font_size'])\n    for row,i in enumerate(reversed(range(len(series)))):\n        s=series[i]; y=.78-row*.235\n        side.add_patch(FancyBboxPatch((0,y),1,.19,boxstyle='round,pad=0.0,rounding_size=.045',facecolor=theme['colors'][i],edgecolor='none'))\n        side.text(.025,y+.125,context['display_names'][i],fontsize=theme['font_size'],fontweight='bold',color=theme['label_colors'][i])\n        side.text(.025,y+.047,context['descriptions'][i],fontsize=theme['small_size'],color=theme['label_colors'][i])\n        side.text(.97,y+.11,f'+{cagr[s]:g}%',ha='right',va='center',fontsize=theme['title_size']-2,color=theme['label_colors'][i])\n    fig.text(.04,.96,context['title'],fontsize=theme['title_size'],va='top',fontfamily='serif')\n    fig.text(.04,.04,context['footnote'],fontsize=theme['small_size'],va='bottom')\n    return fig\n\nif __name__ == '__main__':\n    p = argparse.ArgumentParser()\n    p.add_argument('--data', type=Path, default=BASE/'data.csv')\n    p.add_argument('--config', type=Path, default=BASE/'config.json')\n    p.add_argument('--theme', choices=['source','neutral'], default='source')\n    p.add_argument('--output', type=Path, default=BASE/'source.png')\n    p.add_argument('--dpi', type=int, default=200)\n    a = p.parse_args()\n    cfg = json.loads(a.config.read_text(encoding='utf-8'))\n    fig = render(pd.read_csv(a.data), cfg['THEME'][a.theme], cfg['CONTEXT'])\n    a.output.parent.mkdir(parents=True, exist_ok=True)\n    fig.savefig(a.output, dpi=a.dpi, facecolor=fig.get_facecolor())\n    plt.close(fig)\n",
+      "data_csv": "year,kind,series,value,unit,provenance,status,denominator\n2025,component,ai_chips,19,GW,reported,baseline,global data center critical IT load\n2025,component,hpc,5,GW,reported,baseline,global data center critical IT load\n2025,component,traditional_other,36,GW,reported,baseline,global data center critical IT load\n2025,component,cpu,28,GW,reported,baseline,global data center critical IT load\n2025,total,total,88,GW,reported,baseline,global data center critical IT load\n2026,component,ai_chips,30,GW,reported,estimate,global data center critical IT load\n2026,component,hpc,7,GW,reported,estimate,global data center critical IT load\n2026,component,traditional_other,40,GW,reported,estimate,global data center critical IT load\n2026,component,cpu,30,GW,reported,estimate,global data center critical IT load\n2026,total,total,107,GW,reported,estimate,global data center critical IT load\n2027,component,ai_chips,48,GW,reported,forecast,global data center critical IT load\n2027,component,hpc,10,GW,reported,forecast,global data center critical IT load\n2027,component,traditional_other,42,GW,reported,forecast,global data center critical IT load\n2027,component,cpu,32,GW,reported,forecast,global data center critical IT load\n2027,total,total,132,GW,reported,forecast,global data center critical IT load\n2028,component,ai_chips,67,GW,reported,forecast,global data center critical IT load\n2028,component,hpc,14,GW,reported,forecast,global data center critical IT load\n2028,component,traditional_other,44,GW,reported,forecast,global data center critical IT load\n2028,component,cpu,35,GW,reported,forecast,global data center critical IT load\n2028,total,total,161,GW,reported,forecast,global data center critical IT load\n2029,component,ai_chips,92,GW,reported,forecast,global data center critical IT load\n2029,component,hpc,18,GW,reported,forecast,global data center critical IT load\n2029,component,traditional_other,47,GW,reported,forecast,global data center critical IT load\n2029,component,cpu,39,GW,reported,forecast,global data center critical IT load\n2029,total,total,197,GW,reported,forecast,global data center critical IT load\n2030,component,ai_chips,120,GW,reported,forecast,global data center critical IT load\n2030,component,hpc,22,GW,reported,forecast,global data center critical IT load\n2030,component,traditional_other,50,GW,reported,forecast,global data center critical IT load\n2030,component,cpu,45,GW,reported,forecast,global data center critical IT load\n2030,total,total,238,GW,reported,forecast,global data center critical IT load\n2031,component,ai_chips,153,GW,reported,forecast,global data center critical IT load\n2031,component,hpc,26,GW,reported,forecast,global data center critical IT load\n2031,component,traditional_other,54,GW,reported,forecast,global data center critical IT load\n2031,component,cpu,53,GW,reported,forecast,global data center critical IT load\n2031,total,total,286,GW,reported,forecast,global data center critical IT load\n,cagr,ai_chips,43,percent,reported,2025-2031 modeled,global data center demand driver\n,cagr,hpc,33,percent,reported,2025-2031 modeled,global data center demand driver\n,cagr,traditional_other,6,percent,reported,2025-2031 modeled,global data center demand driver\n,cagr,cpu,11,percent,reported,2025-2031 modeled,global data center demand driver\n",
+      "config": {
+        "THEME": {
+          "source": {
+            "figsize": [
+              12.4,
+              7.36
+            ],
+            "background": "#FAFBF7",
+            "panel_ratios": [
+              1.15,
+              1
+            ],
+            "margins": {
+              "left": 0.05,
+              "right": 0.97,
+              "top": 0.78,
+              "bottom": 0.19,
+              "wspace": 0.12
+            },
+            "colors": [
+              "#00565A",
+              "#00848B",
+              "#25A8AE",
+              "#8CD6DB"
+            ],
+            "label_colors": [
+              "#FFFFFF",
+              "#FFFFFF",
+              "#FFFFFF",
+              "#163B3E"
+            ],
+            "font_size": 10,
+            "label_size": 9,
+            "small_size": 8,
+            "title_size": 21,
+            "bar_width": 0.72
+          },
+          "neutral": {
+            "figsize": [
+              12.4,
+              7.36
+            ],
+            "background": "#FFFFFF",
+            "panel_ratios": [
+              1.15,
+              1
+            ],
+            "margins": {
+              "left": 0.05,
+              "right": 0.97,
+              "top": 0.78,
+              "bottom": 0.19,
+              "wspace": 0.12
+            },
+            "colors": [
+              "#245D4B",
+              "#417C69",
+              "#75A699",
+              "#BDD9CF"
+            ],
+            "label_colors": [
+              "white",
+              "white",
+              "#183C34",
+              "#183C34"
+            ],
+            "font_size": 10,
+            "label_size": 9,
+            "small_size": 8,
+            "title_size": 21,
+            "bar_width": 0.72
+          }
+        },
+        "CONTEXT": {
+          "title": "Global data center supply could reach\nabout 286 GW by 2031",
+          "left_title": "Base-case global data center supply (GW)",
+          "right_title": "Drivers of data center demand",
+          "cagr_title": "CAGR 2025–31",
+          "series": [
+            "ai_chips",
+            "hpc",
+            "traditional_other",
+            "cpu"
+          ],
+          "display_names": [
+            "AI chips",
+            "High-performance computing",
+            "Other traditional components",
+            "CPUs"
+          ],
+          "descriptions": [
+            "Training and inference",
+            "",
+            "Storage and other components",
+            "Including agentic orchestration"
+          ],
+          "rounding_tolerance": 1,
+          "footnote": "Source: BCG analysis (September 2026). Figures are modeled critical IT load; totals may differ from displayed components due to rounding.\nExcludes China DC supply and cryptocurrency systems shown in the source definition. CAGR on left is derived from reported 2025 and 2031 totals."
+        }
+      },
+      "commands": [
+        "pip install -r requirements.txt",
+        "python chart.py --theme source --output source.png --dpi 200",
+        "python chart.py --theme neutral --output neutral.png --dpi 200"
+      ]
+    }
+  },
+  "validation_status": "verified",
+  "fidelity_score": 4.57
+}

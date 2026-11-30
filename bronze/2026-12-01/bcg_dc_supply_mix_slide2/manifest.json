@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261201_bcg_dc_supply_mix_slide2",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-11-30T18:24:48.704228+00:00",
+  "source_url": "https://www.bcg.com/publications/2026/ai-data-center-supply-demand-outlook",
+  "figure_ref": "Slideshow asset 02 — Global DC supply by workload, 2025–2031",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "requirements.txt": "7c99fc143a0b7250030009a94a77d172fa2c64feadbee3406e597673544c40b2",
+    "config.json": "c6cf39f1534ca17de325155aa41116f4c685012a73297fc0d0a9cc13f6bac7d9",
+    "data.csv": "bac4219794e41df2a454559de78a98993fbe1c27781c9bf13dec4880e6821af4",
+    "chart.py": "14fca3a1780dc395f02f2eedb62ae919396ff1b9335e6db159036d793abccd4d",
+    "card.md": "22ddeafb1a755b32f03a2e4bd7b4f2537af7523e414f2183db8e5ce8bd50719f",
+    "validation.json": "64ae7b64459194b9d8577f6eca31b7cf9510199c218e5389aea1792bca454837",
+    "record.json": "5f3b8d95ae07379e28e3c59bbcc6913fa91cc060d4a5e8e5802ad9e379ab7ece"
+  },
+  "payload_sha256": "61f96df20c7fe59d9716a648f7f9c2158aafba507437f374e5c011c6f772009a"
+}

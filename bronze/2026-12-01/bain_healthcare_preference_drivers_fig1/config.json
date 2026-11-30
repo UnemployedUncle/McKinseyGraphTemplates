@@ -1,0 +1,51 @@
+{
+  "THEME": {
+    "source": {
+      "figsize": [
+        10,
+        5
+      ],
+      "background": "#FFFFFF",
+      "margins": {
+        "left": 0.176,
+        "right": 0.995,
+        "bottom": 0.055,
+        "top": 0.885
+      },
+      "highlight": "#CC0000",
+      "base": "#D0D0CE",
+      "baseline": "#A4A4A4",
+      "font_size": 11,
+      "title_size": 13,
+      "title_x": 0.012,
+      "title_y": 0.97,
+      "bar_height": 0.8
+    },
+    "neutral": {
+      "figsize": [
+        10,
+        5
+      ],
+      "background": "#FFFFFF",
+      "margins": {
+        "left": 0.176,
+        "right": 0.995,
+        "bottom": 0.055,
+        "top": 0.885
+      },
+      "highlight": "#267A62",
+      "base": "#C4CECA",
+      "baseline": "#A4A4A4",
+      "font_size": 11,
+      "title_size": 13,
+      "title_x": 0.012,
+      "title_y": 0.97,
+      "bar_height": 0.8
+    }
+  },
+  "CONTEXT": {
+    "title": "Why consumers prefer a health system (% of respondents)",
+    "xmax": 83,
+    "unit_suffix": "%"
+  }
+}

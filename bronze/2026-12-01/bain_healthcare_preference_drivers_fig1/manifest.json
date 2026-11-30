@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261201_bain_healthcare_preference_drivers_fig1",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-11-30T18:24:48.699439+00:00",
+  "source_url": "https://www.bain.com/insights/in-us-healthcare-consumer-loyalty-is-up-for-grabs-us-front-line-of-healthcare-2026/",
+  "figure_ref": "Figure 1",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "requirements.txt": "7c99fc143a0b7250030009a94a77d172fa2c64feadbee3406e597673544c40b2",
+    "config.json": "576b55240abb60055906c35688d11f3646e6ecb4b2d6a54d6b3c64bf685f6a59",
+    "data.csv": "85cb9812cfb81a61c0ba6ba3ecba96c9143c6c38818a55ba515732c9db95f18e",
+    "chart.py": "09dc4316e33ad48ea4d3dc522666ebf0162de307581c6f2ce973212951c3e585",
+    "card.md": "4a84c690963064475c330d9ab0bff559edd5ea80e46e5f2b455e232e04d6e8ae",
+    "validation.json": "da491f73146ebe8d34d34befe3726c00486e9ac31381e45e1c9c719260379672",
+    "record.json": "6af247329ca49d3820072f6591fbc527a7843a70c58984de38300675e95a7411"
+  },
+  "payload_sha256": "e8f2056d010768081208b142f69a181733fe78187d96daf5478e8c9ba329e50a"
+}
