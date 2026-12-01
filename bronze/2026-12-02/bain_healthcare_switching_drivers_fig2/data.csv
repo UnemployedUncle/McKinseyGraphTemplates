@@ -1,0 +1,11 @@
+order,category,value,highlight,unit,provenance,period,denominator
+1,More convenient access,32,0,percent,reported,2026-06,Item base not disclosed; full survey n=500
+2,Provider recommendation,32,0,percent,reported,2026-06,Item base not disclosed; full survey n=500
+3,Shorter appointment wait,26,0,percent,reported,2026-06,Item base not disclosed; full survey n=500
+4,Service not available,24,1,percent,reported,2026-06,Item base not disclosed; full survey n=500
+5,Reputation or quality,18,1,percent,reported,2026-06,Item base not disclosed; full survey n=500
+6,Easier digital scheduling,13,1,percent,reported,2026-06,Item base not disclosed; full survey n=500
+7,Prior poor experience,13,1,percent,reported,2026-06,Item base not disclosed; full survey n=500
+8,Lower personal cost,8,1,percent,reported,2026-06,Item base not disclosed; full survey n=500
+9,Provider left system,6,1,percent,reported,2026-06,Item base not disclosed; full survey n=500
+10,Other,12,1,percent,reported,2026-06,Item base not disclosed; full survey n=500

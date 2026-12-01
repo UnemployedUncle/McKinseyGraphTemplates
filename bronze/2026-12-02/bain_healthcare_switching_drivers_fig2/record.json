@@ -1,0 +1,117 @@
+{
+  "firm": "Bain",
+  "source_url": "https://www.bain.com/insights/in-us-healthcare-consumer-loyalty-is-up-for-grabs-us-front-line-of-healthcare-2026/",
+  "source_title": "In US Healthcare, Consumer Loyalty Is Up for Grabs",
+  "published_date": "2026-11-16",
+  "collected_date": "2026-12-02",
+  "figure_ref": "Figure 2",
+  "chart_key": "https://www.bain.com/insights/in-us-healthcare-consumer-loyalty-is-up-for-grabs-us-front-line-of-healthcare-2026/#figure-2",
+  "split_group": "https://www.bain.com/insights/in-us-healthcare-consumer-loyalty-is-up-for-grabs-us-front-line-of-healthcare-2026/",
+  "data_observation_period": "2026-06",
+  "business_context": "선호 의료기관이 있는 고객도 다른 곳에서 진료를 받는다. 편리한 접근과 의료진 추천이 가장 자주 언급됐고 대기시간이 뒤를 이었다. 선호와 실제 유지 사이에 간극이 존재한다.",
+  "key_message": "선호하는 공급자가 있어도 편의성과 접근성 문제로 다른 서비스를 선택할 수 있다.",
+  "insight_type": "Switching driver ranking",
+  "chart_type": "highlighted horizontal bar",
+  "encoding": "가로 막대, 응답 비율 x, 사유 y, 상위 세 항목 빨강, 기타는 마지막, 직접 레이블, 눈금과 범례 생략.",
+  "data_spec": {
+    "columns": [
+      "order",
+      "category",
+      "value",
+      "highlight",
+      "unit",
+      "provenance",
+      "period",
+      "denominator"
+    ],
+    "unit": "percent",
+    "denominator": "Item base not disclosed; full survey n=500",
+    "source_identifier": "Flourish 30558118 thumbnail",
+    "kpi_location": null,
+    "provenance": "reported values only"
+  },
+  "data_recipe": [
+    "이탈 경험이 있는 응답자의 모집단과 기간을 정의한다.",
+    "이탈 사유별 응답자 수를 유효 응답자 수로 나눈다.",
+    "기타를 마지막에 두고 나머지를 내림차순 배치한다.",
+    "강조 항목을 사전에 정의하고 동일 척도로 비교한다."
+  ],
+  "message_conditions": "전체 조사 500명이나 해당 문항 유효 분모 미공개. 다중 사유 비율이므로 합계 100% 강제 금지. 인과효과나 전체 이탈률이 아니다.",
+  "design_moves": "가로 막대, 응답 비율 x, 사유 y, 상위 세 항목 빨강, 기타는 마지막, 직접 레이블, 눈금과 범례 생략.",
+  "reuse": "Agent 사용자가 기존 도구로 돌아가는 이유 또는 업무 채널 이탈 사유의 우선순위를 파악한다.",
+  "diff_notes": "정적 원본에서 확인한 값과 순서, 색상 역할 및 축 유지. 제목과 범주 레이블은 직접 다시 작성했고 글꼴, 여백, 비율은 근사. 원본 인터랙션 제외.",
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "original_visual_checked": true,
+  "human_review": "pending",
+  "training_eligible": false,
+  "training_pair": {
+    "instruction": "Create a reusable highlighted horizontal bar with the supplied data and configuration, preserving provenance and ordering.",
+    "response": {
+      "code_file": "chart.py",
+      "input_files": [
+        "data.csv",
+        "config.json"
+      ],
+      "command": "python chart.py --data data.csv --config config.json --theme source --output source.png --dpi 200",
+      "exact_input_csv": "order,category,value,highlight,unit,provenance,period,denominator\n1,More convenient access,32,0,percent,reported,2026-06,Item base not disclosed; full survey n=500\n2,Provider recommendation,32,0,percent,reported,2026-06,Item base not disclosed; full survey n=500\n3,Shorter appointment wait,26,0,percent,reported,2026-06,Item base not disclosed; full survey n=500\n4,Service not available,24,1,percent,reported,2026-06,Item base not disclosed; full survey n=500\n5,Reputation or quality,18,1,percent,reported,2026-06,Item base not disclosed; full survey n=500\n6,Easier digital scheduling,13,1,percent,reported,2026-06,Item base not disclosed; full survey n=500\n7,Prior poor experience,13,1,percent,reported,2026-06,Item base not disclosed; full survey n=500\n8,Lower personal cost,8,1,percent,reported,2026-06,Item base not disclosed; full survey n=500\n9,Provider left system,6,1,percent,reported,2026-06,Item base not disclosed; full survey n=500\n10,Other,12,1,percent,reported,2026-06,Item base not disclosed; full survey n=500\n",
+      "configuration": {
+        "THEME": {
+          "source": {
+            "figsize": [
+              10,
+              6.1
+            ],
+            "axes": [
+              0.245,
+              0.075,
+              0.72,
+              0.83
+            ],
+            "colors": [
+              "#cc0000",
+              "#cfcfcd"
+            ],
+            "bar_width": 0.8,
+            "title_size": 15,
+            "label_size": 12,
+            "foot_size": 8,
+            "background": "#ffffff",
+            "text": "#252525",
+            "line": "#888888"
+          },
+          "neutral": {
+            "figsize": [
+              10,
+              6.1
+            ],
+            "axes": [
+              0.245,
+              0.075,
+              0.72,
+              0.83
+            ],
+            "colors": [
+              "#247861",
+              "#c5ccc9"
+            ],
+            "bar_width": 0.8,
+            "title_size": 15,
+            "label_size": 12,
+            "foot_size": 8,
+            "background": "#ffffff",
+            "text": "#242b30",
+            "line": "#888888",
+            "kpi_color": "#247861"
+          }
+        },
+        "CONTEXT": {
+          "kind": "horizontal",
+          "title": "Reasons for seeking care outside the preferred health system (%)",
+          "footnote": "Source: Bain US Front Line of Healthcare, June 2026 (full survey n=500)."
+        }
+      },
+      "implementation": "Use the complete executable chart.py in this exact immutable bundle; render(data, theme, context) returns a matplotlib figure."
+    }
+  }
+}

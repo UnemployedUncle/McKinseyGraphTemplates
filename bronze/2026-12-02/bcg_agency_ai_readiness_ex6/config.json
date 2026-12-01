@@ -1,0 +1,86 @@
+{
+  "THEME": {
+    "source": {
+      "figsize": [
+        12,
+        6.13
+      ],
+      "axes": [
+        0.25,
+        0.22,
+        0.72,
+        0.54
+      ],
+      "colors": [
+        "#20b861",
+        "#086b35"
+      ],
+      "bar_text": [
+        "#103b21",
+        "#ffffff"
+      ],
+      "kpi_color": "#20b861",
+      "bar_width": 0.38,
+      "title_size": 19,
+      "label_size": 11,
+      "foot_size": 8,
+      "background": "#ffffff",
+      "text": "#15382a",
+      "line": "#a0a0a0"
+    },
+    "neutral": {
+      "figsize": [
+        12,
+        6.13
+      ],
+      "axes": [
+        0.25,
+        0.22,
+        0.72,
+        0.54
+      ],
+      "colors": [
+        "#8ab8ab",
+        "#345e72"
+      ],
+      "bar_text": [
+        "#103b21",
+        "#ffffff"
+      ],
+      "kpi_color": "#247861",
+      "bar_width": 0.38,
+      "title_size": 19,
+      "label_size": 11,
+      "foot_size": 8,
+      "background": "#ffffff",
+      "text": "#242b30",
+      "line": "#a0a0a0"
+    }
+  },
+  "CONTEXT": {
+    "kind": "grouped",
+    "title": "Most marketing partners are not AI-ready;\nclients identify priorities for improvement",
+    "panel_title": "Client priorities for agencies (% of respondents)",
+    "series_labels": [
+      "Creative agencies",
+      "Media agencies"
+    ],
+    "kpis": [
+      {
+        "value": 75,
+        "label": "Creative agencies\nnot ready to scale AI",
+        "change_pp": -11,
+        "provenance": "reported",
+        "change_pp_provenance": "reported"
+      },
+      {
+        "value": 73,
+        "label": "Media agencies\nnot ready to scale AI",
+        "change_pp": 6,
+        "provenance": "reported",
+        "change_pp_provenance": "reported"
+      }
+    ],
+    "footnote": "Source: 2026 Global MMA–BCG survey on AI disruption of marketing operating models."
+  }
+}

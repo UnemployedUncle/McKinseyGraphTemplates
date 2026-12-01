@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "counts": {
-    "bronze": 99,
+    "bronze": 101,
     "silver": 0,
     "gold": 0
   },
@@ -1388,6 +1388,34 @@
       "source_url": "https://www.bcg.com/publications/2026/ai-data-center-supply-demand-outlook",
       "figure_ref": "Slideshow asset 02 — Global DC supply by workload, 2025–2031",
       "key_message": "글로벌 데이터센터 공급은 2025년 88GW에서 2031년 약 286GW로 확대될 전망이며 AI 칩 관련 부하가 주요 증가 요인이다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261202_bain_healthcare_switching_drivers_fig2",
+      "tier": "bronze",
+      "path": "bronze/2026-12-02/bain_healthcare_switching_drivers_fig2",
+      "contract": "render-v1",
+      "payload_sha256": "d53d88092af6309d2653b1700f88fed817093a8d05d98c76876c8ecde6a72ba2",
+      "human_review": "pending",
+      "source_url": "https://www.bain.com/insights/in-us-healthcare-consumer-loyalty-is-up-for-grabs-us-front-line-of-healthcare-2026/",
+      "figure_ref": "Figure 2",
+      "key_message": "선호하는 공급자가 있어도 편의성과 접근성 문제로 다른 서비스를 선택할 수 있다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261202_bcg_agency_ai_readiness_ex6",
+      "tier": "bronze",
+      "path": "bronze/2026-12-02/bcg_agency_ai_readiness_ex6",
+      "contract": "render-v1",
+      "payload_sha256": "3fd8b265b4424a4e40ab312f4faf64c98827a3e3cf1fefa83ed64c0b459169a2",
+      "human_review": "pending",
+      "source_url": "https://www.bcg.com/publications/2026/agentic-ai-reshaping-marketing-team",
+      "figure_ref": "Exhibit 6",
+      "key_message": "AI 도입 준비도가 부족하다고 평가된 외부 파트너에게 기술 투자와 역량 개선이 우선 요구된다.",
       "historical_agent_status": "verified",
       "historical_agent_score": 4.57,
       "training_eligible": false

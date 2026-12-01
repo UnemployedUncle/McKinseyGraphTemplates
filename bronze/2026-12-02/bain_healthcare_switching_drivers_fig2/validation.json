@@ -1,0 +1,55 @@
+{
+  "original_visual_checked": true,
+  "original_identifier": "Flourish 30558118 thumbnail",
+  "render_passed": true,
+  "data_checks_passed": true,
+  "reuse_test_passed": true,
+  "original_comparison_passed": true,
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "human_review": "pending",
+  "training_eligible": false,
+  "iterations": 2,
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200",
+    "python finalize.py (isolated unit tests)"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3"
+  },
+  "scores": {
+    "chart_type": 5,
+    "data_order": 5,
+    "axes": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 4,
+    "title_legend": 4,
+    "aspect_spacing": 4
+  },
+  "score_rationale": {
+    "chart_type": "same mark types and panels",
+    "data_order": "all public labels and source order preserved",
+    "axes": "zero baseline and hidden ticks as original",
+    "color_emphasis": "same semantic color roles",
+    "labels_annotations": "paraphrased and repositioned labels",
+    "title_legend": "title rephrased and typography approximate",
+    "aspect_spacing": "approximate source proportions and margins"
+  },
+  "iteration_notes": [
+    "First actual render reviewed: Bain bar field too narrow; BCG title and KPI colors differ.",
+    "Second actual render: widened Bain bar field; BCG two-line title, consistent KPI color and directional arrows. Both themes visually checked."
+  ],
+  "diff_notes": "정적 원본에서 확인한 값과 순서, 색상 역할 및 축 유지. 제목과 범주 레이블은 직접 다시 작성했고 글꼴, 여백, 비율은 근사. 원본 인터랙션 제외.",
+  "checks": {
+    "isolated_tests": "6/6 passed",
+    "percent_range": "0..100",
+    "missing": "none",
+    "sum_rule": "independent response shares, no forced sum",
+    "unit": "percent; YoY change in percentage points",
+    "nominal_real": "not applicable",
+    "order": "source order preserved"
+  }
+}

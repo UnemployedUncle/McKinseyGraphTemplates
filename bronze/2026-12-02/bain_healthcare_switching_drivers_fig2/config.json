@@ -1,0 +1,56 @@
+{
+  "THEME": {
+    "source": {
+      "figsize": [
+        10,
+        6.1
+      ],
+      "axes": [
+        0.245,
+        0.075,
+        0.72,
+        0.83
+      ],
+      "colors": [
+        "#cc0000",
+        "#cfcfcd"
+      ],
+      "bar_width": 0.8,
+      "title_size": 15,
+      "label_size": 12,
+      "foot_size": 8,
+      "background": "#ffffff",
+      "text": "#252525",
+      "line": "#888888"
+    },
+    "neutral": {
+      "figsize": [
+        10,
+        6.1
+      ],
+      "axes": [
+        0.245,
+        0.075,
+        0.72,
+        0.83
+      ],
+      "colors": [
+        "#247861",
+        "#c5ccc9"
+      ],
+      "bar_width": 0.8,
+      "title_size": 15,
+      "label_size": 12,
+      "foot_size": 8,
+      "background": "#ffffff",
+      "text": "#242b30",
+      "line": "#888888",
+      "kpi_color": "#247861"
+    }
+  },
+  "CONTEXT": {
+    "kind": "horizontal",
+    "title": "Reasons for seeking care outside the preferred health system (%)",
+    "footnote": "Source: Bain US Front Line of Healthcare, June 2026 (full survey n=500)."
+  }
+}

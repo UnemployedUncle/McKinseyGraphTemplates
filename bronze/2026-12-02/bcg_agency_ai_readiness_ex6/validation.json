@@ -1,0 +1,55 @@
+{
+  "original_visual_checked": true,
+  "original_identifier": "BCG original ex06 PNG thumbnail",
+  "render_passed": true,
+  "data_checks_passed": true,
+  "reuse_test_passed": true,
+  "original_comparison_passed": true,
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "human_review": "pending",
+  "training_eligible": false,
+  "iterations": 2,
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200",
+    "python finalize.py (isolated unit tests)"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3"
+  },
+  "scores": {
+    "chart_type": 5,
+    "data_order": 5,
+    "axes": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 4,
+    "title_legend": 4,
+    "aspect_spacing": 4
+  },
+  "score_rationale": {
+    "chart_type": "same mark types and panels",
+    "data_order": "all public labels and source order preserved",
+    "axes": "zero baseline and hidden ticks as original",
+    "color_emphasis": "same semantic color roles",
+    "labels_annotations": "paraphrased and repositioned labels",
+    "title_legend": "title rephrased and typography approximate",
+    "aspect_spacing": "approximate source proportions and margins"
+  },
+  "iteration_notes": [
+    "First actual render reviewed: Bain bar field too narrow; BCG title and KPI colors differ.",
+    "Second actual render: widened Bain bar field; BCG two-line title, consistent KPI color and directional arrows. Both themes visually checked."
+  ],
+  "diff_notes": "원본 썸네일의 10개 막대와 두 KPI/전년 변화량 보존. 제목과 설명 문구를 다시 쓰고 어두운 막대에 고대비 흰 숫자를 적용. 원본 serif 및 주석·비율·여백 근사.",
+  "checks": {
+    "isolated_tests": "6/6 passed",
+    "percent_range": "0..100",
+    "missing": "none",
+    "sum_rule": "independent response shares, no forced sum",
+    "unit": "percent; YoY change in percentage points",
+    "nominal_real": "not applicable",
+    "order": "source order preserved"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261202_bcg_agency_ai_readiness_ex6",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-01T18:22:06.652862+00:00",
+  "source_url": "https://www.bcg.com/publications/2026/agentic-ai-reshaping-marketing-team",
+  "figure_ref": "Exhibit 6",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "data.csv": "a42145d533570463587e486eff97b5c0b08233c7d8519e49b0d97d2ec7f1ed2f",
+    "validation.json": "a3efeb8c502840d837c07e4583debfbf7194734d34e9b7d819db3ba50e08e95f",
+    "card.md": "8aed9475337b570346b3855dff19f97fb48f3a224392bc83575e2a4e375afa2b",
+    "config.json": "5338d788b4d8f8b96fd2068dfe2b84b32c9114c30a480213f450c77d5c131815",
+    "record.json": "e5fac961b8896256d1203711594824c5316e60675957678b5fec429bc562c91f",
+    "requirements.txt": "2885a5c04e67a1d857c29932f47574d4d127d5f093a51dab1f3c2cccf7e7fde4",
+    "chart.py": "1901a63c886d79351c5243d416311c4c078472d574f21437fa52627a9476eec6"
+  },
+  "payload_sha256": "3fd8b265b4424a4e40ab312f4faf64c98827a3e3cf1fefa83ed64c0b459169a2"
+}

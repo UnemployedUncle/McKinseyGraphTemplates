@@ -1,0 +1,148 @@
+{
+  "firm": "BCG",
+  "source_url": "https://www.bcg.com/publications/2026/agentic-ai-reshaping-marketing-team",
+  "source_title": "CMOs Are Thinking Big with Agentic AI. They Should Be Thinking Even Bigger.",
+  "published_date": "2026-11-20",
+  "collected_date": "2026-12-02",
+  "figure_ref": "Exhibit 6",
+  "chart_key": "https://www.bcg.com/publications/2026/agentic-ai-reshaping-marketing-team#exhibit-6",
+  "split_group": "https://www.bcg.com/publications/2026/agentic-ai-reshaping-marketing-team",
+  "data_observation_period": "2026-05 to 2026-07",
+  "business_context": "마케팅 리더들은 외부 파트너의 AI 확장 준비도에 우려를 보였다. 기술 투자와 역량 개발 요구가 두 파트너 유형에서 가장 높았다. 운영모델 변화와 파트너 역할 재설계가 함께 요구된다.",
+  "key_message": "AI 도입 준비도가 부족하다고 평가된 외부 파트너에게 기술 투자와 역량 개선이 우선 요구된다.",
+  "insight_type": "Readiness and improvement priorities",
+  "chart_type": "grouped column with KPI panel",
+  "encoding": "좌측 두 KPI, 우측 짝막대, x 개선 요구 항목, y 응답 비율, 밝은/짙은 녹색으로 파트너 구분, 내부 직접 레이블, 범례 하단, y 눈금 생략.",
+  "data_spec": {
+    "columns": [
+      "order",
+      "category",
+      "creative",
+      "media",
+      "unit",
+      "creative_provenance",
+      "media_provenance",
+      "period",
+      "denominator"
+    ],
+    "unit": "percent",
+    "denominator": "Survey about 60 CMOs; item bases not disclosed",
+    "source_identifier": "BCG original ex06 PNG thumbnail",
+    "kpi_location": "config.json CONTEXT.kpis",
+    "provenance": "reported values only"
+  },
+  "data_recipe": [
+    "비교할 파트너 집단과 동일 질문을 정의한다.",
+    "집단별 유효 응답자 분모를 사용해 항목별 비율을 계산한다.",
+    "준비도와 전년 변화량을 별도 KPI로 기록한다.",
+    "같은 기준의 짝막대를 배치해 집단별 요구 차이를 읽는다."
+  ],
+  "message_conditions": "약 60명의 CMO 조사, 개별 문항 분모 미공개. 자기보고 인식이며 실제 성능 또는 인과적 개선 효과가 아니다. 전년 변화는 퍼센트포인트로 기록한다. 개별 항목 합계는 100%가 아님.",
+  "design_moves": "좌측 두 KPI, 우측 짝막대, x 개선 요구 항목, y 응답 비율, 밝은/짙은 녹색으로 파트너 구분, 내부 직접 레이블, 범례 하단, y 눈금 생략.",
+  "reuse": "Agent 개발/운영 벤더별 역량 격차를 진단하고 교육 및 기술투자 우선순위를 비교한다.",
+  "diff_notes": "원본 썸네일의 10개 막대와 두 KPI/전년 변화량 보존. 제목과 설명 문구를 다시 쓰고 어두운 막대에 고대비 흰 숫자를 적용. 원본 serif 및 주석·비율·여백 근사.",
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "original_visual_checked": true,
+  "human_review": "pending",
+  "training_eligible": false,
+  "training_pair": {
+    "instruction": "Create a reusable grouped column with KPI panel with the supplied data and configuration, preserving provenance and ordering.",
+    "response": {
+      "code_file": "chart.py",
+      "input_files": [
+        "data.csv",
+        "config.json"
+      ],
+      "command": "python chart.py --data data.csv --config config.json --theme source --output source.png --dpi 200",
+      "exact_input_csv": "order,category,creative,media,unit,creative_provenance,media_provenance,period,denominator\n1,\"AI tech\ninvestment\",70,65,percent,reported,reported,2026-05 to 2026-07,Survey about 60 CMOs; item bases not disclosed\n2,Upskilling,61,58,percent,reported,reported,2026-05 to 2026-07,Survey about 60 CMOs; item bases not disclosed\n3,\"Different\ntalent\",38,40,percent,reported,reported,2026-05 to 2026-07,Survey about 60 CMOs; item bases not disclosed\n4,\"Leadership &\nstructure\",38,31,percent,reported,reported,2026-05 to 2026-07,Survey about 60 CMOs; item bases not disclosed\n5,\"Revised\ncommercial models\",25,36,percent,reported,reported,2026-05 to 2026-07,Survey about 60 CMOs; item bases not disclosed\n",
+      "configuration": {
+        "THEME": {
+          "source": {
+            "figsize": [
+              12,
+              6.13
+            ],
+            "axes": [
+              0.25,
+              0.22,
+              0.72,
+              0.54
+            ],
+            "colors": [
+              "#20b861",
+              "#086b35"
+            ],
+            "bar_text": [
+              "#103b21",
+              "#ffffff"
+            ],
+            "kpi_color": "#20b861",
+            "bar_width": 0.38,
+            "title_size": 19,
+            "label_size": 11,
+            "foot_size": 8,
+            "background": "#ffffff",
+            "text": "#15382a",
+            "line": "#a0a0a0"
+          },
+          "neutral": {
+            "figsize": [
+              12,
+              6.13
+            ],
+            "axes": [
+              0.25,
+              0.22,
+              0.72,
+              0.54
+            ],
+            "colors": [
+              "#8ab8ab",
+              "#345e72"
+            ],
+            "bar_text": [
+              "#103b21",
+              "#ffffff"
+            ],
+            "kpi_color": "#247861",
+            "bar_width": 0.38,
+            "title_size": 19,
+            "label_size": 11,
+            "foot_size": 8,
+            "background": "#ffffff",
+            "text": "#242b30",
+            "line": "#a0a0a0"
+          }
+        },
+        "CONTEXT": {
+          "kind": "grouped",
+          "title": "Most marketing partners are not AI-ready;\nclients identify priorities for improvement",
+          "panel_title": "Client priorities for agencies (% of respondents)",
+          "series_labels": [
+            "Creative agencies",
+            "Media agencies"
+          ],
+          "kpis": [
+            {
+              "value": 75,
+              "label": "Creative agencies\nnot ready to scale AI",
+              "change_pp": -11,
+              "provenance": "reported",
+              "change_pp_provenance": "reported"
+            },
+            {
+              "value": 73,
+              "label": "Media agencies\nnot ready to scale AI",
+              "change_pp": 6,
+              "provenance": "reported",
+              "change_pp_provenance": "reported"
+            }
+          ],
+          "footnote": "Source: 2026 Global MMA–BCG survey on AI disruption of marketing operating models."
+        }
+      },
+      "implementation": "Use the complete executable chart.py in this exact immutable bundle; render(data, theme, context) returns a matplotlib figure."
+    }
+  }
+}
