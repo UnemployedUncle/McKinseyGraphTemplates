@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-02",
+  "started_at": "2026-12-02T03:16:50+09:00",
+  "completed_at": "2026-12-02T03:24:15+09:00",
+  "prepared_complete": false,
+  "delivery_ready": true,
+  "delivered": false,
+  "completed": 2,
+  "target": 3,
+  "counts": {
+    "bronze": 101,
+    "silver": 0,
+    "gold": 0
+  },
+  "verified_total": 34,
+  "verified_new": 2,
+  "bronze_commit": "0c88d8a0ce3695d8e2398259dbddccf45ece1bc1",
+  "archive": {
+    "name": "Consulting_Graph_Template_2026-12-02_PREPARED.zip",
+    "sha256": "89ff923a4bfe90ae4a919721031e5c002f92ed03d5f4cea51a48a39f83c10751",
+    "bytes": 797222,
+    "files": 27,
+    "persisted_in_library": true
+  },
+  "templates": [
+    {
+      "path": "bronze/2026-12-02/bain_healthcare_switching_drivers_fig2",
+      "payload_sha256": "d53d88092af6309d2653b1700f88fed817093a8d05d98c76876c8ecde6a72ba2",
+      "fidelity_score": 4.57,
+      "status": "verified",
+      "human_review": "pending"
+    },
+    {
+      "path": "bronze/2026-12-02/bcg_agency_ai_readiness_ex6",
+      "payload_sha256": "3fd8b265b4424a4e40ab312f4faf64c98827a3e3cf1fefa83ed64c0b459169a2",
+      "fidelity_score": 4.57,
+      "status": "verified",
+      "human_review": "pending"
+    }
+  ],
+  "image_sha256": {
+    "artifacts/bain_healthcare_switching_drivers_fig2/neutral.png": "4e2850d3aa151501a6c92ed26891d1ae001a2a197c9fee249c8fdc98ac4a38bf",
+    "artifacts/bain_healthcare_switching_drivers_fig2/source.png": "b0ee28dd229f9f2f5fb0e34f4b7594c528a7f153964813b9caa9321328a2b4ac",
+    "artifacts/bcg_agency_ai_readiness_ex6/neutral.png": "672dc24cfe897e8b18e4056a25b0cd3e50920f39e42d276044bccf92754088a9",
+    "artifacts/bcg_agency_ai_readiness_ex6/source.png": "ac8718322d0822443cf858773e2d5a98adb6a35efcc019ffbad460c4d4d34f2c"
+  },
+  "validation": {
+    "local_isolated_tests": "6/6 passed",
+    "remote_files": "16/16 content and Git blob SHA match",
+    "payloads": "2/2 SHA256 match",
+    "catalog_jsonl": "101 entries match",
+    "original_visuals_checked": true,
+    "rendered_pngs": 4,
+    "dpi": 200,
+    "full_local_repo_test": "not run",
+    "actions": {
+      "run_id": 46714064897,
+      "status": "in_progress",
+      "conclusion": null
+    }
+  },
+  "excluded": {
+    "mckinsey": "Autonomous mobility existing duplicate; Economic mobility Exhibit 3 SVGZ unsupported; McKinsey on Investing PDF screenshot exceeds size limit; Beyond delivery PDF link returned HTML."
+  },
+  "training_eligible": false
+}
