@@ -1,0 +1,7 @@
+order,panel,category,total,far_exceeded,exceeded,total_provenance,far_provenance,exceeded_provenance,estimate_basis,unit,period,denominator
+0,composition,Workflow rebuilt,25,,,reported,not_applicable,not_applicable,,percent,Q3 2026,Bain AI readiness survey Q3 2026 n=200 overall; subgroup / item n undisclosed
+1,composition,Steps redesigned,39,,,reported,not_applicable,not_applicable,,percent,Q3 2026,Bain AI readiness survey Q3 2026 n=200 overall; subgroup / item n undisclosed
+2,composition,Tasks reassigned,28,,,reported,not_applicable,not_applicable,,percent,Q3 2026,Bain AI readiness survey Q3 2026 n=200 overall; subgroup / item n undisclosed
+3,composition,Tools added,8,,,reported,not_applicable,not_applicable,,percent,Q3 2026,Bain AI readiness survey Q3 2026 n=200 overall; subgroup / item n undisclosed
+4,outcome,"Tools, tasks or steps changed",23,2.0,21.0,reported,digitized_estimate,derived,Dark region ~7px / total ~79px × 23; rounded to 2 pp; ±1 pp; light=23−2; ±1 pp,percent,Q3 2026,Bain AI readiness survey Q3 2026 n=200 overall; subgroup / item n undisclosed
+5,outcome,Workflow rebuilt,48,10.0,38.0,reported,reported,reported,Public alt text reports 10 and 38,percent,Q3 2026,Bain AI readiness survey Q3 2026 n=200 overall; subgroup / item n undisclosed

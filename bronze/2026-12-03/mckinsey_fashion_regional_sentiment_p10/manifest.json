@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261203_mckinsey_fashion_regional_sentiment_p10",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-02T18:21:43.000188+00:00",
+  "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+  "figure_ref": "PDF printed page 10 (zero-based page 9), regional growth sentiment chart",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "validation.json": "c61ee36e971c85606a7b2839f6f1fb523205c6517440232f5ad59f809df3fc89",
+    "requirements.txt": "977885e13b189ea9e7a1b185f9eb7bfa710f54368ce819dbda1dc7f2472922fb",
+    "data.csv": "d2aeaa0fd5f312fddc78c76cde6b27dbc4f528a4b38718c9772b1f18bacf4666",
+    "card.md": "12bb38997f54c9c105fa4b0d00ec510566174800bcbee0ee851ae736d83d38ee",
+    "record.json": "e3e6c707ae66dc88472fcbe1df2d421f845a263deca84f6727b4387d4f698a08",
+    "config.json": "90f320085834858262df71cb1c1ef650130d48ded57ee19f6c70dbfd6aedf4df",
+    "chart.py": "d4dc44a9324521d902de60157df5f33d6ed737f3273218f168cec11b67477c55"
+  },
+  "payload_sha256": "f0ec2c228de7e3a6e67d2944028e627f90399722aa792b030d6c473f4eeff927"
+}

@@ -1,0 +1,54 @@
+{
+  "original_visual_checked": true,
+  "original_identifier": "PDF zero-based page 9 screenshot",
+  "render_passed": true,
+  "data_checks_passed": true,
+  "reuse_test_passed": true,
+  "original_comparison_passed": true,
+  "validation_status": "verified",
+  "fidelity_score": 4.71,
+  "human_review": "pending",
+  "training_eligible": false,
+  "iterations": 2,
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200",
+    "python test_local.py (isolated unit tests)"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3"
+  },
+  "scores": {
+    "chart_type": 5,
+    "data_order": 5,
+    "axes": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 5,
+    "title_legend": 4,
+    "aspect_spacing": 4
+  },
+  "score_rationale": {
+    "chart_type": "same marks and quantitative panel structure",
+    "data_order": "all displayed values and order retained",
+    "axes": "same baseline and tick visibility; original scale preserved",
+    "color_emphasis": "matching semantic color roles; approximate palette",
+    "labels_annotations": "direct labels; notes or wording paraphrased",
+    "title_legend": "headline rephrased; typography approximate",
+    "aspect_spacing": "approximate proportions and margins"
+  },
+  "iteration_notes": [
+    "원본 정량 영역과의 비교이며 전체 PDF 페이지 재현이 아니다. 첫 렌더의 일반적 제목을 인도와 북미의 차별적 전망을 드러내도록 변경했다.",
+    "Both themes visually inspected after actual second render."
+  ],
+  "diff_notes": "원본 PDF p.10의 정량 차트 영역만 재현하고 우측 기사 본문은 제외했다. 30개 공개값, 순서 및 원형 순전망 레이블은 유지. 제목, 글꼴, 여백 및 축 외 배치는 근사.",
+  "checks": {
+    "isolated_tests": "5/5 passed",
+    "units": "percent for composition; percentage points for net and change",
+    "sum_rule": "all six rows sum to 100; net = promising minus unpromising",
+    "nominal_real": "not applicable",
+    "order": "source order",
+    "provenance": "reported; estimated/derived explicitly distinguished where applicable"
+  }
+}

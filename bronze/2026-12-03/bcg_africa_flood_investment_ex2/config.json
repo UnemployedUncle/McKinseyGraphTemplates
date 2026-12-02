@@ -1,0 +1,111 @@
+{
+  "THEME": {
+    "source": {
+      "background": "#ffffff",
+      "ink": "#242424",
+      "title_font": "DejaVu Serif",
+      "title_size": 19,
+      "label_size": 10,
+      "foot_size": 8,
+      "foot_color": "#6b6b6b",
+      "title_xy": [
+        0.055,
+        0.965
+      ],
+      "subtitle_xy": [
+        0.055,
+        0.84
+      ],
+      "foot_xy": [
+        0.055,
+        0.025
+      ],
+      "size": [
+        13,
+        8.5
+      ],
+      "bar_width": 0.62,
+      "colors": [
+        "#00b879",
+        "#ff8000",
+        "#bdbdbd"
+      ],
+      "axes": [
+        [
+          0.06,
+          0.44,
+          0.89,
+          0.3
+        ]
+      ],
+      "notes_xy": [
+        0.06,
+        0.34
+      ],
+      "notes_step": 0.075,
+      "note_size": 11,
+      "label_offset": 0.025
+    },
+    "neutral": {
+      "background": "#ffffff",
+      "ink": "#242424",
+      "title_font": "DejaVu Sans",
+      "title_size": 19,
+      "label_size": 10,
+      "foot_size": 8,
+      "foot_color": "#6b6b6b",
+      "title_xy": [
+        0.055,
+        0.965
+      ],
+      "subtitle_xy": [
+        0.055,
+        0.84
+      ],
+      "foot_xy": [
+        0.055,
+        0.025
+      ],
+      "size": [
+        13,
+        8.5
+      ],
+      "bar_width": 0.62,
+      "colors": [
+        "#378c79",
+        "#345b70",
+        "#a6a6a6"
+      ],
+      "axes": [
+        [
+          0.06,
+          0.44,
+          0.89,
+          0.3
+        ]
+      ],
+      "notes_xy": [
+        0.06,
+        0.34
+      ],
+      "notes_step": 0.075,
+      "note_size": 11,
+      "label_offset": 0.025
+    }
+  },
+  "CONTEXT": {
+    "kind": "waterfall",
+    "value_columns": [
+      "value"
+    ],
+    "sum_tolerance": 0.005,
+    "title": "Flood resilience needs about $31bn by 2030\nin Africa’s ten highest-risk countries",
+    "subtitle": "Cumulative investment required through 2030 (USD billion)",
+    "notes": [
+      "Investment covers coastal and river flooding resilience.",
+      "Egypt accounts for the largest share, reflecting exposure along the Nile and coast.",
+      "Nigeria and Sudan also require river-basin management and resilient drainage."
+    ],
+    "footnote": "Sources: World Resources Institute; World Bank; BCG analysis. Country shares are calculated from reported amounts."
+  }
+}

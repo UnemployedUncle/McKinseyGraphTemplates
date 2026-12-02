@@ -1,0 +1,13 @@
+order,category,value,kind,unit,period,denominator,provenance,share_provenance
+0,Egypt,17.86,component,USD billion,cumulative to 2030,10 highest flood-risk countries; total 30.98 USD bn,reported,"derived: value / reported total, rounded to nearest integer"
+1,Nigeria,4.76,component,USD billion,cumulative to 2030,10 highest flood-risk countries; total 30.98 USD bn,reported,"derived: value / reported total, rounded to nearest integer"
+2,Sudan,2.19,component,USD billion,cumulative to 2030,10 highest flood-risk countries; total 30.98 USD bn,reported,"derived: value / reported total, rounded to nearest integer"
+3,"South
+Africa",1.9,component,USD billion,cumulative to 2030,10 highest flood-risk countries; total 30.98 USD bn,reported,"derived: value / reported total, rounded to nearest integer"
+4,Tunisia,0.83,component,USD billion,cumulative to 2030,10 highest flood-risk countries; total 30.98 USD bn,reported,"derived: value / reported total, rounded to nearest integer"
+5,Somalia,0.77,component,USD billion,cumulative to 2030,10 highest flood-risk countries; total 30.98 USD bn,reported,"derived: value / reported total, rounded to nearest integer"
+6,Senegal,0.32,component,USD billion,cumulative to 2030,10 highest flood-risk countries; total 30.98 USD bn,reported,"derived: value / reported total, rounded to nearest integer"
+7,Mozambique,1.07,component,USD billion,cumulative to 2030,10 highest flood-risk countries; total 30.98 USD bn,reported,"derived: value / reported total, rounded to nearest integer"
+8,Libya,0.14,component,USD billion,cumulative to 2030,10 highest flood-risk countries; total 30.98 USD bn,reported,"derived: value / reported total, rounded to nearest integer"
+9,Morocco,1.14,component,USD billion,cumulative to 2030,10 highest flood-risk countries; total 30.98 USD bn,reported,"derived: value / reported total, rounded to nearest integer"
+10,Total,30.98,total,USD billion,cumulative to 2030,10 highest flood-risk countries; total 30.98 USD bn,reported,"derived: value / reported total, rounded to nearest integer"

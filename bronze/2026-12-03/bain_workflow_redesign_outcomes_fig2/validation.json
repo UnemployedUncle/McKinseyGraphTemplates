@@ -1,0 +1,54 @@
+{
+  "original_visual_checked": true,
+  "original_identifier": "official linked Flourish 30552546 thumbnail",
+  "render_passed": true,
+  "data_checks_passed": true,
+  "reuse_test_passed": true,
+  "original_comparison_passed": true,
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "human_review": "pending",
+  "training_eligible": false,
+  "iterations": 2,
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200",
+    "python test_local.py (isolated unit tests)"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3"
+  },
+  "scores": {
+    "chart_type": 5,
+    "data_order": 4,
+    "axes": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 5,
+    "title_legend": 4,
+    "aspect_spacing": 4
+  },
+  "score_rationale": {
+    "chart_type": "same marks and quantitative panel structure",
+    "data_order": "source values and order retained; workflow first split estimated",
+    "axes": "same baseline and tick visibility; original scale preserved",
+    "color_emphasis": "matching semantic color roles; approximate palette",
+    "labels_annotations": "direct labels; notes or wording paraphrased",
+    "title_legend": "headline rephrased; typography approximate",
+    "aspect_spacing": "approximate proportions and margins"
+  },
+  "iteration_notes": [
+    "첫 렌더의 비적용 성과 열 0값을 공란으로 변경했고 검증 조건도 해당 패널에만 적용했다.",
+    "Both themes visually inspected after actual second render."
+  ],
+  "diff_notes": "공개 구성비 4개와 성과 총량 2개, 재구축 집단의 공개 내부값 2개 유지. 다른 집단 내부값은 2±1%p 판독 및 21±1%p 파생값; 직접 숫자로 표시하지 않고 추정임을 각주에 명시. 제목, 글꼴, 여백 근사; 원본 인터랙션 제외.",
+  "checks": {
+    "isolated_tests": "5/5 passed",
+    "units": "percent",
+    "sum_rule": "composition sums to 100; outcome components reconcile to 23 and 48; blanks are not applicable",
+    "nominal_real": "not applicable",
+    "order": "source order",
+    "provenance": "reported; estimated/derived explicitly distinguished where applicable"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "original_visual_checked": true,
+  "original_identifier": "official article Exhibit 2 image",
+  "render_passed": true,
+  "data_checks_passed": true,
+  "reuse_test_passed": true,
+  "original_comparison_passed": true,
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "human_review": "pending",
+  "training_eligible": false,
+  "iterations": 2,
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200",
+    "python test_local.py (isolated unit tests)"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3"
+  },
+  "scores": {
+    "chart_type": 5,
+    "data_order": 5,
+    "axes": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 4,
+    "title_legend": 4,
+    "aspect_spacing": 4
+  },
+  "score_rationale": {
+    "chart_type": "same marks and quantitative panel structure",
+    "data_order": "all displayed values and order retained",
+    "axes": "same baseline and tick visibility; original scale preserved",
+    "color_emphasis": "matching semantic color roles; approximate palette",
+    "labels_annotations": "direct labels; notes or wording paraphrased",
+    "title_legend": "headline rephrased; typography approximate",
+    "aspect_spacing": "approximate proportions and margins"
+  },
+  "iteration_notes": [
+    "첫 렌더의 막대 영역을 원본에 가까운 높이로 줄이고 제목을 두 줄로, 해설 위치를 조정했다.",
+    "Both themes visually inspected after actual second render."
+  ],
+  "diff_notes": "원본 11개 금액과 순서, 누적 막대 및 총량 유지. 비중은 공개 금액에서 계산. 제목과 해설은 다시 작성; 글꼴, 여백 및 주석 배치 근사.",
+  "checks": {
+    "isolated_tests": "5/5 passed",
+    "units": "USD billion",
+    "sum_rule": "10 components sum to 30.98; shares use reported total",
+    "nominal_real": "undisclosed",
+    "order": "source order",
+    "provenance": "reported; estimated/derived explicitly distinguished where applicable"
+  }
+}

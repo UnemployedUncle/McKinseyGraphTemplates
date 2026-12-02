@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261203_bcg_africa_flood_investment_ex2",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-02T18:21:43.023577+00:00",
+  "source_url": "https://www.bcg.com/publications/2026/africa-from-crisis-to-resilience-sustainable-water-opportunity",
+  "figure_ref": "Exhibit 2",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "validation.json": "d8f482c6a376bc1f4fc707cd0c25f93a6530dde56ecc71820b76a092112f443c",
+    "requirements.txt": "977885e13b189ea9e7a1b185f9eb7bfa710f54368ce819dbda1dc7f2472922fb",
+    "data.csv": "e85cf98f200b6d3cfd734087d2cb69e484fed2f0bd741d9d0006e6930833b247",
+    "card.md": "fd76bc7c59b9672e41a5f037312ef211c5555e6ccb284b64c586de717ecfb7b4",
+    "record.json": "be27db8dce65da3489b7b8ca8bd49376b98c3ae1a402d5d6664c0d18d23895bf",
+    "config.json": "04f1fd98f954aaca2813da752064130150d36716b5055e375c9f7965732b4677",
+    "chart.py": "d4dc44a9324521d902de60157df5f33d6ed737f3273218f168cec11b67477c55"
+  },
+  "payload_sha256": "f1fe08e8ca7afc53be63b8e99197289b071803bbad633861345d1da4b208bbf1"
+}

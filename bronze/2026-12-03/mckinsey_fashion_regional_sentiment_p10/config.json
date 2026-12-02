@@ -1,0 +1,130 @@
+{
+  "THEME": {
+    "source": {
+      "background": "#ffffff",
+      "ink": "#242424",
+      "title_font": "DejaVu Serif",
+      "title_size": 19,
+      "label_size": 11,
+      "foot_size": 8,
+      "foot_color": "#6b6b6b",
+      "title_xy": [
+        0.055,
+        0.965
+      ],
+      "subtitle_xy": [
+        0.055,
+        0.84
+      ],
+      "foot_xy": [
+        0.055,
+        0.025
+      ],
+      "size": [
+        10,
+        7.5
+      ],
+      "bar_width": 0.56,
+      "colors": [
+        "#c6edfa",
+        "#e5e5e5",
+        "#add0dd",
+        "#d6d6d6"
+      ],
+      "axes": [
+        [
+          0.23,
+          0.13,
+          0.47,
+          0.6
+        ],
+        [
+          0.7,
+          0.13,
+          0.13,
+          0.6
+        ],
+        [
+          0.83,
+          0.13,
+          0.15,
+          0.6
+        ]
+      ],
+      "circle_size": 1050
+    },
+    "neutral": {
+      "background": "#ffffff",
+      "ink": "#242424",
+      "title_font": "DejaVu Sans",
+      "title_size": 19,
+      "label_size": 11,
+      "foot_size": 8,
+      "foot_color": "#6b6b6b",
+      "title_xy": [
+        0.055,
+        0.965
+      ],
+      "subtitle_xy": [
+        0.055,
+        0.84
+      ],
+      "foot_xy": [
+        0.055,
+        0.025
+      ],
+      "size": [
+        10,
+        7.5
+      ],
+      "bar_width": 0.56,
+      "colors": [
+        "#badcd2",
+        "#e3e6e5",
+        "#8baab6",
+        "#d5dbd9"
+      ],
+      "axes": [
+        [
+          0.23,
+          0.13,
+          0.47,
+          0.6
+        ],
+        [
+          0.7,
+          0.13,
+          0.13,
+          0.6
+        ],
+        [
+          0.83,
+          0.13,
+          0.15,
+          0.6
+        ]
+      ],
+      "circle_size": 1050
+    }
+  },
+  "CONTEXT": {
+    "kind": "sentiment",
+    "value_columns": [
+      "promising",
+      "same",
+      "unpromising",
+      "net_sentiment",
+      "change_pp"
+    ],
+    "title": "India leads on growth expectations; North America rebounds",
+    "subtitle": "Executive views of growth prospects in 2027 vs. 2026 | % of respondents",
+    "series_labels": [
+      "Promising",
+      "Same",
+      "Unpromising"
+    ],
+    "net_label": "Net\nsentiment",
+    "change_label": "Change vs. 2026\n(pp)",
+    "footnote": "Source: BoF–McKinsey State of Fashion Executive Survey 2026 and 2027. Printed p. 10."
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "counts": {
-    "bronze": 101,
+    "bronze": 104,
     "silver": 0,
     "gold": 0
   },
@@ -1418,6 +1418,48 @@
       "key_message": "AI 도입 준비도가 부족하다고 평가된 외부 파트너에게 기술 투자와 역량 개선이 우선 요구된다.",
       "historical_agent_status": "verified",
       "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261203_bain_workflow_redesign_outcomes_fig2",
+      "tier": "bronze",
+      "path": "bronze/2026-12-03/bain_workflow_redesign_outcomes_fig2",
+      "contract": "render-v1",
+      "payload_sha256": "a470a24cd624f9dcd5f72835b43dbce1361540e4786ec642d0a00f63722d931f",
+      "human_review": "pending",
+      "source_url": "https://www.bain.com/insights/survey-workflow-redesign-is-key-to-ai-success/",
+      "figure_ref": "Figure 2",
+      "key_message": "업무 흐름을 전면 재구축한 집단의 목표 초과 비중은 48%로 그 외 집단 23%의 약 2.1배다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261203_bcg_africa_flood_investment_ex2",
+      "tier": "bronze",
+      "path": "bronze/2026-12-03/bcg_africa_flood_investment_ex2",
+      "contract": "render-v1",
+      "payload_sha256": "f1fe08e8ca7afc53be63b8e99197289b071803bbad633861345d1da4b208bbf1",
+      "human_review": "pending",
+      "source_url": "https://www.bcg.com/publications/2026/africa-from-crisis-to-resilience-sustainable-water-opportunity",
+      "figure_ref": "Exhibit 2",
+      "key_message": "홍수 대응 투자 필요액 309.8억 달러 중 이집트가 178.6억 달러(약 58%)로 가장 큰 비중을 차지한다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261203_mckinsey_fashion_regional_sentiment_p10",
+      "tier": "bronze",
+      "path": "bronze/2026-12-03/mckinsey_fashion_regional_sentiment_p10",
+      "contract": "render-v1",
+      "payload_sha256": "f0ec2c228de7e3a6e67d2944028e627f90399722aa792b030d6c473f4eeff927",
+      "human_review": "pending",
+      "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+      "figure_ref": "PDF printed page 10 (zero-based page 9), regional growth sentiment chart",
+      "key_message": "인도가 가장 긍정적인 성장 전망을 보이고 북미의 순전망 개선 폭이 큰 반면 서유럽은 순전망이 음수다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.71,
       "training_eligible": false
     }
   ]

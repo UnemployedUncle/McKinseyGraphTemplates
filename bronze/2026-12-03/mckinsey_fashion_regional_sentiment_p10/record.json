@@ -1,0 +1,193 @@
+{
+  "firm": "McKinsey",
+  "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+  "source_title": "The State of Fashion 2027",
+  "published_date": "2026-11-30",
+  "collected_date": "2026-12-03",
+  "figure_ref": "PDF printed page 10 (zero-based page 9), regional growth sentiment chart",
+  "chart_key": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf#p10-regional-sentiment",
+  "split_group": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+  "data_observation_period": "2026 and 2027 outlook surveys",
+  "business_context": "패션 산업의 전체 성장 전망은 낮지만 지역별 경영진 기대는 다르다. 보고서는 시장과 소비자 집단을 세분화해 성장 기회를 찾을 필요성을 제시한다. 지역별 설문에서는 인도와 북미가 상대적으로 긍정적인 평가를 받았다.",
+  "key_message": "인도가 가장 긍정적인 성장 전망을 보이고 북미의 순전망 개선 폭이 큰 반면 서유럽은 순전망이 음수다.",
+  "insight_type": "Regional sentiment and change",
+  "chart_type": "100% stacked horizontal bar with net sentiment and change columns",
+  "encoding": "가로 100% 구성막대, 응답 범주별 파랑/회색/청회색, 직접 수치, 순전망 회색 원, 전기 대비 변화 별도 열. 순전망 오름차순; x축 0–100, 눈금 생략.",
+  "data_spec": {
+    "columns": [
+      "order",
+      "category",
+      "promising",
+      "same",
+      "unpromising",
+      "net_sentiment",
+      "change_pp",
+      "period",
+      "denominator",
+      "unit",
+      "provenance"
+    ],
+    "unit": "percent for composition; percentage points for net and change",
+    "denominator": "executive survey respondents; item n not disclosed on chart",
+    "source": "BoF–McKinsey State of Fashion Executive Survey 2026 and 2027",
+    "provenance": "reported; derived/estimated where stated"
+  },
+  "data_recipe": [
+    "동일한 응답 척도와 지역 정의로 조사한다.",
+    "긍정·중립·부정 비율을 유효 응답자 기준으로 산출한다.",
+    "긍정-부정으로 순전망을 계산하고 전기 대비 차이를 %p로 기록한다.",
+    "순전망 기준 순서를 정하고 CSV의 order에 반영한다."
+  ],
+  "message_conditions": "응답자 기대는 실현 매출이나 시장 규모가 아니다. 조사 표본 구성 변화와 반올림이 비교에 영향을 줄 수 있으며 해당 문항의 n 및 가중치는 차트에 공개되지 않았다. 지역별 순전망 차이가 실제 성장률 차이를 의미하지 않는다.",
+  "design_moves": "가로 100% 구성막대, 응답 범주별 파랑/회색/청회색, 직접 수치, 순전망 회색 원, 전기 대비 변화 별도 열. 순전망 오름차순; x축 0–100, 눈금 생략.",
+  "reuse": "지역별 Trading 사업 성장 기대 또는 Agent 기능별 사용자 평가를 3단계 응답으로 수집해 순평가와 전기 대비 변화를 동시에 제시.",
+  "diff_notes": "원본 PDF p.10의 정량 차트 영역만 재현하고 우측 기사 본문은 제외했다. 30개 공개값, 순서 및 원형 순전망 레이블은 유지. 제목, 글꼴, 여백 및 축 외 배치는 근사.",
+  "validation_status": "verified",
+  "fidelity_score": 4.71,
+  "original_visual_checked": true,
+  "human_review": "pending",
+  "training_eligible": false,
+  "training_pair": {
+    "instruction": "Render a reusable 100% stacked horizontal bar with net sentiment and change columns using the exact input and preserve provenance, source order and panel semantics.",
+    "response": {
+      "code_file": "chart.py",
+      "input_files": [
+        "data.csv",
+        "config.json"
+      ],
+      "command": "python chart.py --data data.csv --config config.json --theme source --output source.png --dpi 200",
+      "exact_input_csv": "order,category,promising,same,unpromising,net_sentiment,change_pp,period,denominator,unit,provenance\n0,Western Europe,26,38,36,-10,-13,2027 outlook vs 2026,executive survey respondents; item n not disclosed on chart,percent for composition; percentage points for net and change,reported (all five values)\n1,Middle East,50,27,23,27,-52,2027 outlook vs 2026,executive survey respondents; item n not disclosed on chart,percent for composition; percentage points for net and change,reported (all five values)\n2,China,50,35,15,35,30,2027 outlook vs 2026,executive survey respondents; item n not disclosed on chart,percent for composition; percentage points for net and change,reported (all five values)\n3,North America,57,27,16,41,44,2027 outlook vs 2026,executive survey respondents; item n not disclosed on chart,percent for composition; percentage points for net and change,reported (all five values)\n4,Other APAC,53,38,9,44,-4,2027 outlook vs 2026,executive survey respondents; item n not disclosed on chart,percent for composition; percentage points for net and change,reported (all five values)\n5,India,71,23,6,65,7,2027 outlook vs 2026,executive survey respondents; item n not disclosed on chart,percent for composition; percentage points for net and change,reported (all five values)\n",
+      "configuration": {
+        "THEME": {
+          "source": {
+            "background": "#ffffff",
+            "ink": "#242424",
+            "title_font": "DejaVu Serif",
+            "title_size": 19,
+            "label_size": 11,
+            "foot_size": 8,
+            "foot_color": "#6b6b6b",
+            "title_xy": [
+              0.055,
+              0.965
+            ],
+            "subtitle_xy": [
+              0.055,
+              0.84
+            ],
+            "foot_xy": [
+              0.055,
+              0.025
+            ],
+            "size": [
+              10,
+              7.5
+            ],
+            "bar_width": 0.56,
+            "colors": [
+              "#c6edfa",
+              "#e5e5e5",
+              "#add0dd",
+              "#d6d6d6"
+            ],
+            "axes": [
+              [
+                0.23,
+                0.13,
+                0.47,
+                0.6
+              ],
+              [
+                0.7,
+                0.13,
+                0.13,
+                0.6
+              ],
+              [
+                0.83,
+                0.13,
+                0.15,
+                0.6
+              ]
+            ],
+            "circle_size": 1050
+          },
+          "neutral": {
+            "background": "#ffffff",
+            "ink": "#242424",
+            "title_font": "DejaVu Sans",
+            "title_size": 19,
+            "label_size": 11,
+            "foot_size": 8,
+            "foot_color": "#6b6b6b",
+            "title_xy": [
+              0.055,
+              0.965
+            ],
+            "subtitle_xy": [
+              0.055,
+              0.84
+            ],
+            "foot_xy": [
+              0.055,
+              0.025
+            ],
+            "size": [
+              10,
+              7.5
+            ],
+            "bar_width": 0.56,
+            "colors": [
+              "#badcd2",
+              "#e3e6e5",
+              "#8baab6",
+              "#d5dbd9"
+            ],
+            "axes": [
+              [
+                0.23,
+                0.13,
+                0.47,
+                0.6
+              ],
+              [
+                0.7,
+                0.13,
+                0.13,
+                0.6
+              ],
+              [
+                0.83,
+                0.13,
+                0.15,
+                0.6
+              ]
+            ],
+            "circle_size": 1050
+          }
+        },
+        "CONTEXT": {
+          "kind": "sentiment",
+          "value_columns": [
+            "promising",
+            "same",
+            "unpromising",
+            "net_sentiment",
+            "change_pp"
+          ],
+          "title": "India leads on growth expectations; North America rebounds",
+          "subtitle": "Executive views of growth prospects in 2027 vs. 2026 | % of respondents",
+          "series_labels": [
+            "Promising",
+            "Same",
+            "Unpromising"
+          ],
+          "net_label": "Net\nsentiment",
+          "change_label": "Change vs. 2026\n(pp)",
+          "footnote": "Source: BoF–McKinsey State of Fashion Executive Survey 2026 and 2027. Printed p. 10."
+        }
+      },
+      "implementation": "Use complete executable chart.py in this immutable bundle; render(data, theme, context) returns a matplotlib figure."
+    }
+  }
+}
