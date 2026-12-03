@@ -1,0 +1,73 @@
+{
+  "THEME": {
+    "source": {
+      "size": [
+        12,
+        9
+      ],
+      "background": "white",
+      "colors": [
+        "#AED0DF",
+        "#416E83"
+      ],
+      "label_colors": [
+        "#07321A",
+        "white"
+      ],
+      "fontsize": 11,
+      "title_size": 19,
+      "bar_width": 0.57,
+      "layout": {
+        "left": 0.05,
+        "right": 0.98,
+        "bottom": 0.19,
+        "top": 0.78,
+        "wspace": 0.35,
+        "hspace": 0.55
+      }
+    },
+    "neutral": {
+      "size": [
+        12,
+        9
+      ],
+      "background": "white",
+      "colors": [
+        "#98A7B0",
+        "#405D71"
+      ],
+      "label_colors": [
+        "#102735",
+        "white"
+      ],
+      "fontsize": 11,
+      "title_size": 19,
+      "bar_width": 0.57,
+      "layout": {
+        "left": 0.05,
+        "right": 0.98,
+        "bottom": 0.19,
+        "top": 0.78,
+        "wspace": 0.35,
+        "hspace": 0.55
+      }
+    }
+  },
+  "CONTEXT": {
+    "mode": "range_grid",
+    "columns": 2,
+    "ylim": [
+      -14,
+      15
+    ],
+    "title": "Fashion growth remains modest across major markets",
+    "subtitle": "Year-on-year retail sales growth by geography and segment, %",
+    "note": "Source: McKinsey Fashion Growth Forecasts 2027. Nominal USD growth at fixed 2025 FX; China mainland. Estimate bars use range midpoints.",
+    "legend": [
+      "Historical",
+      "Estimate"
+    ],
+    "total_suffix": "",
+    "segment_labels": false
+  }
+}

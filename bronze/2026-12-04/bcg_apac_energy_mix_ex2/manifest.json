@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261204_bcg_apac_energy_mix_ex2",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-03T18:19:31.125530+00:00",
+  "source_url": "https://www.bcg.com/publications/2026/asia-pacific-energy-policy-shifts",
+  "figure_ref": "Exhibit 2",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "chart.py": "b3738a6d7f2750b157baa72f2b3100f225861288b8b3d961487e3ef9d8f5890a",
+    "card.md": "bf11f93e4c62a1629b2ba23f2731f033c29987149cb236b6b6ffcb1124a7916b",
+    "validation.json": "daeb4d2b26b39304540a8c1c7fa55daa0acef5d6e2792da1bc76d63cca7bef5f",
+    "record.json": "b0f9101c6bc2f76416ef92437d4ac80868683bc7d2edbe93c91a4c8f43eb6df8",
+    "data.csv": "9fbf57a6f4d1964b3df1560a060d476d5e89f07e3b3db61cc1c95087e6f75e68",
+    "requirements.txt": "4f380cc97c00eb3fa6021832495d778ac1992b133b048b62a57ac142fff60b63",
+    "config.json": "d79bf1a953925732a557f7887861b70eeea84f3c71363b411e66bd15357759a3"
+  },
+  "payload_sha256": "ac4291d9d182aa3da5f5148795e96209bb2289e16a28a1de629186b1414f1e86"
+}

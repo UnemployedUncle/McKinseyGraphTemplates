@@ -1,0 +1,40 @@
+{
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "original_visual_checked": true,
+  "original_evidence": "McKinsey Fashion Growth Forecasts 2027; printed page 11 screenshot",
+  "render_passed": true,
+  "human_review": "pending",
+  "iterations": 2,
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3"
+  },
+  "checks": {
+    "data_semantics": "passed (separate unit test log)",
+    "source_and_neutral_visual_review": "passed, contact sheet reviewed",
+    "denominator_and_units": "prior-year retail sales in each geography and segment",
+    "limitations": "고정 2025 환율 USD 환산 명목 성장률이며 인플레이션 미조정. 예측 구간은 통계적 신뢰구간으로 확인되지 않았다. 세부 모형 미공개. 유럽과 중국 범위가 겹치며 미국 럭셔리 우위도 실적 확정이 아니다."
+  },
+  "scores": {
+    "type": 5,
+    "values_order": 5,
+    "axis": 4,
+    "color_emphasis": 5,
+    "labels_annotations": 5,
+    "title_legend": 4,
+    "aspect_margin": 4
+  },
+  "score_basis": "원문의 좌측 정량 패널만 재현. 원문은 열별 제품군·행별 지역을 별도 제목으로 표시, 재현은 각 패널 제목에 결합. 글꼴 및 여백 근사.",
+  "remaining_differences": "원문의 좌측 정량 패널만 재현. 원문은 열별 제품군·행별 지역을 별도 제목으로 표시, 재현은 각 패널 제목에 결합. 글꼴 및 여백 근사.",
+  "revision": "Second execution expanded range-grid y limits to prevent overlap, increased mix height and improved label contrast.",
+  "png_sha256": {
+    "source": "300262fe75b7ef7434aee19e3b4862b445d28c8e1ac8e4c1ff488aaf2a975613",
+    "neutral": "42cf47a0d175476298fb139ffe4a300c713f0bf1941937829e9fdaca10b33a8e"
+  }
+}

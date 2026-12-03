@@ -1,0 +1,139 @@
+{
+  "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+  "source_title": "Fashion growth remains modest across major markets",
+  "publication_date": "2026-11-30",
+  "collection_date": "2026-12-04",
+  "figure_ref": "PDF printed page 11 (zero-based page 10), fashion and luxury growth grid",
+  "chart_key": "mckinsey_fashion_growth_grid_p11",
+  "business_context": "지역별 제품군 성장률을 비교해 사업 포트폴리오 우선순위를 검토한다.",
+  "key_message": "2027년 미국 럭셔리의 성장 범위 3~5%는 유럽·중국의 0~2%보다 높다.",
+  "chart_type": "Small multiples / actual versus forecast range",
+  "encoding": {
+    "x": "period",
+    "y": "growth rate or percent",
+    "panel": "panel",
+    "color": "actual/estimate or component",
+    "labels": "reported totals or bounds",
+    "ordering": "original order"
+  },
+  "data_spec": {
+    "file": "data.csv",
+    "fields": [
+      "panel",
+      "order",
+      "period",
+      "low",
+      "high",
+      "total",
+      "status",
+      "low_provenance",
+      "high_provenance",
+      "total_provenance",
+      "unit",
+      "total_unit",
+      "denominator",
+      "estimate_basis"
+    ],
+    "denominator": "prior-year retail sales in each geography and segment",
+    "source": "McKinsey Fashion Growth Forecasts 2027; printed page 11 screenshot",
+    "provenance": "see per-value columns; range heights are derived midpoints"
+  },
+  "data_recipe": [
+    "동일 지역·제품군별 전년 대비 명목 성장률을 수집한다.",
+    "실적과 전망을 구분하고 전망 하한·상한을 저장한다.",
+    "공통 축에서 전망의 중앙값으로 막대 높이를 계산하고 범위 자체를 레이블로 남긴다."
+  ],
+  "message_conditions": "고정 2025 환율 USD 환산 명목 성장률이며 인플레이션 미조정. 예측 구간은 통계적 신뢰구간으로 확인되지 않았다. 세부 모형 미공개. 유럽과 중국 범위가 겹치며 미국 럭셔리 우위도 실적 확정이 아니다.",
+  "design_moves": [
+    "common scale",
+    "direct data labels",
+    "color encodes status or components"
+  ],
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "diff_notes": "원문의 좌측 정량 패널만 재현. 원문은 열별 제품군·행별 지역을 별도 제목으로 표시, 재현은 각 패널 제목에 결합. 글꼴 및 여백 근사.",
+  "human_review": "pending",
+  "training_eligible": false,
+  "training_pair": {
+    "instruction": "Recreate Small multiples / actual versus forecast range with supplied data and themes.",
+    "response": {
+      "code": "from pathlib import Path\nimport argparse, json\nimport matplotlib\nmatplotlib.use('Agg')\nimport matplotlib.pyplot as plt\nimport numpy as np\nimport pandas as pd\nfrom matplotlib.patches import Patch\n\n\ndef validate(data, context):\n    if data.empty or data.duplicated(['panel','period']).any():\n        raise ValueError('Empty or duplicate observation')\n    if context['mode']=='range_grid':\n        if data[['low','high']].isna().any().any() or (data.low>data.high).any():\n            raise ValueError('Invalid bounds')\n    elif context['mode']=='mix':\n        if not (data.low+data.high==100).all() or (data.total<=0).any() or (data[['low','high']]<0).any().any():\n            raise ValueError('Invalid shares or total')\n    elif context['mode']=='risk':\n        if not np.allclose(data.low+data.high,data.total) or (data[['low','high']]<0).any().any() or (data.total>100).any():\n            raise ValueError('Invalid risk components')\n    else: raise ValueError('Unknown mode')\n\n\ndef render(data, theme, context):\n    validate(data, context)\n    groups=list(dict.fromkeys(data.panel))\n    cols=context['columns']; rows=int(np.ceil(len(groups)/cols))\n    fig, axs=plt.subplots(rows,cols,figsize=theme['size'],squeeze=False)\n    fig.patch.set_facecolor(theme['background'])\n    for a in axs.flat: a.set_visible(False)\n    mode=context['mode']; colors=theme['colors']; fontsize=theme['fontsize']\n    for i,g in enumerate(groups):\n        a=axs.flat[i]; a.set_visible(True); a.set_facecolor(theme['background'])\n        d=data[data.panel==g].sort_values('order'); x=np.arange(len(d))\n        for s in a.spines.values(): s.set_visible(False)\n        a.set_xticks(x,d.period.astype(str),fontsize=fontsize-1)\n        a.tick_params(axis='both',length=0); a.set_yticks([])\n        a.set_title(g,fontsize=fontsize+1,fontweight='bold',loc='center',pad=10)\n        a.set_xlim(-.55,len(d)-.45)\n        if mode=='range_grid':\n            y=(d.low+d.high)/2\n            a.bar(x,y,width=theme['bar_width'],color=[colors[int(s=='estimate')] for s in d.status])\n            a.axhline(0,color='#222222',lw=.9)\n            a.set_ylim(context['ylim'])\n            for j,(lo,hi,v) in enumerate(zip(d.low,d.high,y)):\n                label=f'{lo:g}' if lo==hi else f'{lo:g} to {hi:g}'\n                a.annotate(label,(j,v),xytext=(0,3 if v>=0 else -3),textcoords='offset points',ha='center',va='bottom' if v>=0 else 'top',fontsize=fontsize)\n        else:\n            a.bar(x,d.low,width=theme['bar_width'],color=colors[0])\n            a.bar(x,d.high,bottom=d.low,width=theme['bar_width'],color=colors[1])\n            a.set_ylim(context['ylim']); a.axhline(0,color='#666666',lw=.8)\n            for j,r in enumerate(d.itertuples()):\n                h=r.low+r.high\n                a.annotate(f'{r.total:g}'+context['total_suffix'],(j,h),xytext=(0,4),textcoords='offset points',ha='center',fontsize=fontsize,fontweight='bold' if mode=='mix' else 'normal')\n                if context['segment_labels']:\n                    for v,b,c in [(r.low,0,theme['label_colors'][0]),(r.high,r.low,theme['label_colors'][1])]:\n                        a.text(j,b+v/2,f'{v:g}%',ha='center',va='center',color=c,fontsize=fontsize-1)\n    fig.text(.05,.96,context['title'],ha='left',va='top',fontsize=theme['title_size'],fontweight='bold')\n    fig.text(.05,.86,context['subtitle'],ha='left',va='top',fontsize=fontsize)\n    if context['legend']:\n        fig.legend(handles=[Patch(facecolor=c,label=l) for c,l in zip(colors,context['legend'])],loc='lower center',bbox_to_anchor=(.5,.10),frameon=False,ncol=len(colors),fontsize=fontsize-1)\n    fig.text(.05,.025,context['note'],ha='left',va='bottom',fontsize=fontsize-2,color='#555555',wrap=True)\n    fig.subplots_adjust(**theme['layout'])\n    return fig\n\n\ndef main():\n    base=Path(__file__).resolve().parent\n    p=argparse.ArgumentParser(); p.add_argument('--data',type=Path,default=base/'data.csv'); p.add_argument('--config',type=Path,default=base/'config.json'); p.add_argument('--theme',choices=['source','neutral'],default='source'); p.add_argument('--output',type=Path,default=Path('source.png')); p.add_argument('--dpi',type=int,default=200); a=p.parse_args()\n    cfg=json.loads(a.config.read_text()); fig=render(pd.read_csv(a.data),cfg['THEME'][a.theme],cfg['CONTEXT']); a.output.parent.mkdir(parents=True,exist_ok=True); fig.savefig(a.output,dpi=a.dpi); plt.close(fig)\n\nif __name__=='__main__': main()\n",
+      "input_csv": "panel,order,period,low,high,total,status,low_provenance,high_provenance,total_provenance,unit,total_unit,denominator,estimate_basis\nEurope | Fashion,0,2023,4,4,,actual,reported,reported,missing,percent,not applicable,prior-year retail sales in each geography and segment,observed value\nEurope | Fashion,1,2024,2,2,,actual,reported,reported,missing,percent,not applicable,prior-year retail sales in each geography and segment,observed value\nEurope | Fashion,2,2025,2,2,,actual,reported,reported,missing,percent,not applicable,prior-year retail sales in each geography and segment,observed value\nEurope | Fashion,3,2026E,1,2,,estimate,reported,reported,missing,percent,not applicable,prior-year retail sales in each geography and segment,height=(low+high)/2 (derived)\nEurope | Fashion,4,2027E,0,2,,estimate,reported,reported,missing,percent,not applicable,prior-year retail sales in each geography and segment,height=(low+high)/2 (derived)\nEurope | Luxury,0,2023,8,8,,actual,reported,reported,missing,percent,not applicable,prior-year retail sales in each geography and segment,observed value\nEurope | Luxury,1,2024,2,2,,actual,reported,reported,missing,percent,not applicable,prior-year retail sales in each geography and segment,observed value\nEurope | Luxury,2,2025,-2,-2,,actual,reported,reported,missing,percent,not applicable,prior-year retail sales in each geography and segment,observed value\nEurope | Luxury,3,2026E,-1,1,,estimate,reported,reported,missing,percent,not applicable,prior-year retail sales in each geography and segment,height=(low+high)/2 (derived)\nEurope | Luxury,4,2027E,0,2,,estimate,reported,reported,missing,percent,not applicable,prior-year retail sales in each geography and segment,height=(low+high)/2 (derived)\nUS | Fashion,0,2023,-1,-1,,actual,reported,reported,missing,percent,not applicable,prior-year retail sales in each geography and segment,observed value\nUS | Fashion,1,2024,3,3,,actual,reported,reported,missing,percent,not applicable,prior-year retail sales in each geography and segment,observed value\nUS | Fashion,2,2025,3,3,,actual,reported,reported,missing,percent,not applicable,prior-year retail sales in each geography and segment,observed value\nUS | Fashion,3,2026E,2,3,,estimate,reported,reported,missing,percent,not applicable,prior-year retail sales in each geography and segment,height=(low+high)/2 (derived)\nUS | Fashion,4,2027E,1,3,,estimate,reported,reported,missing,percent,not applicable,prior-year retail sales in each geography and segment,height=(low+high)/2 (derived)\nUS | Luxury,0,2023,5,5,,actual,reported,reported,missing,percent,not applicable,prior-year retail sales in each geography and segment,observed value\nUS | Luxury,1,2024,2,2,,actual,reported,reported,missing,percent,not applicable,prior-year retail sales in each geography and segment,observed value\nUS | Luxury,2,2025,2,2,,actual,reported,reported,missing,percent,not applicable,prior-year retail sales in each geography and segment,observed value\nUS | Luxury,3,2026E,4,5,,estimate,reported,reported,missing,percent,not applicable,prior-year retail sales in each geography and segment,height=(low+high)/2 (derived)\nUS | Luxury,4,2027E,3,5,,estimate,reported,reported,missing,percent,not applicable,prior-year retail sales in each geography and segment,height=(low+high)/2 (derived)\nChina | Fashion,0,2023,9,9,,actual,reported,reported,missing,percent,not applicable,prior-year retail sales in each geography and segment,observed value\nChina | Fashion,1,2024,2,2,,actual,reported,reported,missing,percent,not applicable,prior-year retail sales in each geography and segment,observed value\nChina | Fashion,2,2025,3,3,,actual,reported,reported,missing,percent,not applicable,prior-year retail sales in each geography and segment,observed value\nChina | Fashion,3,2026E,4,5,,estimate,reported,reported,missing,percent,not applicable,prior-year retail sales in each geography and segment,height=(low+high)/2 (derived)\nChina | Fashion,4,2027E,3,5,,estimate,reported,reported,missing,percent,not applicable,prior-year retail sales in each geography and segment,height=(low+high)/2 (derived)\nChina | Luxury,0,2023,12,12,,actual,reported,reported,missing,percent,not applicable,prior-year retail sales in each geography and segment,observed value\nChina | Luxury,1,2024,-8,-8,,actual,reported,reported,missing,percent,not applicable,prior-year retail sales in each geography and segment,observed value\nChina | Luxury,2,2025,-3,-3,,actual,reported,reported,missing,percent,not applicable,prior-year retail sales in each geography and segment,observed value\nChina | Luxury,3,2026E,1,2,,estimate,reported,reported,missing,percent,not applicable,prior-year retail sales in each geography and segment,height=(low+high)/2 (derived)\nChina | Luxury,4,2027E,0,2,,estimate,reported,reported,missing,percent,not applicable,prior-year retail sales in each geography and segment,height=(low+high)/2 (derived)\n",
+      "configuration": {
+        "THEME": {
+          "source": {
+            "size": [
+              12,
+              9
+            ],
+            "background": "white",
+            "colors": [
+              "#AED0DF",
+              "#416E83"
+            ],
+            "label_colors": [
+              "#07321A",
+              "white"
+            ],
+            "fontsize": 11,
+            "title_size": 19,
+            "bar_width": 0.57,
+            "layout": {
+              "left": 0.05,
+              "right": 0.98,
+              "bottom": 0.19,
+              "top": 0.78,
+              "wspace": 0.35,
+              "hspace": 0.55
+            }
+          },
+          "neutral": {
+            "size": [
+              12,
+              9
+            ],
+            "background": "white",
+            "colors": [
+              "#98A7B0",
+              "#405D71"
+            ],
+            "label_colors": [
+              "#102735",
+              "white"
+            ],
+            "fontsize": 11,
+            "title_size": 19,
+            "bar_width": 0.57,
+            "layout": {
+              "left": 0.05,
+              "right": 0.98,
+              "bottom": 0.19,
+              "top": 0.78,
+              "wspace": 0.35,
+              "hspace": 0.55
+            }
+          }
+        },
+        "CONTEXT": {
+          "mode": "range_grid",
+          "columns": 2,
+          "ylim": [
+            -14,
+            15
+          ],
+          "title": "Fashion growth remains modest across major markets",
+          "subtitle": "Year-on-year retail sales growth by geography and segment, %",
+          "note": "Source: McKinsey Fashion Growth Forecasts 2027. Nominal USD growth at fixed 2025 FX; China mainland. Estimate bars use range midpoints.",
+          "legend": [
+            "Historical",
+            "Estimate"
+          ],
+          "total_suffix": "",
+          "segment_labels": false
+        }
+      },
+      "command": "python chart.py --theme source --output source.png --dpi 200"
+    }
+  },
+  "split_group": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf"
+}

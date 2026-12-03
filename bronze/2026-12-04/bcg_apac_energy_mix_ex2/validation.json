@@ -1,0 +1,40 @@
+{
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "original_visual_checked": true,
+  "original_evidence": "IEA World Energy Outlook 2025, Current Policies Scenario; BCG Exhibit 2 image",
+  "render_passed": true,
+  "human_review": "pending",
+  "iterations": 2,
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3"
+  },
+  "checks": {
+    "data_semantics": "passed (separate unit test log)",
+    "source_and_neutral_visual_review": "passed, contact sheet reviewed",
+    "denominator_and_units": "total energy supply per region and year",
+    "limitations": "IEA Current Policies Scenario 기반 전망으로 확정 미래가 아니다. APAC 합계와 표시된 개별 국가의 합을 동일시하지 않는다. 반올림된 비율로 절대 구성량을 정확히 역산할 수 없다. 명목/실질 해당 없음."
+  },
+  "scores": {
+    "type": 5,
+    "values_order": 5,
+    "axis": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 4,
+    "title_legend": 4,
+    "aspect_margin": 4
+  },
+  "score_basis": "원문은 APAC 뒤 수직 점선과 화살표가 있으나 재현에는 포함하지 않음. 글꼴·여백 근사. 값과 색상 계열 및 패널 순서 유지.",
+  "remaining_differences": "원문은 APAC 뒤 수직 점선과 화살표가 있으나 재현에는 포함하지 않음. 글꼴·여백 근사. 값과 색상 계열 및 패널 순서 유지.",
+  "revision": "Second execution expanded range-grid y limits to prevent overlap, increased mix height and improved label contrast.",
+  "png_sha256": {
+    "source": "3dbd9bc3c2ba2a30a08a9a51446a9a5bb624563a7d6d44f3510fd13b116c7e5f",
+    "neutral": "8b5a2d689a0625796eee4e9ec177874e67ad95c31ec68eb65a4a94f4b3880bd6"
+  }
+}

@@ -108,5 +108,8 @@
 | bronze | [20261203_bain_workflow_redesign_outcomes_fig2](../bronze/2026-12-03/bain_workflow_redesign_outcomes_fig2) | pending | verified |
 | bronze | [20261203_bcg_africa_flood_investment_ex2](../bronze/2026-12-03/bcg_africa_flood_investment_ex2) | pending | verified |
 | bronze | [20261203_mckinsey_fashion_regional_sentiment_p10](../bronze/2026-12-03/mckinsey_fashion_regional_sentiment_p10) | pending | verified |
+| bronze | [20261204_bain_ai_disruption_risk_fig4](../bronze/2026-12-04/bain_ai_disruption_risk_fig4) | pending | verified |
+| bronze | [20261204_bcg_apac_energy_mix_ex2](../bronze/2026-12-04/bcg_apac_energy_mix_ex2) | pending | verified |
+| bronze | [20261204_mckinsey_fashion_growth_grid_p11](../bronze/2026-12-04/mckinsey_fashion_growth_grid_p11) | pending | verified |
 
 검수할 정확한 payload_sha256은 각 manifest.json과 index.json에서 확인합니다.

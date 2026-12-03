@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261204_bain_ai_disruption_risk_fig4",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-03T18:19:31.128121+00:00",
+  "source_url": "https://www.bain.com/insights/survey-workflow-redesign-is-key-to-ai-success/",
+  "figure_ref": "Figure 4",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "chart.py": "b3738a6d7f2750b157baa72f2b3100f225861288b8b3d961487e3ef9d8f5890a",
+    "card.md": "5665abd890ec1e37a982280a7d0b7cd3e9489938665e832c9394329b2bfff358",
+    "validation.json": "2c224e33dde243aa34b8ad48cefc29d8494c86d21b82d70e35bbb0c01d3ead64",
+    "record.json": "56fd94fcf8b232ae949220534a899be16046e908b0597289e541c6bedb6c690d",
+    "data.csv": "6d6b4a868955e8d68ca10b3d00ac40feaeae5bd799a71259ec6b7cff87a2deb0",
+    "requirements.txt": "4f380cc97c00eb3fa6021832495d778ac1992b133b048b62a57ac142fff60b63",
+    "config.json": "ffc59e4be7313761f6147f866822caa3c5e5aaa792ed341aa8827260a8c511b0"
+  },
+  "payload_sha256": "f8b86306c7677d7e2ea3e52f827b5af3126a573e6ef8296845fc84406951baef"
+}

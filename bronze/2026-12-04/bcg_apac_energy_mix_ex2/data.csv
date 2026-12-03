@@ -1,0 +1,19 @@
+panel,order,period,low,high,total,status,low_provenance,high_provenance,total_provenance,unit,total_unit,denominator,estimate_basis
+Asia-Pacific,0,2024,21,79,318,reported,reported,reported,reported,percent,EJ,total energy supply per region and year,original labels
+Asia-Pacific,1,2040,40,60,366,forecast,reported,reported,reported,percent,EJ,total energy supply per region and year,original labels
+Asia-Pacific,2,2050,49,51,384,forecast,reported,reported,reported,percent,EJ,total energy supply per region and year,original labels
+China,0,2024,16,84,179,reported,reported,reported,reported,percent,EJ,total energy supply per region and year,original labels
+China,1,2040,40,60,183,forecast,reported,reported,reported,percent,EJ,total energy supply per region and year,original labels
+China,2,2050,52,48,178,forecast,reported,reported,reported,percent,EJ,total energy supply per region and year,original labels
+India,0,2024,31,69,54,reported,reported,reported,reported,percent,EJ,total energy supply per region and year,original labels
+India,1,2040,43,57,79,forecast,reported,reported,reported,percent,EJ,total energy supply per region and year,original labels
+India,2,2050,50,50,91,forecast,reported,reported,reported,percent,EJ,total energy supply per region and year,original labels
+Japan,0,2024,19,81,16,reported,reported,reported,reported,percent,EJ,total energy supply per region and year,original labels
+Japan,1,2040,39,61,14,forecast,reported,reported,reported,percent,EJ,total energy supply per region and year,original labels
+Japan,2,2050,47,53,13,forecast,reported,reported,reported,percent,EJ,total energy supply per region and year,original labels
+ASEAN,0,2024,30,70,38,reported,reported,reported,reported,percent,EJ,total energy supply per region and year,original labels
+ASEAN,1,2040,37,63,53,forecast,reported,reported,reported,percent,EJ,total energy supply per region and year,original labels
+ASEAN,2,2050,43,57,62,forecast,reported,reported,reported,percent,EJ,total energy supply per region and year,original labels
+Australia,0,2024,9,91,6,reported,reported,reported,reported,percent,EJ,total energy supply per region and year,original labels
+Australia,1,2040,43,57,4,forecast,reported,reported,reported,percent,EJ,total energy supply per region and year,original labels
+Australia,2,2050,62,38,4,forecast,reported,reported,reported,percent,EJ,total energy supply per region and year,original labels

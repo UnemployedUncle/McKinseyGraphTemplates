@@ -1,0 +1,139 @@
+{
+  "source_url": "https://www.bcg.com/publications/2026/asia-pacific-energy-policy-shifts",
+  "source_title": "Fossil fuels remain over half of APAC energy in 2050",
+  "publication_date": "2026-11-30",
+  "collection_date": "2026-12-04",
+  "figure_ref": "Exhibit 2",
+  "chart_key": "bcg_apac_energy_mix_ex2",
+  "business_context": "에너지 믹스 전환을 국가별로 비교해 기존 자산과 신규 자산의 투자 균형을 검토한다.",
+  "key_message": "아시아태평양 전체 화석연료 비중은 2024년 79%에서 2050년 51%로 하락하나 과반을 유지한다.",
+  "chart_type": "Composition shift / 100% stacked small multiples",
+  "encoding": {
+    "x": "period",
+    "y": "growth rate or percent",
+    "panel": "panel",
+    "color": "actual/estimate or component",
+    "labels": "reported totals or bounds",
+    "ordering": "original order"
+  },
+  "data_spec": {
+    "file": "data.csv",
+    "fields": [
+      "panel",
+      "order",
+      "period",
+      "low",
+      "high",
+      "total",
+      "status",
+      "low_provenance",
+      "high_provenance",
+      "total_provenance",
+      "unit",
+      "total_unit",
+      "denominator",
+      "estimate_basis"
+    ],
+    "denominator": "total energy supply per region and year",
+    "source": "IEA World Energy Outlook 2025, Current Policies Scenario; BCG Exhibit 2 image",
+    "provenance": "see per-value columns; range heights are derived midpoints"
+  },
+  "data_recipe": [
+    "시장별 동일한 에너지 공급 범위와 단위를 정한다.",
+    "연도별 전체 공급량과 두 에너지 구성비를 수집한다.",
+    "구성비 합계 100%를 검사하고 막대 위에는 실제 총량 EJ를 별도로 표시한다."
+  ],
+  "message_conditions": "IEA Current Policies Scenario 기반 전망으로 확정 미래가 아니다. APAC 합계와 표시된 개별 국가의 합을 동일시하지 않는다. 반올림된 비율로 절대 구성량을 정확히 역산할 수 없다. 명목/실질 해당 없음.",
+  "design_moves": [
+    "common scale",
+    "direct data labels",
+    "color encodes status or components"
+  ],
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "diff_notes": "원문은 APAC 뒤 수직 점선과 화살표가 있으나 재현에는 포함하지 않음. 글꼴·여백 근사. 값과 색상 계열 및 패널 순서 유지.",
+  "human_review": "pending",
+  "training_eligible": false,
+  "training_pair": {
+    "instruction": "Recreate Composition shift / 100% stacked small multiples with supplied data and themes.",
+    "response": {
+      "code": "from pathlib import Path\nimport argparse, json\nimport matplotlib\nmatplotlib.use('Agg')\nimport matplotlib.pyplot as plt\nimport numpy as np\nimport pandas as pd\nfrom matplotlib.patches import Patch\n\n\ndef validate(data, context):\n    if data.empty or data.duplicated(['panel','period']).any():\n        raise ValueError('Empty or duplicate observation')\n    if context['mode']=='range_grid':\n        if data[['low','high']].isna().any().any() or (data.low>data.high).any():\n            raise ValueError('Invalid bounds')\n    elif context['mode']=='mix':\n        if not (data.low+data.high==100).all() or (data.total<=0).any() or (data[['low','high']]<0).any().any():\n            raise ValueError('Invalid shares or total')\n    elif context['mode']=='risk':\n        if not np.allclose(data.low+data.high,data.total) or (data[['low','high']]<0).any().any() or (data.total>100).any():\n            raise ValueError('Invalid risk components')\n    else: raise ValueError('Unknown mode')\n\n\ndef render(data, theme, context):\n    validate(data, context)\n    groups=list(dict.fromkeys(data.panel))\n    cols=context['columns']; rows=int(np.ceil(len(groups)/cols))\n    fig, axs=plt.subplots(rows,cols,figsize=theme['size'],squeeze=False)\n    fig.patch.set_facecolor(theme['background'])\n    for a in axs.flat: a.set_visible(False)\n    mode=context['mode']; colors=theme['colors']; fontsize=theme['fontsize']\n    for i,g in enumerate(groups):\n        a=axs.flat[i]; a.set_visible(True); a.set_facecolor(theme['background'])\n        d=data[data.panel==g].sort_values('order'); x=np.arange(len(d))\n        for s in a.spines.values(): s.set_visible(False)\n        a.set_xticks(x,d.period.astype(str),fontsize=fontsize-1)\n        a.tick_params(axis='both',length=0); a.set_yticks([])\n        a.set_title(g,fontsize=fontsize+1,fontweight='bold',loc='center',pad=10)\n        a.set_xlim(-.55,len(d)-.45)\n        if mode=='range_grid':\n            y=(d.low+d.high)/2\n            a.bar(x,y,width=theme['bar_width'],color=[colors[int(s=='estimate')] for s in d.status])\n            a.axhline(0,color='#222222',lw=.9)\n            a.set_ylim(context['ylim'])\n            for j,(lo,hi,v) in enumerate(zip(d.low,d.high,y)):\n                label=f'{lo:g}' if lo==hi else f'{lo:g} to {hi:g}'\n                a.annotate(label,(j,v),xytext=(0,3 if v>=0 else -3),textcoords='offset points',ha='center',va='bottom' if v>=0 else 'top',fontsize=fontsize)\n        else:\n            a.bar(x,d.low,width=theme['bar_width'],color=colors[0])\n            a.bar(x,d.high,bottom=d.low,width=theme['bar_width'],color=colors[1])\n            a.set_ylim(context['ylim']); a.axhline(0,color='#666666',lw=.8)\n            for j,r in enumerate(d.itertuples()):\n                h=r.low+r.high\n                a.annotate(f'{r.total:g}'+context['total_suffix'],(j,h),xytext=(0,4),textcoords='offset points',ha='center',fontsize=fontsize,fontweight='bold' if mode=='mix' else 'normal')\n                if context['segment_labels']:\n                    for v,b,c in [(r.low,0,theme['label_colors'][0]),(r.high,r.low,theme['label_colors'][1])]:\n                        a.text(j,b+v/2,f'{v:g}%',ha='center',va='center',color=c,fontsize=fontsize-1)\n    fig.text(.05,.96,context['title'],ha='left',va='top',fontsize=theme['title_size'],fontweight='bold')\n    fig.text(.05,.86,context['subtitle'],ha='left',va='top',fontsize=fontsize)\n    if context['legend']:\n        fig.legend(handles=[Patch(facecolor=c,label=l) for c,l in zip(colors,context['legend'])],loc='lower center',bbox_to_anchor=(.5,.10),frameon=False,ncol=len(colors),fontsize=fontsize-1)\n    fig.text(.05,.025,context['note'],ha='left',va='bottom',fontsize=fontsize-2,color='#555555',wrap=True)\n    fig.subplots_adjust(**theme['layout'])\n    return fig\n\n\ndef main():\n    base=Path(__file__).resolve().parent\n    p=argparse.ArgumentParser(); p.add_argument('--data',type=Path,default=base/'data.csv'); p.add_argument('--config',type=Path,default=base/'config.json'); p.add_argument('--theme',choices=['source','neutral'],default='source'); p.add_argument('--output',type=Path,default=Path('source.png')); p.add_argument('--dpi',type=int,default=200); a=p.parse_args()\n    cfg=json.loads(a.config.read_text()); fig=render(pd.read_csv(a.data),cfg['THEME'][a.theme],cfg['CONTEXT']); a.output.parent.mkdir(parents=True,exist_ok=True); fig.savefig(a.output,dpi=a.dpi); plt.close(fig)\n\nif __name__=='__main__': main()\n",
+      "input_csv": "panel,order,period,low,high,total,status,low_provenance,high_provenance,total_provenance,unit,total_unit,denominator,estimate_basis\nAsia-Pacific,0,2024,21,79,318,reported,reported,reported,reported,percent,EJ,total energy supply per region and year,original labels\nAsia-Pacific,1,2040,40,60,366,forecast,reported,reported,reported,percent,EJ,total energy supply per region and year,original labels\nAsia-Pacific,2,2050,49,51,384,forecast,reported,reported,reported,percent,EJ,total energy supply per region and year,original labels\nChina,0,2024,16,84,179,reported,reported,reported,reported,percent,EJ,total energy supply per region and year,original labels\nChina,1,2040,40,60,183,forecast,reported,reported,reported,percent,EJ,total energy supply per region and year,original labels\nChina,2,2050,52,48,178,forecast,reported,reported,reported,percent,EJ,total energy supply per region and year,original labels\nIndia,0,2024,31,69,54,reported,reported,reported,reported,percent,EJ,total energy supply per region and year,original labels\nIndia,1,2040,43,57,79,forecast,reported,reported,reported,percent,EJ,total energy supply per region and year,original labels\nIndia,2,2050,50,50,91,forecast,reported,reported,reported,percent,EJ,total energy supply per region and year,original labels\nJapan,0,2024,19,81,16,reported,reported,reported,reported,percent,EJ,total energy supply per region and year,original labels\nJapan,1,2040,39,61,14,forecast,reported,reported,reported,percent,EJ,total energy supply per region and year,original labels\nJapan,2,2050,47,53,13,forecast,reported,reported,reported,percent,EJ,total energy supply per region and year,original labels\nASEAN,0,2024,30,70,38,reported,reported,reported,reported,percent,EJ,total energy supply per region and year,original labels\nASEAN,1,2040,37,63,53,forecast,reported,reported,reported,percent,EJ,total energy supply per region and year,original labels\nASEAN,2,2050,43,57,62,forecast,reported,reported,reported,percent,EJ,total energy supply per region and year,original labels\nAustralia,0,2024,9,91,6,reported,reported,reported,reported,percent,EJ,total energy supply per region and year,original labels\nAustralia,1,2040,43,57,4,forecast,reported,reported,reported,percent,EJ,total energy supply per region and year,original labels\nAustralia,2,2050,62,38,4,forecast,reported,reported,reported,percent,EJ,total energy supply per region and year,original labels\n",
+      "configuration": {
+        "THEME": {
+          "source": {
+            "size": [
+              15,
+              8.8
+            ],
+            "background": "white",
+            "colors": [
+              "#18B55C",
+              "#103B22"
+            ],
+            "label_colors": [
+              "#07321A",
+              "white"
+            ],
+            "fontsize": 11,
+            "title_size": 19,
+            "bar_width": 0.8,
+            "layout": {
+              "left": 0.05,
+              "right": 0.98,
+              "bottom": 0.19,
+              "top": 0.78,
+              "wspace": 0.17,
+              "hspace": 0.55
+            }
+          },
+          "neutral": {
+            "size": [
+              15,
+              8.8
+            ],
+            "background": "white",
+            "colors": [
+              "#98A7B0",
+              "#405D71"
+            ],
+            "label_colors": [
+              "#102735",
+              "white"
+            ],
+            "fontsize": 11,
+            "title_size": 19,
+            "bar_width": 0.8,
+            "layout": {
+              "left": 0.05,
+              "right": 0.98,
+              "bottom": 0.19,
+              "top": 0.78,
+              "wspace": 0.17,
+              "hspace": 0.55
+            }
+          }
+        },
+        "CONTEXT": {
+          "mode": "mix",
+          "columns": 6,
+          "ylim": [
+            0,
+            115
+          ],
+          "title": "Fossil fuels remain over half of APAC energy in 2050",
+          "subtitle": "Asia-Pacific total energy supply mix (EJ and share %)",
+          "note": "Source: IEA World Energy Outlook 2025, Current Policies Scenario; BCG analysis. Shares are percent; totals above bars are EJ.",
+          "legend": [
+            "Clean / low-carbon",
+            "Conventional"
+          ],
+          "total_suffix": "",
+          "segment_labels": true
+        }
+      },
+      "command": "python chart.py --theme source --output source.png --dpi 200"
+    }
+  },
+  "split_group": "https://www.bcg.com/publications/2026/asia-pacific-energy-policy-shifts"
+}

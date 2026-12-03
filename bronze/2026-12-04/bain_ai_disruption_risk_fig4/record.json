@@ -1,0 +1,139 @@
+{
+  "source_url": "https://www.bain.com/insights/survey-workflow-redesign-is-key-to-ai-success/",
+  "source_title": "Technology executives report greater AI disruption risk",
+  "publication_date": "2026-11-18",
+  "collection_date": "2026-12-04",
+  "figure_ref": "Figure 4",
+  "chart_key": "bain_ai_disruption_risk_fig4",
+  "business_context": "기술 변화에 따른 경쟁 위협의 주관적 인식을 업종별·시점별로 비교한다.",
+  "key_message": "2026년 3분기 높은 또는 매우 높은 AI 교란 위험을 예상한 기술 집단은 59%, 비기술 집단은 32%였다.",
+  "chart_type": "Segment divergence / stacked column comparison",
+  "encoding": {
+    "x": "period",
+    "y": "growth rate or percent",
+    "panel": "panel",
+    "color": "actual/estimate or component",
+    "labels": "reported totals or bounds",
+    "ordering": "original order"
+  },
+  "data_spec": {
+    "file": "data.csv",
+    "fields": [
+      "panel",
+      "order",
+      "period",
+      "low",
+      "high",
+      "total",
+      "status",
+      "low_provenance",
+      "high_provenance",
+      "total_provenance",
+      "unit",
+      "total_unit",
+      "denominator",
+      "estimate_basis"
+    ],
+    "denominator": "valid respondents per tech/non-tech subgroup and quarter (not disclosed)",
+    "source": "Bain AI readiness surveys; Figure 4 Flourish 30550253 thumbnail",
+    "provenance": "see per-value columns; range heights are derived midpoints"
+  },
+  "data_recipe": [
+    "동일 위험 설문 문항을 반복 조사한다.",
+    "집단별 유효 응답자 분모로 높은·매우 높은 위험 비율을 계산한다.",
+    "합계와 내부 구간을 별도로 검증하고 두 패널의 동일 축을 사용한다."
+  ],
+  "message_conditions": "전체 조사 n=184/197/200, 집단별 유효 표본 수 미공개. 자기보고 위험 인식이지 객관적 위험 확률이 아니다. 원문 이미지 합계와 HTML 대체 텍스트 수치가 불일치하여 이미지 표시값 우선. 내부 분할은 픽셀 판독(±1%p)이며 공개 정확값 아님.",
+  "design_moves": [
+    "common scale",
+    "direct data labels",
+    "color encodes status or components"
+  ],
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "diff_notes": "총량은 원본 이미지 공개값. 내부 분할 추정 및 보완 계산값을 명시. 제목·글꼴·여백 근사, 인터랙션 제외.",
+  "human_review": "pending",
+  "training_eligible": false,
+  "training_pair": {
+    "instruction": "Recreate Segment divergence / stacked column comparison with supplied data and themes.",
+    "response": {
+      "code": "from pathlib import Path\nimport argparse, json\nimport matplotlib\nmatplotlib.use('Agg')\nimport matplotlib.pyplot as plt\nimport numpy as np\nimport pandas as pd\nfrom matplotlib.patches import Patch\n\n\ndef validate(data, context):\n    if data.empty or data.duplicated(['panel','period']).any():\n        raise ValueError('Empty or duplicate observation')\n    if context['mode']=='range_grid':\n        if data[['low','high']].isna().any().any() or (data.low>data.high).any():\n            raise ValueError('Invalid bounds')\n    elif context['mode']=='mix':\n        if not (data.low+data.high==100).all() or (data.total<=0).any() or (data[['low','high']]<0).any().any():\n            raise ValueError('Invalid shares or total')\n    elif context['mode']=='risk':\n        if not np.allclose(data.low+data.high,data.total) or (data[['low','high']]<0).any().any() or (data.total>100).any():\n            raise ValueError('Invalid risk components')\n    else: raise ValueError('Unknown mode')\n\n\ndef render(data, theme, context):\n    validate(data, context)\n    groups=list(dict.fromkeys(data.panel))\n    cols=context['columns']; rows=int(np.ceil(len(groups)/cols))\n    fig, axs=plt.subplots(rows,cols,figsize=theme['size'],squeeze=False)\n    fig.patch.set_facecolor(theme['background'])\n    for a in axs.flat: a.set_visible(False)\n    mode=context['mode']; colors=theme['colors']; fontsize=theme['fontsize']\n    for i,g in enumerate(groups):\n        a=axs.flat[i]; a.set_visible(True); a.set_facecolor(theme['background'])\n        d=data[data.panel==g].sort_values('order'); x=np.arange(len(d))\n        for s in a.spines.values(): s.set_visible(False)\n        a.set_xticks(x,d.period.astype(str),fontsize=fontsize-1)\n        a.tick_params(axis='both',length=0); a.set_yticks([])\n        a.set_title(g,fontsize=fontsize+1,fontweight='bold',loc='center',pad=10)\n        a.set_xlim(-.55,len(d)-.45)\n        if mode=='range_grid':\n            y=(d.low+d.high)/2\n            a.bar(x,y,width=theme['bar_width'],color=[colors[int(s=='estimate')] for s in d.status])\n            a.axhline(0,color='#222222',lw=.9)\n            a.set_ylim(context['ylim'])\n            for j,(lo,hi,v) in enumerate(zip(d.low,d.high,y)):\n                label=f'{lo:g}' if lo==hi else f'{lo:g} to {hi:g}'\n                a.annotate(label,(j,v),xytext=(0,3 if v>=0 else -3),textcoords='offset points',ha='center',va='bottom' if v>=0 else 'top',fontsize=fontsize)\n        else:\n            a.bar(x,d.low,width=theme['bar_width'],color=colors[0])\n            a.bar(x,d.high,bottom=d.low,width=theme['bar_width'],color=colors[1])\n            a.set_ylim(context['ylim']); a.axhline(0,color='#666666',lw=.8)\n            for j,r in enumerate(d.itertuples()):\n                h=r.low+r.high\n                a.annotate(f'{r.total:g}'+context['total_suffix'],(j,h),xytext=(0,4),textcoords='offset points',ha='center',fontsize=fontsize,fontweight='bold' if mode=='mix' else 'normal')\n                if context['segment_labels']:\n                    for v,b,c in [(r.low,0,theme['label_colors'][0]),(r.high,r.low,theme['label_colors'][1])]:\n                        a.text(j,b+v/2,f'{v:g}%',ha='center',va='center',color=c,fontsize=fontsize-1)\n    fig.text(.05,.96,context['title'],ha='left',va='top',fontsize=theme['title_size'],fontweight='bold')\n    fig.text(.05,.86,context['subtitle'],ha='left',va='top',fontsize=fontsize)\n    if context['legend']:\n        fig.legend(handles=[Patch(facecolor=c,label=l) for c,l in zip(colors,context['legend'])],loc='lower center',bbox_to_anchor=(.5,.10),frameon=False,ncol=len(colors),fontsize=fontsize-1)\n    fig.text(.05,.025,context['note'],ha='left',va='bottom',fontsize=fontsize-2,color='#555555',wrap=True)\n    fig.subplots_adjust(**theme['layout'])\n    return fig\n\n\ndef main():\n    base=Path(__file__).resolve().parent\n    p=argparse.ArgumentParser(); p.add_argument('--data',type=Path,default=base/'data.csv'); p.add_argument('--config',type=Path,default=base/'config.json'); p.add_argument('--theme',choices=['source','neutral'],default='source'); p.add_argument('--output',type=Path,default=Path('source.png')); p.add_argument('--dpi',type=int,default=200); a=p.parse_args()\n    cfg=json.loads(a.config.read_text()); fig=render(pd.read_csv(a.data),cfg['THEME'][a.theme],cfg['CONTEXT']); a.output.parent.mkdir(parents=True,exist_ok=True); fig.savefig(a.output,dpi=a.dpi); plt.close(fig)\n\nif __name__=='__main__': main()\n",
+      "input_csv": "panel,order,period,low,high,total,status,low_provenance,high_provenance,total_provenance,unit,total_unit,denominator,estimate_basis\nTech,0,Q3 2024,8,27,35,reported,digitized_estimate,derived,reported,percent,percent,valid respondents per tech/non-tech subgroup and quarter (not disclosed),very-high segment 52px / total 228px * 35; ±1 pp; high=total-low\nTech,1,Q3 2025,17,27,44,reported,digitized_estimate,derived,reported,percent,percent,valid respondents per tech/non-tech subgroup and quarter (not disclosed),very-high segment 110px / total 286px * 44; ±1 pp; high=total-low\nTech,2,Q3 2026,21,38,59,reported,digitized_estimate,derived,reported,percent,percent,valid respondents per tech/non-tech subgroup and quarter (not disclosed),very-high segment 137px / total 383px * 59; ±1 pp; high=total-low\nNon-tech,0,Q3 2024,6,22,28,reported,digitized_estimate,derived,reported,percent,percent,valid respondents per tech/non-tech subgroup and quarter (not disclosed),very-high segment 39px / total 182px * 28; ±1 pp; high=total-low\nNon-tech,1,Q3 2025,5,31,36,reported,digitized_estimate,derived,reported,percent,percent,valid respondents per tech/non-tech subgroup and quarter (not disclosed),very-high segment 32px / total 234px * 36; ±1 pp; high=total-low\nNon-tech,2,Q3 2026,5,27,32,reported,digitized_estimate,derived,reported,percent,percent,valid respondents per tech/non-tech subgroup and quarter (not disclosed),very-high segment 32px / total 208px * 32; ±1 pp; high=total-low\n",
+      "configuration": {
+        "THEME": {
+          "source": {
+            "size": [
+              11,
+              6.8
+            ],
+            "background": "white",
+            "colors": [
+              "#CC0000",
+              "#FF666A"
+            ],
+            "label_colors": [
+              "#07321A",
+              "white"
+            ],
+            "fontsize": 11,
+            "title_size": 19,
+            "bar_width": 0.8,
+            "layout": {
+              "left": 0.05,
+              "right": 0.98,
+              "bottom": 0.19,
+              "top": 0.78,
+              "wspace": 0.35,
+              "hspace": 0.55
+            }
+          },
+          "neutral": {
+            "size": [
+              11,
+              6.8
+            ],
+            "background": "white",
+            "colors": [
+              "#405D71",
+              "#A4B7C4"
+            ],
+            "label_colors": [
+              "#102735",
+              "white"
+            ],
+            "fontsize": 11,
+            "title_size": 19,
+            "bar_width": 0.8,
+            "layout": {
+              "left": 0.05,
+              "right": 0.98,
+              "bottom": 0.19,
+              "top": 0.78,
+              "wspace": 0.35,
+              "hspace": 0.55
+            }
+          }
+        },
+        "CONTEXT": {
+          "mode": "risk",
+          "columns": 2,
+          "ylim": [
+            0,
+            67
+          ],
+          "title": "Technology executives report greater AI disruption risk",
+          "subtitle": "Share rating AI disruption risk as high or very high, %",
+          "note": "Source: Bain AI readiness surveys (n=184, 197, 200 overall). Internal stack splits are digitized estimates (±1 pp); totals are reported.",
+          "legend": [
+            "Very high risk",
+            "High risk"
+          ],
+          "total_suffix": "%",
+          "segment_labels": false
+        }
+      },
+      "command": "python chart.py --theme source --output source.png --dpi 200"
+    }
+  },
+  "split_group": "https://www.bain.com/insights/survey-workflow-redesign-is-key-to-ai-success/"
+}

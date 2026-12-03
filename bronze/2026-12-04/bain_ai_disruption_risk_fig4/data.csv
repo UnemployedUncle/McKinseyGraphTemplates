@@ -1,0 +1,7 @@
+panel,order,period,low,high,total,status,low_provenance,high_provenance,total_provenance,unit,total_unit,denominator,estimate_basis
+Tech,0,Q3 2024,8,27,35,reported,digitized_estimate,derived,reported,percent,percent,valid respondents per tech/non-tech subgroup and quarter (not disclosed),very-high segment 52px / total 228px * 35; ±1 pp; high=total-low
+Tech,1,Q3 2025,17,27,44,reported,digitized_estimate,derived,reported,percent,percent,valid respondents per tech/non-tech subgroup and quarter (not disclosed),very-high segment 110px / total 286px * 44; ±1 pp; high=total-low
+Tech,2,Q3 2026,21,38,59,reported,digitized_estimate,derived,reported,percent,percent,valid respondents per tech/non-tech subgroup and quarter (not disclosed),very-high segment 137px / total 383px * 59; ±1 pp; high=total-low
+Non-tech,0,Q3 2024,6,22,28,reported,digitized_estimate,derived,reported,percent,percent,valid respondents per tech/non-tech subgroup and quarter (not disclosed),very-high segment 39px / total 182px * 28; ±1 pp; high=total-low
+Non-tech,1,Q3 2025,5,31,36,reported,digitized_estimate,derived,reported,percent,percent,valid respondents per tech/non-tech subgroup and quarter (not disclosed),very-high segment 32px / total 234px * 36; ±1 pp; high=total-low
+Non-tech,2,Q3 2026,5,27,32,reported,digitized_estimate,derived,reported,percent,percent,valid respondents per tech/non-tech subgroup and quarter (not disclosed),very-high segment 32px / total 208px * 32; ±1 pp; high=total-low

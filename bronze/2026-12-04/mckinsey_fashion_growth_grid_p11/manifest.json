@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261204_mckinsey_fashion_growth_grid_p11",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-03T18:19:31.122568+00:00",
+  "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+  "figure_ref": "PDF printed page 11 (zero-based page 10), fashion and luxury growth grid",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "chart.py": "b3738a6d7f2750b157baa72f2b3100f225861288b8b3d961487e3ef9d8f5890a",
+    "card.md": "1f4ff0aefbbfe824b1a6253eae67aad9234ecf69baceeb830079a746196a11c0",
+    "validation.json": "0aac1aecd7936fd849b89ab624c62501c3956a42900d736196c65758a549febc",
+    "record.json": "ce3ed70e9ca21e612be1b7d9a3088267d907fff876974840334585a9e6ec6f64",
+    "data.csv": "4d5823907bc698ca6316d0ea4a2b498821404b0778c2e249d2f0cdef53909696",
+    "requirements.txt": "4f380cc97c00eb3fa6021832495d778ac1992b133b048b62a57ac142fff60b63",
+    "config.json": "7c26b40f2d84e81d0276cc9c4fff1083acc6b8f5a807feed7ff3a42e46ef3fd8"
+  },
+  "payload_sha256": "a8ec1773ce35ea440f15423b40dd49c8f9108d357f4a1dbbc584fb77becfc67f"
+}

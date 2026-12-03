@@ -1,0 +1,73 @@
+{
+  "THEME": {
+    "source": {
+      "size": [
+        11,
+        6.8
+      ],
+      "background": "white",
+      "colors": [
+        "#CC0000",
+        "#FF666A"
+      ],
+      "label_colors": [
+        "#07321A",
+        "white"
+      ],
+      "fontsize": 11,
+      "title_size": 19,
+      "bar_width": 0.8,
+      "layout": {
+        "left": 0.05,
+        "right": 0.98,
+        "bottom": 0.19,
+        "top": 0.78,
+        "wspace": 0.35,
+        "hspace": 0.55
+      }
+    },
+    "neutral": {
+      "size": [
+        11,
+        6.8
+      ],
+      "background": "white",
+      "colors": [
+        "#405D71",
+        "#A4B7C4"
+      ],
+      "label_colors": [
+        "#102735",
+        "white"
+      ],
+      "fontsize": 11,
+      "title_size": 19,
+      "bar_width": 0.8,
+      "layout": {
+        "left": 0.05,
+        "right": 0.98,
+        "bottom": 0.19,
+        "top": 0.78,
+        "wspace": 0.35,
+        "hspace": 0.55
+      }
+    }
+  },
+  "CONTEXT": {
+    "mode": "risk",
+    "columns": 2,
+    "ylim": [
+      0,
+      67
+    ],
+    "title": "Technology executives report greater AI disruption risk",
+    "subtitle": "Share rating AI disruption risk as high or very high, %",
+    "note": "Source: Bain AI readiness surveys (n=184, 197, 200 overall). Internal stack splits are digitized estimates (±1 pp); totals are reported.",
+    "legend": [
+      "Very high risk",
+      "High risk"
+    ],
+    "total_suffix": "%",
+    "segment_labels": false
+  }
+}

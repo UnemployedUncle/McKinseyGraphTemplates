@@ -1,0 +1,40 @@
+{
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "original_visual_checked": true,
+  "original_evidence": "Bain AI readiness surveys; Figure 4 Flourish 30550253 thumbnail",
+  "render_passed": true,
+  "human_review": "pending",
+  "iterations": 2,
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3"
+  },
+  "checks": {
+    "data_semantics": "passed (separate unit test log)",
+    "source_and_neutral_visual_review": "passed, contact sheet reviewed",
+    "denominator_and_units": "valid respondents per tech/non-tech subgroup and quarter (not disclosed)",
+    "limitations": "전체 조사 n=184/197/200, 집단별 유효 표본 수 미공개. 자기보고 위험 인식이지 객관적 위험 확률이 아니다. 원문 이미지 합계와 HTML 대체 텍스트 수치가 불일치하여 이미지 표시값 우선. 내부 분할은 픽셀 판독(±1%p)이며 공개 정확값 아님."
+  },
+  "scores": {
+    "type": 5,
+    "values_order": 4,
+    "axis": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 5,
+    "title_legend": 4,
+    "aspect_margin": 4
+  },
+  "score_basis": "총량은 원본 이미지 공개값. 내부 분할 추정 및 보완 계산값을 명시. 제목·글꼴·여백 근사, 인터랙션 제외.",
+  "remaining_differences": "총량은 원본 이미지 공개값. 내부 분할 추정 및 보완 계산값을 명시. 제목·글꼴·여백 근사, 인터랙션 제외.",
+  "revision": "Second execution expanded range-grid y limits to prevent overlap, increased mix height and improved label contrast.",
+  "png_sha256": {
+    "source": "7b2156419ac1ddf5d20681024f1131af7d1168fad21631a1c4f29a310f992190",
+    "neutral": "28886104bd505920a2ac03c789a5ae0b2065c6b862a04787d70bf4005a8e7c90"
+  }
+}
