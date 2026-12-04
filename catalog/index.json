@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "counts": {
-    "bronze": 107,
+    "bronze": 110,
     "silver": 0,
     "gold": 0
   },
@@ -1502,6 +1502,48 @@
       "key_message": "2027년 미국 럭셔리의 성장 범위 3~5%는 유럽·중국의 0~2%보다 높다.",
       "historical_agent_status": "verified",
       "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261205_bain_industrial_ai_savings_snap",
+      "tier": "bronze",
+      "path": "bronze/2026-12-05/bain_industrial_ai_savings_snap",
+      "contract": "render-v1",
+      "payload_sha256": "d55b3eef918b64d0036432f04e6651f2996b092c29690acca311a03d22836e61",
+      "human_review": "pending",
+      "source_url": "https://www.bain.com/insights/industrial-companies-are-struggling-to-capture-ai-returns-shap-chart/",
+      "figure_ref": "Snap Chart (Flourish 30772749)",
+      "key_message": "11% 이상 비용 절감을 목표로 한 응답 비중은 53.8%, 실제 달성 비중은 41.4%로 12.4%p 낮다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.71,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261205_bcg_banking_ai_adoption_ex1",
+      "tier": "bronze",
+      "path": "bronze/2026-12-05/bcg_banking_ai_adoption_ex1",
+      "contract": "render-v1",
+      "payload_sha256": "d9713f80ddc18f1edec28b00c3f518dab3af90b2461abcfa1de0fdb2e4598bf8",
+      "human_review": "pending",
+      "source_url": "https://www.bcg.com/publications/2026/ai-retail-banking-customer-behavior",
+      "figure_ref": "Exhibit 1",
+      "key_message": "금융 의사결정에 GenAI를 사용한 비율은 브라질 59%, 벨기에 19%이며 모든 시장에서 추가 시도 의향 집단이 존재한다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.71,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261205_mckinsey_fashion_price_volume_p13",
+      "tier": "bronze",
+      "path": "bronze/2026-12-05/mckinsey_fashion_price_volume_p13",
+      "contract": "render-v1",
+      "payload_sha256": "9ad2e82730b65db01fcd4fc28beafa0917c9b4c419484415e0ab7ff28f9d021b",
+      "human_review": "pending",
+      "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+      "figure_ref": "PDF printed page 13 (zero-based page 12), left sales volume and price panel",
+      "key_message": "2027년 매출 물량 증가 기대는 68%, 가격 인상 기대는 66%이며, 가격 동결 응답은 전년 대비 9%p 증가했다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.71,
       "training_eligible": false
     }
   ]

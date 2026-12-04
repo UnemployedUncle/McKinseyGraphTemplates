@@ -1,0 +1,55 @@
+{
+  "validation_status": "verified",
+  "fidelity_score": 4.71,
+  "scores": {
+    "type": 5,
+    "data_values_order": 5,
+    "axes": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 5,
+    "title_legend": 4,
+    "proportions_margins": 4
+  },
+  "score_basis": {
+    "type": "Same bar geometry and series",
+    "data_values_order": "Directly transcribed source labels and order; no fabricated values",
+    "axes": "Same zero baseline, no numeric axis ticks",
+    "color_emphasis": "Approximated original series palette",
+    "labels_annotations": "Direct labels and original delta column when applicable",
+    "title_legend": "Paraphrased headline; shortened legend where needed",
+    "proportions_margins": "Font and layout approximated"
+  },
+  "original_visual_checked": true,
+  "original_visual_reference": "Flourish 30772749 thumbnail",
+  "render_passed": true,
+  "data_checks_passed": true,
+  "reuse_test_passed": true,
+  "original_comparison_passed": true,
+  "human_review": "pending",
+  "iterations": 2,
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5"
+  },
+  "test_command": "python finalize.py (unittest suite, 6 tests)",
+  "test_result": "6/6 passed",
+  "visual_inspection": "Both themes inspected as a contact sheet after each render; original compared with source theme",
+  "diff_notes": "원본 직접 레이블 10개 보존. 제목 및 범례 배치와 글꼴 근사. 원본 그림 자체의 값 합계 차이는 보존하고 잔여값 미공개로 표시.",
+  "meaning_checks": "목표 및 실적 분포는 개별 회사의 목표 달성 여부를 알려주지 않는다. 같은 표본 여부와 무응답 처리 기준을 확인해야 한다. 공개 목표 합계 98.4%, 실적 94.3%로 100%와 다르며 원문에서 잔여 범주 설명을 확인하지 못했다. 정규화하거나 기타 값을 임의 보간하지 않는다. 11% 이상 합계는 33.1+17.4+3.3=53.8%, 29.8+8.3+3.3=41.4%.",
+  "images": {
+    "source": {
+      "sha256": "fa366c1dbbef7effadbba36cf35b90ce8eece6f60a57025069b5d9cacf9de9f7",
+      "dpi": 200
+    },
+    "neutral": {
+      "sha256": "846d893f53541d449f23f75e1038e4307fbb9bb81d564f06c4ca859a741bdbdc",
+      "dpi": 200
+    }
+  }
+}

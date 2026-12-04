@@ -1,0 +1,6 @@
+order,category,unit,period,denominator,volume,volume_provenance,price,price_provenance,volume_change_pp,volume_change_pp_provenance,price_change_pp,price_change_pp_provenance
+0,More than 5%,percent,Executive Survey 2026 and 2027; expectations for 2027,Respondents to each question; valid n not disclosed on figure,27,reported,20,reported,-4,reported,-4,reported
+1,1% to 5%,percent,Executive Survey 2026 and 2027; expectations for 2027,Respondents to each question; valid n not disclosed on figure,41,reported,46,reported,3,reported,-1,reported
+2,No change,percent,Executive Survey 2026 and 2027; expectations for 2027,Respondents to each question; valid n not disclosed on figure,15,reported,27,reported,0,reported,9,reported
+3,-4% to 0%,percent,Executive Survey 2026 and 2027; expectations for 2027,Respondents to each question; valid n not disclosed on figure,8,reported,2,reported,-2,reported,-6,reported
+4,-5% or less,percent,Executive Survey 2026 and 2027; expectations for 2027,Respondents to each question; valid n not disclosed on figure,8,reported,5,reported,1,reported,2,reported

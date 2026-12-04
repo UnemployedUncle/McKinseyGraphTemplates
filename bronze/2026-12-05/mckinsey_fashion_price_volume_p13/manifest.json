@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261205_mckinsey_fashion_price_volume_p13",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-04T18:24:02.485731+00:00",
+  "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+  "figure_ref": "PDF printed page 13 (zero-based page 12), left sales volume and price panel",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "card.md": "c054be6a642864739abbd0a0fb18e8b5d50b54e054327c0e8874f054a2deb760",
+    "config.json": "4f264668c5f91794acbb38a80567d3ff9dcb3230730f1c2b880c2968d7bb7650",
+    "validation.json": "58f1d2a4fec1e724a8d053986178a53a4c308298d325a6ff97925810fcd84d19",
+    "data.csv": "9a0eff9a99a88954535427ae26d734c8fa1d6c211c279bdada1c1ab2f65a2fea",
+    "record.json": "4f1d90e5029699e1f1e96453e1b85e645626712d50ebe44c3e0a7464c2e60464",
+    "chart.py": "ee6980c45e571959bcda847f6998709f54a029f23ae3feed6a5ab91ed314f1a0",
+    "requirements.txt": "860ee4a85ec3b6c24efc7e496ef083cf09b78412d7af62a0976012019bd87b74"
+  },
+  "payload_sha256": "9ad2e82730b65db01fcd4fc28beafa0917c9b4c419484415e0ab7ff28f9d021b"
+}

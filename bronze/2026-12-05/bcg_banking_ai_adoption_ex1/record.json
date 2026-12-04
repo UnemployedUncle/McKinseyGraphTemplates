@@ -1,0 +1,136 @@
+{
+  "firm": "bcg",
+  "source_url": "https://www.bcg.com/publications/2026/ai-retail-banking-customer-behavior",
+  "source_title": "Winning the AI-First Banking Customer",
+  "publication_date": "2026-12-03",
+  "collection_date": "2026-12-05",
+  "data_observation_period": "August–November 2026",
+  "figure_ref": "Exhibit 1",
+  "chart_key": "bcg_banking_ai_adoption_ex1",
+  "split_group": "https://www.bcg.com/publications/2026/ai-retail-banking-customer-behavior",
+  "business_context": "AI가 금융상품 탐색과 비교 방식에 변화를 준다. 국가별 사용 경험과 시도 의향은 서로 다르다. 금융기관은 AI 매개 고객 접점에서 상품 경쟁력과 가시성을 함께 고려해야 한다.",
+  "key_message": "금융 의사결정에 GenAI를 사용한 비율은 브라질 59%, 벨기에 19%이며 모든 시장에서 추가 시도 의향 집단이 존재한다.",
+  "insight_type": "Adoption and addressable potential",
+  "chart_type": "stacked_column",
+  "encoding": {
+    "category": "x",
+    "value": "y",
+    "color": "series",
+    "size": "bar length",
+    "order": "CSV order",
+    "annotation": "direct numeric labels; delta column when specified"
+  },
+  "data_spec": {
+    "columns": [
+      "order",
+      "category",
+      "unit",
+      "period",
+      "denominator",
+      "used",
+      "used_provenance",
+      "open_to_try",
+      "open_to_try_provenance"
+    ],
+    "unit": "percent; delta in percentage points",
+    "denominator": "Nationally representative country survey respondents; country-specific valid denominators not transcribed from thumbnail",
+    "period": "August–November 2026",
+    "provenance": "reported values; aggregate interpretations derived from labeled values",
+    "price_basis": "not applicable to response share"
+  },
+  "data_recipe": "국가별 유효 응답자 가운데 사용 경험자와 미사용·시도 의향자를 상호배타적으로 집계한다. 사용 경험 비중으로 내림차순 정렬하며 동률은 기존 표시 순서를 유지한다. 두 집단을 누적하고 직접 레이블을 표기한다.",
+  "message_conditions": "미사용·시도 의향이 실제 이용으로 전환된다는 보장은 없다. 두 범주 합계가 100%일 필요는 없고 나머지 응답은 그래프에 표시하지 않는다. 국가별 조사 차이와 표본오차를 확인해야 한다. 전체 표본 가중 평균은 계산하지 않는다.",
+  "design_moves": [
+    "Preserve category order",
+    "Direct labels",
+    "Separate visual theme and context",
+    "Data-derived geometry"
+  ],
+  "reuse": "지역별 Agent 사용률 및 아직 미사용이지만 사용 의향이 있는 잠재 사용자 규모를 비교한다.",
+  "validation_status": "verified",
+  "fidelity_score": 4.71,
+  "diff_notes": "공식 썸네일에서 직접 확인한 18개 숫자를 사용. 색상과 글꼴 근사, 제목과 범례 문구 단축. 개별 국가 표본 수 작은 글씨는 정확한 전사를 보류.",
+  "human_review": "pending",
+  "training_eligible": false,
+  "training_pair": {
+    "instruction": "Reproduce the quantitative panel Exhibit 1 as stacked_column using the supplied data and configurable theme.",
+    "response": {
+      "code_file": "chart.py",
+      "input_file": "data.csv",
+      "config_file": "config.json",
+      "execution": "From this exact bundle: python chart.py --theme source --output source.png --dpi 200; use --theme neutral for alternative",
+      "input_csv": "order,category,unit,period,denominator,used,used_provenance,open_to_try,open_to_try_provenance\n0,Brazil,percent,August–November 2026,Nationally representative country survey respondents; country-specific valid denominators not transcribed from thumbnail,59,reported,24,reported\n1,Thailand,percent,August–November 2026,Nationally representative country survey respondents; country-specific valid denominators not transcribed from thumbnail,51,reported,28,reported\n2,Singapore,percent,August–November 2026,Nationally representative country survey respondents; country-specific valid denominators not transcribed from thumbnail,48,reported,27,reported\n3,Portugal,percent,August–November 2026,Nationally representative country survey respondents; country-specific valid denominators not transcribed from thumbnail,34,reported,31,reported\n4,US,percent,August–November 2026,Nationally representative country survey respondents; country-specific valid denominators not transcribed from thumbnail,30,reported,23,reported\n5,UK,percent,August–November 2026,Nationally representative country survey respondents; country-specific valid denominators not transcribed from thumbnail,29,reported,22,reported\n6,Canada,percent,August–November 2026,Nationally representative country survey respondents; country-specific valid denominators not transcribed from thumbnail,26,reported,23,reported\n7,France,percent,August–November 2026,Nationally representative country survey respondents; country-specific valid denominators not transcribed from thumbnail,26,reported,22,reported\n8,Belgium,percent,August–November 2026,Nationally representative country survey respondents; country-specific valid denominators not transcribed from thumbnail,19,reported,25,reported\n",
+      "configuration": {
+        "THEME": {
+          "source": {
+            "figsize": [
+              12.4,
+              6.7
+            ],
+            "margins": {
+              "left": 0.035,
+              "right": 0.75,
+              "top": 0.79,
+              "bottom": 0.14
+            },
+            "colors": [
+              "#16B958",
+              "#D1D2D0"
+            ],
+            "label_colors": [
+              "white",
+              "#222222"
+            ],
+            "ink": "#222222",
+            "title_size": 17,
+            "bar_width": 0.76,
+            "label_size": 11,
+            "title_family": "serif"
+          },
+          "neutral": {
+            "figsize": [
+              12.4,
+              6.7
+            ],
+            "margins": {
+              "left": 0.035,
+              "right": 0.75,
+              "top": 0.79,
+              "bottom": 0.14
+            },
+            "colors": [
+              "#306B5B",
+              "#BAC8C3"
+            ],
+            "label_colors": [
+              "white",
+              "#222222"
+            ],
+            "ink": "#222222",
+            "title_size": 17,
+            "bar_width": 0.76,
+            "label_size": 11,
+            "title_family": "serif"
+          }
+        },
+        "CONTEXT": {
+          "kind": "stacked_column",
+          "series": [
+            "used",
+            "open_to_try"
+          ],
+          "labels": [
+            "Used GenAI for a financial decision",
+            "Not yet, but open to trying"
+          ],
+          "title": "Financial AI adoption and openness across nine markets",
+          "subtitle": "Share of respondents, %",
+          "footnote": "Source: BCG REBEX Consumer Survey, August–November 2026.\nNationally representative country samples; remaining responses not shown.",
+          "number_format": "g",
+          "suffix": ""
+        }
+      },
+      "code": "from pathlib import Path\nimport argparse, json\nimport numpy as np\nimport pandas as pd\nimport matplotlib\nmatplotlib.use('Agg')\nimport matplotlib.pyplot as plt\n\n\ndef render(data, theme, context):\n    d = data.sort_values('order').reset_index(drop=True)\n    cols = context['series']\n    vals = d[cols].to_numpy(float)\n    if d.order.duplicated().any() or d.category.duplicated().any() or not np.isfinite(vals).all() or (vals < 0).any() or (vals > 100).any():\n        raise ValueError('Unique categories and finite percentages in [0,100] required')\n    if len(cols) != len(theme['colors']):\n        raise ValueError('Colors must match series')\n    fig, ax = plt.subplots(figsize=theme['figsize'])\n    fig.patch.set_facecolor('white')\n    fig.subplots_adjust(**theme['margins'])\n    fig.text(.025,.965,context['title'],fontsize=theme['title_size'],weight='bold',va='top',color=theme['ink'],fontfamily=theme.get('title_family','sans-serif'))\n    fig.text(.025,.88,context['subtitle'],fontsize=10,va='top',color=theme['ink'])\n    pos = np.arange(len(d)); labels = [str(x).replace(' / ', ' /\\n') if context.get('wrap_slash') else str(x) for x in d.category]\n    if context['kind']=='stacked_column':\n        bottom=np.zeros(len(d))\n        for i,col in enumerate(cols):\n            v=vals[:,i]\n            ax.bar(pos,v,bottom=bottom,width=theme['bar_width'],color=theme['colors'][i],label=context['labels'][i])\n            for x,y,b in zip(pos,v,bottom):\n                ax.text(x,b+y/2,f'{y:g}',ha='center',va='center',fontsize=theme['label_size'],weight='bold',color=theme['label_colors'][i])\n            bottom+=v\n        ax.set_xticks(pos,labels); ax.set_ylim(0,max(bottom)*1.08)\n        ax.set_xlim(-.55,len(d)-.45); ax.tick_params(axis='x',length=0,labelsize=9); ax.set_yticks([])\n        ax.legend(loc='center left',bbox_to_anchor=(1.02,.50),frameon=False,fontsize=9,reverse=True)\n        ax.spines['bottom'].set_visible(False)\n    else:\n        width=theme['bar_width']; offsets=(np.arange(len(cols))-(len(cols)-1)/2)*width*1.12\n        scale=max(1,float(vals.max())); delta_cols=context.get('delta_columns',[])\n        ax.set_xlim(0,scale*(1.8 if delta_cols else 1.19))\n        for i,col in enumerate(cols):\n            y=pos+offsets[i]; v=vals[:,i]\n            ax.barh(y,v,height=width,color=theme['colors'][i],label=context['labels'][i])\n            for xx,yy in zip(v,y): ax.text(xx+scale*.012,yy,format(xx,context['number_format'])+context['suffix'],va='center',fontsize=theme['label_size'],color=theme['ink'])\n            if delta_cols:\n                for dv,yy in zip(d[delta_cols[i]],y):\n                    ax.text(scale*1.49,yy,('0' if dv==0 else f'{dv:+g} pp'),ha='center',va='center',fontsize=theme['label_size'],color=theme['ink'])\n        if delta_cols:\n            ax.text(scale*1.49,1.02,context['delta_title'],transform=ax.get_xaxis_transform(),ha='center',va='bottom',fontsize=9)\n        ax.set_yticks(pos,labels); ax.invert_yaxis(); ax.set_xticks([]); ax.tick_params(axis='y',length=0,labelsize=10)\n        ax.legend(loc='lower left',bbox_to_anchor=(0,1.02),ncol=len(cols),frameon=False,fontsize=9,borderaxespad=0)\n        ax.spines['bottom'].set_visible(False); ax.spines['left'].set_color('#777777')\n    for sp in ('top','right'): ax.spines[sp].set_visible(False)\n    if context['kind']=='stacked_column': ax.spines['left'].set_visible(False)\n    fig.text(.025,.025,context['footnote'],fontsize=8,color='#555555',va='bottom')\n    return fig\n\n\ndef main():\n    p=argparse.ArgumentParser(); p.add_argument('--theme',choices=['source','neutral'],default='source'); p.add_argument('--output',required=True); p.add_argument('--dpi',type=int,default=200)\n    args=p.parse_args(); root=Path(__file__).parent; cfg=json.loads((root/'config.json').read_text())\n    fig=render(pd.read_csv(root/'data.csv'),cfg['THEME'][args.theme],cfg['CONTEXT']); fig.savefig(args.output,dpi=args.dpi); plt.close(fig)\n\nif __name__=='__main__': main()\n"
+    }
+  }
+}

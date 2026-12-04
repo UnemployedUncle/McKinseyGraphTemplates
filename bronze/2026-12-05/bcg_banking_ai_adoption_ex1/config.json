@@ -1,0 +1,70 @@
+{
+  "THEME": {
+    "source": {
+      "figsize": [
+        12.4,
+        6.7
+      ],
+      "margins": {
+        "left": 0.035,
+        "right": 0.75,
+        "top": 0.79,
+        "bottom": 0.14
+      },
+      "colors": [
+        "#16B958",
+        "#D1D2D0"
+      ],
+      "label_colors": [
+        "white",
+        "#222222"
+      ],
+      "ink": "#222222",
+      "title_size": 17,
+      "bar_width": 0.76,
+      "label_size": 11,
+      "title_family": "serif"
+    },
+    "neutral": {
+      "figsize": [
+        12.4,
+        6.7
+      ],
+      "margins": {
+        "left": 0.035,
+        "right": 0.75,
+        "top": 0.79,
+        "bottom": 0.14
+      },
+      "colors": [
+        "#306B5B",
+        "#BAC8C3"
+      ],
+      "label_colors": [
+        "white",
+        "#222222"
+      ],
+      "ink": "#222222",
+      "title_size": 17,
+      "bar_width": 0.76,
+      "label_size": 11,
+      "title_family": "serif"
+    }
+  },
+  "CONTEXT": {
+    "kind": "stacked_column",
+    "series": [
+      "used",
+      "open_to_try"
+    ],
+    "labels": [
+      "Used GenAI for a financial decision",
+      "Not yet, but open to trying"
+    ],
+    "title": "Financial AI adoption and openness across nine markets",
+    "subtitle": "Share of respondents, %",
+    "footnote": "Source: BCG REBEX Consumer Survey, August–November 2026.\nNationally representative country samples; remaining responses not shown.",
+    "number_format": "g",
+    "suffix": ""
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "THEME": {
+    "source": {
+      "figsize": [
+        9.5,
+        7.3
+      ],
+      "margins": {
+        "left": 0.23,
+        "right": 0.95,
+        "top": 0.74,
+        "bottom": 0.1
+      },
+      "colors": [
+        "#A9CEDE",
+        "#C3ECFA"
+      ],
+      "label_colors": [
+        "white",
+        "#222222"
+      ],
+      "ink": "#222222",
+      "title_size": 17,
+      "bar_width": 0.33,
+      "label_size": 11
+    },
+    "neutral": {
+      "figsize": [
+        9.5,
+        7.3
+      ],
+      "margins": {
+        "left": 0.23,
+        "right": 0.95,
+        "top": 0.74,
+        "bottom": 0.1
+      },
+      "colors": [
+        "#BAC8C3",
+        "#306B5B"
+      ],
+      "label_colors": [
+        "white",
+        "#222222"
+      ],
+      "ink": "#222222",
+      "title_size": 17,
+      "bar_width": 0.33,
+      "label_size": 11
+    }
+  },
+  "CONTEXT": {
+    "kind": "grouped_barh",
+    "series": [
+      "volume",
+      "price"
+    ],
+    "labels": [
+      "Sales volumes",
+      "Sales prices"
+    ],
+    "title": "Sales growth expectations and pricing headroom",
+    "subtitle": "Expected like-for-like change in 2027, % of respondents",
+    "footnote": "Source: BoF–McKinsey State of Fashion Executive Survey 2026 and 2027.\nDisplayed values rounded; panel only.",
+    "number_format": "g",
+    "suffix": "",
+    "delta_columns": [
+      "volume_change_pp",
+      "price_change_pp"
+    ],
+    "delta_title": "2026–2027 change (pp)"
+  }
+}

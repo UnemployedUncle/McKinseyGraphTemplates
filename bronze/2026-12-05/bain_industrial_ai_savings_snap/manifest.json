@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261205_bain_industrial_ai_savings_snap",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-04T18:24:02.499325+00:00",
+  "source_url": "https://www.bain.com/insights/industrial-companies-are-struggling-to-capture-ai-returns-shap-chart/",
+  "figure_ref": "Snap Chart (Flourish 30772749)",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "card.md": "20cb473865e5d05d09ee9ef73c6f1b6a3c12fb125afb8cfde79cc57edf5b665a",
+    "config.json": "dfd4fd3def7e86a6c120982ea5a3d8e7610dc916ede1f9ab55597e5ea9eae2b7",
+    "validation.json": "f53bde433b5237b4166f676ebf8f3b97a26f911dee4077969fac260e1b13c40a",
+    "data.csv": "9cefe0dba839e3d69a4fa81748eedca9473295a702f49ebad1cebe25f674a8eb",
+    "record.json": "016e32abd3fe3c697d88f351f27e7505c30a111ee36a929f9947f57bf1f1691e",
+    "chart.py": "ee6980c45e571959bcda847f6998709f54a029f23ae3feed6a5ab91ed314f1a0",
+    "requirements.txt": "860ee4a85ec3b6c24efc7e496ef083cf09b78412d7af62a0976012019bd87b74"
+  },
+  "payload_sha256": "d55b3eef918b64d0036432f04e6651f2996b092c29690acca311a03d22836e61"
+}

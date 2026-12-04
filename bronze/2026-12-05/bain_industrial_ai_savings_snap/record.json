@@ -1,0 +1,135 @@
+{
+  "firm": "bain",
+  "source_url": "https://www.bain.com/insights/industrial-companies-are-struggling-to-capture-ai-returns-shap-chart/",
+  "source_title": "Industrial Companies Are Struggling to Capture AI Returns",
+  "publication_date": "2026-12-03",
+  "collection_date": "2026-12-05",
+  "data_observation_period": "2026 survey, prior 24 months",
+  "figure_ref": "Snap Chart (Flourish 30772749)",
+  "chart_key": "bain_industrial_ai_savings_snap",
+  "split_group": "https://www.bain.com/insights/industrial-companies-are-struggling-to-capture-ai-returns-shap-chart/",
+  "business_context": "산업 기업의 AI 지출 확대 계획에도 비용 절감 실적은 목표에 못 미치는 경우가 많다. IT 우선순위 경쟁과 성과 책임의 부재가 실행의 제약으로 지목된다. 반복 가능한 업무 프로세스에 AI를 연결하고 사업 성과를 검증하는 접근이 중요하다.",
+  "key_message": "11% 이상 비용 절감을 목표로 한 응답 비중은 53.8%, 실제 달성 비중은 41.4%로 12.4%p 낮다.",
+  "insight_type": "Target versus realized distribution",
+  "chart_type": "grouped_barh",
+  "encoding": {
+    "category": "y",
+    "value": "x",
+    "color": "series",
+    "size": "bar length",
+    "order": "CSV order",
+    "annotation": "direct numeric labels; delta column when specified"
+  },
+  "data_spec": {
+    "columns": [
+      "order",
+      "category",
+      "unit",
+      "period",
+      "denominator",
+      "target",
+      "target_provenance",
+      "actual",
+      "actual_provenance"
+    ],
+    "unit": "percent; delta in percentage points",
+    "denominator": "Advanced manufacturing and services companies, n=121; question-specific n not separately disclosed",
+    "period": "2026 survey, prior 24 months",
+    "provenance": "reported values; aggregate interpretations derived from labeled values",
+    "price_basis": "not applicable to response share"
+  },
+  "data_recipe": "동일 기간·동일 절감률 분모로 목표 및 실적을 구간화한다. 목표와 실적 각각의 유효 응답자 기준으로 구간 비중을 구한다. 범주 순서를 절감률 구간의 의미 순서로 유지하고 막대를 나란히 표시한다. 11% 이상 구간은 별도로 합산하여 차이를 계산한다.",
+  "message_conditions": "목표 및 실적 분포는 개별 회사의 목표 달성 여부를 알려주지 않는다. 같은 표본 여부와 무응답 처리 기준을 확인해야 한다. 공개 목표 합계 98.4%, 실적 94.3%로 100%와 다르며 원문에서 잔여 범주 설명을 확인하지 못했다. 정규화하거나 기타 값을 임의 보간하지 않는다. 11% 이상 합계는 33.1+17.4+3.3=53.8%, 29.8+8.3+3.3=41.4%.",
+  "design_moves": [
+    "Preserve category order",
+    "Direct labels",
+    "Separate visual theme and context",
+    "Data-derived geometry"
+  ],
+  "reuse": "Agent 도입의 목표 생산성 개선률과 실제 개선률을 구간별로 비교하고 목표-실적 격차를 진단한다.",
+  "validation_status": "verified",
+  "fidelity_score": 4.71,
+  "diff_notes": "원본 직접 레이블 10개 보존. 제목 및 범례 배치와 글꼴 근사. 원본 그림 자체의 값 합계 차이는 보존하고 잔여값 미공개로 표시.",
+  "human_review": "pending",
+  "training_eligible": false,
+  "training_pair": {
+    "instruction": "Reproduce the quantitative panel Snap Chart (Flourish 30772749) as grouped_barh using the supplied data and configurable theme.",
+    "response": {
+      "code_file": "chart.py",
+      "input_file": "data.csv",
+      "config_file": "config.json",
+      "execution": "From this exact bundle: python chart.py --theme source --output source.png --dpi 200; use --theme neutral for alternative",
+      "input_csv": "order,category,unit,period,denominator,target,target_provenance,actual,actual_provenance\n0,No target / no savings,percent,\"2026 survey, prior 24 months\",\"Advanced manufacturing and services companies, n=121; question-specific n not separately disclosed\",13.2,reported,11.6,reported\n1,0%–10%,percent,\"2026 survey, prior 24 months\",\"Advanced manufacturing and services companies, n=121; question-specific n not separately disclosed\",31.4,reported,41.3,reported\n2,11%–20%,percent,\"2026 survey, prior 24 months\",\"Advanced manufacturing and services companies, n=121; question-specific n not separately disclosed\",33.1,reported,29.8,reported\n3,21%–30%,percent,\"2026 survey, prior 24 months\",\"Advanced manufacturing and services companies, n=121; question-specific n not separately disclosed\",17.4,reported,8.3,reported\n4,31% or more,percent,\"2026 survey, prior 24 months\",\"Advanced manufacturing and services companies, n=121; question-specific n not separately disclosed\",3.3,reported,3.3,reported\n",
+      "configuration": {
+        "THEME": {
+          "source": {
+            "figsize": [
+              10.4,
+              5.9
+            ],
+            "margins": {
+              "left": 0.2,
+              "right": 0.96,
+              "top": 0.76,
+              "bottom": 0.12
+            },
+            "colors": [
+              "#D0D0CD",
+              "#CC0000"
+            ],
+            "label_colors": [
+              "white",
+              "#222222"
+            ],
+            "ink": "#222222",
+            "title_size": 17,
+            "bar_width": 0.33,
+            "label_size": 11
+          },
+          "neutral": {
+            "figsize": [
+              10.4,
+              5.9
+            ],
+            "margins": {
+              "left": 0.2,
+              "right": 0.96,
+              "top": 0.76,
+              "bottom": 0.12
+            },
+            "colors": [
+              "#BAC8C3",
+              "#306B5B"
+            ],
+            "label_colors": [
+              "white",
+              "#222222"
+            ],
+            "ink": "#222222",
+            "title_size": 17,
+            "bar_width": 0.33,
+            "label_size": 11
+          }
+        },
+        "CONTEXT": {
+          "kind": "grouped_barh",
+          "series": [
+            "target",
+            "actual"
+          ],
+          "labels": [
+            "Target savings",
+            "Actual savings"
+          ],
+          "title": "Industrial AI savings fall short of targets",
+          "subtitle": "Last 24 months · share of respondents (%)",
+          "footnote": "Source: Bain Automation and AI Pathfinder Survey 2026, n=121.\nRounded reported shares; no forced normalization.",
+          "number_format": ".1f",
+          "suffix": "%",
+          "wrap_slash": true
+        }
+      },
+      "code": "from pathlib import Path\nimport argparse, json\nimport numpy as np\nimport pandas as pd\nimport matplotlib\nmatplotlib.use('Agg')\nimport matplotlib.pyplot as plt\n\n\ndef render(data, theme, context):\n    d = data.sort_values('order').reset_index(drop=True)\n    cols = context['series']\n    vals = d[cols].to_numpy(float)\n    if d.order.duplicated().any() or d.category.duplicated().any() or not np.isfinite(vals).all() or (vals < 0).any() or (vals > 100).any():\n        raise ValueError('Unique categories and finite percentages in [0,100] required')\n    if len(cols) != len(theme['colors']):\n        raise ValueError('Colors must match series')\n    fig, ax = plt.subplots(figsize=theme['figsize'])\n    fig.patch.set_facecolor('white')\n    fig.subplots_adjust(**theme['margins'])\n    fig.text(.025,.965,context['title'],fontsize=theme['title_size'],weight='bold',va='top',color=theme['ink'],fontfamily=theme.get('title_family','sans-serif'))\n    fig.text(.025,.88,context['subtitle'],fontsize=10,va='top',color=theme['ink'])\n    pos = np.arange(len(d)); labels = [str(x).replace(' / ', ' /\\n') if context.get('wrap_slash') else str(x) for x in d.category]\n    if context['kind']=='stacked_column':\n        bottom=np.zeros(len(d))\n        for i,col in enumerate(cols):\n            v=vals[:,i]\n            ax.bar(pos,v,bottom=bottom,width=theme['bar_width'],color=theme['colors'][i],label=context['labels'][i])\n            for x,y,b in zip(pos,v,bottom):\n                ax.text(x,b+y/2,f'{y:g}',ha='center',va='center',fontsize=theme['label_size'],weight='bold',color=theme['label_colors'][i])\n            bottom+=v\n        ax.set_xticks(pos,labels); ax.set_ylim(0,max(bottom)*1.08)\n        ax.set_xlim(-.55,len(d)-.45); ax.tick_params(axis='x',length=0,labelsize=9); ax.set_yticks([])\n        ax.legend(loc='center left',bbox_to_anchor=(1.02,.50),frameon=False,fontsize=9,reverse=True)\n        ax.spines['bottom'].set_visible(False)\n    else:\n        width=theme['bar_width']; offsets=(np.arange(len(cols))-(len(cols)-1)/2)*width*1.12\n        scale=max(1,float(vals.max())); delta_cols=context.get('delta_columns',[])\n        ax.set_xlim(0,scale*(1.8 if delta_cols else 1.19))\n        for i,col in enumerate(cols):\n            y=pos+offsets[i]; v=vals[:,i]\n            ax.barh(y,v,height=width,color=theme['colors'][i],label=context['labels'][i])\n            for xx,yy in zip(v,y): ax.text(xx+scale*.012,yy,format(xx,context['number_format'])+context['suffix'],va='center',fontsize=theme['label_size'],color=theme['ink'])\n            if delta_cols:\n                for dv,yy in zip(d[delta_cols[i]],y):\n                    ax.text(scale*1.49,yy,('0' if dv==0 else f'{dv:+g} pp'),ha='center',va='center',fontsize=theme['label_size'],color=theme['ink'])\n        if delta_cols:\n            ax.text(scale*1.49,1.02,context['delta_title'],transform=ax.get_xaxis_transform(),ha='center',va='bottom',fontsize=9)\n        ax.set_yticks(pos,labels); ax.invert_yaxis(); ax.set_xticks([]); ax.tick_params(axis='y',length=0,labelsize=10)\n        ax.legend(loc='lower left',bbox_to_anchor=(0,1.02),ncol=len(cols),frameon=False,fontsize=9,borderaxespad=0)\n        ax.spines['bottom'].set_visible(False); ax.spines['left'].set_color('#777777')\n    for sp in ('top','right'): ax.spines[sp].set_visible(False)\n    if context['kind']=='stacked_column': ax.spines['left'].set_visible(False)\n    fig.text(.025,.025,context['footnote'],fontsize=8,color='#555555',va='bottom')\n    return fig\n\n\ndef main():\n    p=argparse.ArgumentParser(); p.add_argument('--theme',choices=['source','neutral'],default='source'); p.add_argument('--output',required=True); p.add_argument('--dpi',type=int,default=200)\n    args=p.parse_args(); root=Path(__file__).parent; cfg=json.loads((root/'config.json').read_text())\n    fig=render(pd.read_csv(root/'data.csv'),cfg['THEME'][args.theme],cfg['CONTEXT']); fig.savefig(args.output,dpi=args.dpi); plt.close(fig)\n\nif __name__=='__main__': main()\n"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+order,category,unit,period,denominator,target,target_provenance,actual,actual_provenance
+0,No target / no savings,percent,"2026 survey, prior 24 months","Advanced manufacturing and services companies, n=121; question-specific n not separately disclosed",13.2,reported,11.6,reported
+1,0%–10%,percent,"2026 survey, prior 24 months","Advanced manufacturing and services companies, n=121; question-specific n not separately disclosed",31.4,reported,41.3,reported
+2,11%–20%,percent,"2026 survey, prior 24 months","Advanced manufacturing and services companies, n=121; question-specific n not separately disclosed",33.1,reported,29.8,reported
+3,21%–30%,percent,"2026 survey, prior 24 months","Advanced manufacturing and services companies, n=121; question-specific n not separately disclosed",17.4,reported,8.3,reported
+4,31% or more,percent,"2026 survey, prior 24 months","Advanced manufacturing and services companies, n=121; question-specific n not separately disclosed",3.3,reported,3.3,reported

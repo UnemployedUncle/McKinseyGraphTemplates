@@ -1,0 +1,55 @@
+{
+  "validation_status": "verified",
+  "fidelity_score": 4.71,
+  "scores": {
+    "type": 5,
+    "data_values_order": 5,
+    "axes": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 5,
+    "title_legend": 4,
+    "proportions_margins": 4
+  },
+  "score_basis": {
+    "type": "Same bar geometry and series",
+    "data_values_order": "Directly transcribed source labels and order; no fabricated values",
+    "axes": "Same zero baseline, no numeric axis ticks",
+    "color_emphasis": "Approximated original series palette",
+    "labels_annotations": "Direct labels and original delta column when applicable",
+    "title_legend": "Paraphrased headline; shortened legend where needed",
+    "proportions_margins": "Font and layout approximated"
+  },
+  "original_visual_checked": true,
+  "original_visual_reference": "Exhibit 1 official BCG image",
+  "render_passed": true,
+  "data_checks_passed": true,
+  "reuse_test_passed": true,
+  "original_comparison_passed": true,
+  "human_review": "pending",
+  "iterations": 2,
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5"
+  },
+  "test_command": "python finalize.py (unittest suite, 6 tests)",
+  "test_result": "6/6 passed",
+  "visual_inspection": "Both themes inspected as a contact sheet after each render; original compared with source theme",
+  "diff_notes": "공식 썸네일에서 직접 확인한 18개 숫자를 사용. 색상과 글꼴 근사, 제목과 범례 문구 단축. 개별 국가 표본 수 작은 글씨는 정확한 전사를 보류.",
+  "meaning_checks": "미사용·시도 의향이 실제 이용으로 전환된다는 보장은 없다. 두 범주 합계가 100%일 필요는 없고 나머지 응답은 그래프에 표시하지 않는다. 국가별 조사 차이와 표본오차를 확인해야 한다. 전체 표본 가중 평균은 계산하지 않는다.",
+  "images": {
+    "source": {
+      "sha256": "d5dd8d744e7bfd916b0ab3742a52e5ee8c582d2aa178d475ae435c66408ae327",
+      "dpi": 200
+    },
+    "neutral": {
+      "sha256": "17d39338f6c2a489ba50d87815e2c5fb73fe691ff1e01c5c6ddfd13ecc818d68",
+      "dpi": 200
+    }
+  }
+}

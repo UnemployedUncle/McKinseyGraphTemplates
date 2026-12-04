@@ -1,0 +1,55 @@
+{
+  "validation_status": "verified",
+  "fidelity_score": 4.71,
+  "scores": {
+    "type": 5,
+    "data_values_order": 5,
+    "axes": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 5,
+    "title_legend": 4,
+    "proportions_margins": 4
+  },
+  "score_basis": {
+    "type": "Same bar geometry and series",
+    "data_values_order": "Directly transcribed source labels and order; no fabricated values",
+    "axes": "Same zero baseline, no numeric axis ticks",
+    "color_emphasis": "Approximated original series palette",
+    "labels_annotations": "Direct labels and original delta column when applicable",
+    "title_legend": "Paraphrased headline; shortened legend where needed",
+    "proportions_margins": "Font and layout approximated"
+  },
+  "original_visual_checked": true,
+  "original_visual_reference": "PDF page index 12 screenshot",
+  "render_passed": true,
+  "data_checks_passed": true,
+  "reuse_test_passed": true,
+  "original_comparison_passed": true,
+  "human_review": "pending",
+  "iterations": 2,
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5"
+  },
+  "test_command": "python finalize.py (unittest suite, 6 tests)",
+  "test_result": "6/6 passed",
+  "visual_inspection": "Both themes inspected as a contact sheet after each render; original compared with source theme",
+  "diff_notes": "원본 좌측 정량 패널만 재현. 본문과 오른쪽 별도 순위 패널 제외. 제목을 새로 작성했으며 폰트·정확한 막대 간격은 근사.",
+  "meaning_checks": "서로 다른 두 질문의 주변 분포이며 동일 개인의 물량·가격 조합이나 실제 성장률을 추정할 수 없다. 응답 기준과 표본 구성이 동일해야 전년 비교가 가능하다. 물량 합계 99%는 반올림을 보존한다. 가격 인상 기대는 20+46=66%, 물량은 27+41=68%.",
+  "images": {
+    "source": {
+      "sha256": "22bc9ffff181f54d8013b94cafa2bd79b62ee1ec6a868da1b20dbfd15ddc5fb5",
+      "dpi": 200
+    },
+    "neutral": {
+      "sha256": "966a5d3caf3a8030d9ac7ff8a9675c368affa540c227c280067152e7a3131f8d",
+      "dpi": 200
+    }
+  }
+}
