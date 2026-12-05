@@ -1,0 +1,60 @@
+{
+  "THEME": {
+    "source": {
+      "background": "#ffffff",
+      "text": "#191919",
+      "line": "#c4c4c4",
+      "muted": "#777777",
+      "accent": "#0079b9",
+      "colors": [
+        "#cc0000",
+        "#d9d5fa",
+        "#9e90eb",
+        "#5845ce"
+      ]
+    },
+    "neutral": {
+      "background": "#ffffff",
+      "text": "#191919",
+      "line": "#c4c4c4",
+      "muted": "#777777",
+      "accent": "#345e6c",
+      "colors": [
+        "#83aeb8",
+        "#b9c4c8",
+        "#7e8c9c",
+        "#465d70"
+      ],
+      "cards": [
+        "#d7e7e9",
+        "#e6ebed"
+      ]
+    }
+  },
+  "CONTEXT": {
+    "kind": "rank_grid",
+    "figsize": [
+      12,
+      10.2
+    ],
+    "title_size": 18,
+    "title": "How consumers would spend a discretionary bonus",
+    "subtitle": "Top three choices by geography, % selecting",
+    "columns": 4,
+    "series": [
+      "Travel",
+      "Dining out",
+      "Personal shopping",
+      "Gifts for others"
+    ],
+    "grid": {
+      "left": 0.04,
+      "right": 0.96,
+      "top": 0.83,
+      "bottom": 0.1,
+      "wspace": 0.18,
+      "hspace": 0.36
+    },
+    "footnote": "Source: Bain Consumer Pulse Survey, May 2026. Up to three enjoyable purchases; US n=1,496; Mexico n=1,434; APAC n=4,528; Europe n=8,965."
+  }
+}

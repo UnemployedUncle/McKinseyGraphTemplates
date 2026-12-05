@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261206_mckinsey_fashion_wealth_cohort_p20",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-05T18:21:31.622362+00:00",
+  "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+  "figure_ref": "PDF printed page 20 (zero-based page 19), right wealth-cohort bubble panel",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "card.md": "0eb8242799155543f7b79511bd74d1e4cc4074ddb7b1ab208f5bbe5df165135d",
+    "chart.py": "25dd0c4a3eb6749c7847f96ac8c9f1a6ad589ac55fa5f9b6a6390a096c1cd5a5",
+    "config.json": "2bbdf54089ff14000d259cd66cee21bb0b1d4584db99254dcc057927ac36d501",
+    "validation.json": "3f371abc492068b3393bf03df3656e8fe24e86633de9a4fbcab68a538e32efcf",
+    "record.json": "508800382f6db7c2d93adffeffefe471acab9cda53c4aba4e9a126f7b4188dc6",
+    "requirements.txt": "977885e13b189ea9e7a1b185f9eb7bfa710f54368ce819dbda1dc7f2472922fb",
+    "data.csv": "febf379d7593de10e6cddf6f371af56d6c00b9557a52a5bdf2813a91d53a7280"
+  },
+  "payload_sha256": "8311bde7fbe279e3708c5e9521dc49bea5498532c9f0985d9c13a70cca0987f2"
+}

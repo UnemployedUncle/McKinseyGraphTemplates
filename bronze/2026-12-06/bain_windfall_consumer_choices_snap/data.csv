@@ -1,0 +1,37 @@
+panel,metric,series,order,value,unit,period,denominator,provenance
+US,choice,Travel,0,44,percent,May 2026,"respondents in geography, up to 3 choices",reported
+US,choice,Dining out,1,31,percent,May 2026,"respondents in geography, up to 3 choices",reported
+US,choice,Personal shopping,2,30,percent,May 2026,"respondents in geography, up to 3 choices",reported
+Mexico,choice,Travel,0,38,percent,May 2026,"respondents in geography, up to 3 choices",reported
+Mexico,choice,Personal shopping,1,37,percent,May 2026,"respondents in geography, up to 3 choices",reported
+Mexico,choice,Dining out,2,29,percent,May 2026,"respondents in geography, up to 3 choices",reported
+China,choice,Dining out,0,43,percent,May 2026,"respondents in geography, up to 3 choices",reported
+China,choice,Personal shopping,1,42,percent,May 2026,"respondents in geography, up to 3 choices",reported
+China,choice,Travel,2,36,percent,May 2026,"respondents in geography, up to 3 choices",reported
+Japan,choice,Travel,0,39,percent,May 2026,"respondents in geography, up to 3 choices",reported
+Japan,choice,Dining out,1,36,percent,May 2026,"respondents in geography, up to 3 choices",reported
+Japan,choice,Personal shopping,2,36,percent,May 2026,"respondents in geography, up to 3 choices",reported
+Indonesia,choice,Travel,0,49,percent,May 2026,"respondents in geography, up to 3 choices",reported
+Indonesia,choice,Dining out,1,45,percent,May 2026,"respondents in geography, up to 3 choices",reported
+Indonesia,choice,Personal shopping,2,44,percent,May 2026,"respondents in geography, up to 3 choices",reported
+Europe average,choice,Travel,0,48,percent,May 2026,"respondents in geography, up to 3 choices",reported
+Europe average,choice,Dining out,1,25,percent,May 2026,"respondents in geography, up to 3 choices",reported
+Europe average,choice,Personal shopping,2,25,percent,May 2026,"respondents in geography, up to 3 choices",reported
+UK,choice,Travel,0,48,percent,May 2026,"respondents in geography, up to 3 choices",reported
+UK,choice,Dining out,1,31,percent,May 2026,"respondents in geography, up to 3 choices",reported
+UK,choice,Personal shopping,2,29,percent,May 2026,"respondents in geography, up to 3 choices",reported
+France,choice,Travel,0,43,percent,May 2026,"respondents in geography, up to 3 choices",reported
+France,choice,Dining out,1,26,percent,May 2026,"respondents in geography, up to 3 choices",reported
+France,choice,Personal shopping,2,22,percent,May 2026,"respondents in geography, up to 3 choices",reported
+Germany,choice,Travel,0,46,percent,May 2026,"respondents in geography, up to 3 choices",reported
+Germany,choice,Dining out,1,28,percent,May 2026,"respondents in geography, up to 3 choices",reported
+Germany,choice,Personal shopping,2,23,percent,May 2026,"respondents in geography, up to 3 choices",reported
+Italy,choice,Travel,0,56,percent,May 2026,"respondents in geography, up to 3 choices",reported
+Italy,choice,Dining out,1,28,percent,May 2026,"respondents in geography, up to 3 choices",reported
+Italy,choice,Personal shopping,2,26,percent,May 2026,"respondents in geography, up to 3 choices",reported
+Spain,choice,Travel,0,53,percent,May 2026,"respondents in geography, up to 3 choices",reported
+Spain,choice,Dining out,1,24,percent,May 2026,"respondents in geography, up to 3 choices",reported
+Spain,choice,Personal shopping,2,21,percent,May 2026,"respondents in geography, up to 3 choices",reported
+Poland,choice,Travel,0,43,percent,May 2026,"respondents in geography, up to 3 choices",reported
+Poland,choice,Personal shopping,1,29,percent,May 2026,"respondents in geography, up to 3 choices",reported
+Poland,choice,Gifts for others,2,20,percent,May 2026,"respondents in geography, up to 3 choices",reported

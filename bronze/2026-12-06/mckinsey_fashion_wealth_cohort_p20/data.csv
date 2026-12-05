@@ -1,0 +1,13 @@
+panel,metric,series,order,value,unit,period,denominator,provenance
+Top 1%,wealth,Q4 2019,0,25,USD million,Q4 2019–Q1 2026,households in wealth cohort,reported
+Top 1%,wealth,Q1 2026,1,40,USD million,Q4 2019–Q1 2026,households in wealth cohort,reported
+Top 1%,wealth,CAGR,2,8,percent,Q4 2019–Q1 2026,households in wealth cohort,reported
+90–99%,wealth,Q4 2019,0,4,USD million,Q4 2019–Q1 2026,households in wealth cohort,reported
+90–99%,wealth,Q1 2026,1,5,USD million,Q4 2019–Q1 2026,households in wealth cohort,reported
+90–99%,wealth,CAGR,2,6,percent,Q4 2019–Q1 2026,households in wealth cohort,reported
+50–90%,wealth,Q4 2019,0,0.6,USD million,Q4 2019–Q1 2026,households in wealth cohort,reported
+50–90%,wealth,Q1 2026,1,1,USD million,Q4 2019–Q1 2026,households in wealth cohort,reported
+50–90%,wealth,CAGR,2,8,percent,Q4 2019–Q1 2026,households in wealth cohort,reported
+Bottom 50%,wealth,Q4 2019,0,0.03,USD million,Q4 2019–Q1 2026,households in wealth cohort,reported
+Bottom 50%,wealth,Q1 2026,1,0.06,USD million,Q4 2019–Q1 2026,households in wealth cohort,reported
+Bottom 50%,wealth,CAGR,2,13,percent,Q4 2019–Q1 2026,households in wealth cohort,reported

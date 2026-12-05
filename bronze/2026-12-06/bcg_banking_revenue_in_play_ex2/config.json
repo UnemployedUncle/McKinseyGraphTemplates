@@ -1,0 +1,71 @@
+{
+  "THEME": {
+    "source": {
+      "background": "#ffffff",
+      "text": "#191919",
+      "line": "#c4c4c4",
+      "muted": "#777777",
+      "accent": "#0079b9",
+      "colors": [
+        "#1fc45e",
+        "#d0d0d0"
+      ],
+      "cards": [
+        "#a8f78c",
+        "#eeeeee"
+      ]
+    },
+    "neutral": {
+      "background": "#ffffff",
+      "text": "#191919",
+      "line": "#c4c4c4",
+      "muted": "#777777",
+      "accent": "#345e6c",
+      "colors": [
+        "#83aeb8",
+        "#b9c4c8",
+        "#7e8c9c",
+        "#465d70"
+      ],
+      "cards": [
+        "#d7e7e9",
+        "#e6ebed"
+      ]
+    }
+  },
+  "CONTEXT": {
+    "kind": "paired_grid",
+    "figsize": [
+      12,
+      7.6
+    ],
+    "title_size": 18,
+    "title": "Contestable banking revenue grows faster across regions",
+    "subtitle": "Retail banking revenue, USD billions | 2025 and 2030 scenario",
+    "metrics": [
+      "In play",
+      "Not in play"
+    ],
+    "series": [
+      "2025",
+      "2030"
+    ],
+    "grid": {
+      "left": 0.2,
+      "right": 0.96,
+      "top": 0.83,
+      "bottom": 0.13,
+      "wspace": 0.27,
+      "hspace": 0.2
+    },
+    "row_y": [
+      0.66,
+      0.32
+    ],
+    "row_labels": {
+      "In play": "Revenue in play\nCustomer decision\nin the year",
+      "Not in play": "Revenue not in play\nLocked or inert"
+    },
+    "footnote": "Sources: BCG Expand banking revenue pools; REBEX Consumer Survey 2026; BCG analysis. China excluded; 2025 average FX. 2030 is a scenario."
+  }
+}

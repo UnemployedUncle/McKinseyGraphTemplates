@@ -1,0 +1,124 @@
+{
+  "source_url": "https://www.bcg.com/publications/2026/ai-retail-banking-customer-behavior",
+  "source_title": "Winning the AI-First Banking Customer",
+  "published_date": "2026-12-03",
+  "collected_date": "2026-12-06",
+  "figure_ref": "Exhibit 2",
+  "chart_key": "Exhibit 2",
+  "business_context": "AI가 금융상품 비교 및 변경의 비용을 줄인다. BCG는 고객 의사결정에 노출되는 소매은행 수익과 그렇지 않은 수익을 분리해 전망했다. 모든 표시 지역에서 전자의 공개 성장률이 더 높다.",
+  "key_message": "경쟁에 노출되는 은행 수익은 2025년 6360억 달러에서 2030년 9670억 달러로 성장하는 시나리오이며 연 8.7%로 비노출 수익의 4.5%보다 빠르다.",
+  "chart_type": "paired_grid",
+  "encoding": "Two-by-four paired column small multiples: region columns, revenue-state rows; common zero and scale; green versus gray; CAGR cards, direct values.",
+  "data_spec": {
+    "fields": [
+      "panel",
+      "metric",
+      "series",
+      "order",
+      "value",
+      "unit",
+      "period",
+      "denominator",
+      "provenance"
+    ],
+    "source": "BCG Expand retail banking revenue pools; BCG REBEX Consumer Survey 2026; BCG analysis",
+    "provenance": "reported"
+  },
+  "data_recipe": [
+    "수익을 고객 결정이 발생하는 집단과 그렇지 않은 집단으로 중복 없이 구분",
+    "동일 환율 및 기간의 지역별 기준값과 시나리오 값을 집계",
+    "공개 CAGR을 보존하고 지역 합과 전체 차이를 점검",
+    "공통 척도 막대와 성장률 카드를 표시"
+  ],
+  "message_conditions": [
+    "Comparable measurement definitions, periods, denominators",
+    "2030 모형 시나리오이며 AI 때문에 상실되는 수익이 아니다. 2025년 평균 환율 기준이며 명목/실질 구분과 모형 세부 산식은 미공개. 표시 지역 합과 총량은 일치하며 공개 CAGR은 표시된 끝값의 반올림 때문에 재계산값과 미세하게 다를 수 있다. 본문 일부의 inert 표현과 이미지 대체텍스트가 실제 그림과 불일치하여 직접 확인한 Exhibit 2를 우선했다."
+  ],
+  "design_moves": "Two-by-four paired column small multiples: region columns, revenue-state rows; common zero and scale; green versus gray; CAGR cards, direct values.",
+  "diff_notes": "원본 이미지 직접 확인. 글꼴과 제목 및 설명을 재작성, 원본 회색 경계선 생략, 카드와 막대 간격 근사.",
+  "split_group": "https://www.bcg.com/publications/2026/ai-retail-banking-customer-behavior",
+  "training_eligible": false,
+  "training_pair": {
+    "instruction": "경쟁 노출/비노출 매출이나 자동화 가능/불가능 업무량의 기준 및 전망 비교에 동일 구조의 차트를 생성하라.",
+    "response": {
+      "code_file": "chart.py",
+      "data_file": "data.csv",
+      "config_file": "config.json",
+      "command": "python chart.py --theme source --output source.png --dpi 200",
+      "data_csv": "panel,metric,series,order,value,unit,period,denominator,provenance\nTotal,In play,2025,0,636,USD billion,2025–2030,\"retail banking revenue, China excluded\",reported\nTotal,In play,2030,1,967,USD billion,2025–2030,\"retail banking revenue, China excluded\",reported\nTotal,In play,CAGR,2,8.7,percent,2025–2030,\"retail banking revenue, China excluded\",reported\nTotal,Not in play,2025,0,2030,USD billion,2025–2030,\"retail banking revenue, China excluded\",reported\nTotal,Not in play,2030,1,2531,USD billion,2025–2030,\"retail banking revenue, China excluded\",reported\nTotal,Not in play,CAGR,2,4.5,percent,2025–2030,\"retail banking revenue, China excluded\",reported\nAmericas,In play,2025,0,382,USD billion,2025–2030,\"retail banking revenue, China excluded\",reported\nAmericas,In play,2030,1,567,USD billion,2025–2030,\"retail banking revenue, China excluded\",reported\nAmericas,In play,CAGR,2,8.2,percent,2025–2030,\"retail banking revenue, China excluded\",reported\nAmericas,Not in play,2025,0,1294,USD billion,2025–2030,\"retail banking revenue, China excluded\",reported\nAmericas,Not in play,2030,1,1590,USD billion,2025–2030,\"retail banking revenue, China excluded\",reported\nAmericas,Not in play,CAGR,2,4.2,percent,2025–2030,\"retail banking revenue, China excluded\",reported\n\"Europe, Middle East,\nand Africa\",In play,2025,0,144,USD billion,2025–2030,\"retail banking revenue, China excluded\",reported\n\"Europe, Middle East,\nand Africa\",In play,2030,1,212,USD billion,2025–2030,\"retail banking revenue, China excluded\",reported\n\"Europe, Middle East,\nand Africa\",In play,CAGR,2,8.1,percent,2025–2030,\"retail banking revenue, China excluded\",reported\n\"Europe, Middle East,\nand Africa\",Not in play,2025,0,465,USD billion,2025–2030,\"retail banking revenue, China excluded\",reported\n\"Europe, Middle East,\nand Africa\",Not in play,2030,1,562,USD billion,2025–2030,\"retail banking revenue, China excluded\",reported\n\"Europe, Middle East,\nand Africa\",Not in play,CAGR,2,3.9,percent,2025–2030,\"retail banking revenue, China excluded\",reported\n\"Asia-Pacific\n(excluding China)\",In play,2025,0,110,USD billion,2025–2030,\"retail banking revenue, China excluded\",reported\n\"Asia-Pacific\n(excluding China)\",In play,2030,1,188,USD billion,2025–2030,\"retail banking revenue, China excluded\",reported\n\"Asia-Pacific\n(excluding China)\",In play,CAGR,2,11.2,percent,2025–2030,\"retail banking revenue, China excluded\",reported\n\"Asia-Pacific\n(excluding China)\",Not in play,2025,0,271,USD billion,2025–2030,\"retail banking revenue, China excluded\",reported\n\"Asia-Pacific\n(excluding China)\",Not in play,2030,1,379,USD billion,2025–2030,\"retail banking revenue, China excluded\",reported\n\"Asia-Pacific\n(excluding China)\",Not in play,CAGR,2,7.0,percent,2025–2030,\"retail banking revenue, China excluded\",reported\n",
+      "config": {
+        "THEME": {
+          "source": {
+            "background": "#ffffff",
+            "text": "#191919",
+            "line": "#c4c4c4",
+            "muted": "#777777",
+            "accent": "#0079b9",
+            "colors": [
+              "#1fc45e",
+              "#d0d0d0"
+            ],
+            "cards": [
+              "#a8f78c",
+              "#eeeeee"
+            ]
+          },
+          "neutral": {
+            "background": "#ffffff",
+            "text": "#191919",
+            "line": "#c4c4c4",
+            "muted": "#777777",
+            "accent": "#345e6c",
+            "colors": [
+              "#83aeb8",
+              "#b9c4c8",
+              "#7e8c9c",
+              "#465d70"
+            ],
+            "cards": [
+              "#d7e7e9",
+              "#e6ebed"
+            ]
+          }
+        },
+        "CONTEXT": {
+          "kind": "paired_grid",
+          "figsize": [
+            12,
+            7.6
+          ],
+          "title_size": 18,
+          "title": "Contestable banking revenue grows faster across regions",
+          "subtitle": "Retail banking revenue, USD billions | 2025 and 2030 scenario",
+          "metrics": [
+            "In play",
+            "Not in play"
+          ],
+          "series": [
+            "2025",
+            "2030"
+          ],
+          "grid": {
+            "left": 0.2,
+            "right": 0.96,
+            "top": 0.83,
+            "bottom": 0.13,
+            "wspace": 0.27,
+            "hspace": 0.2
+          },
+          "row_y": [
+            0.66,
+            0.32
+          ],
+          "row_labels": {
+            "In play": "Revenue in play\nCustomer decision\nin the year",
+            "Not in play": "Revenue not in play\nLocked or inert"
+          },
+          "footnote": "Sources: BCG Expand banking revenue pools; REBEX Consumer Survey 2026; BCG analysis. China excluded; 2025 average FX. 2030 is a scenario."
+        }
+      }
+    }
+  },
+  "validation_status": "verified",
+  "fidelity_score": 4.57
+}

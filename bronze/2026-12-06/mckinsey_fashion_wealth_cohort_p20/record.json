@@ -1,0 +1,121 @@
+{
+  "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+  "source_title": "The State of Fashion 2027",
+  "published_date": "2026-11-30",
+  "collected_date": "2026-12-06",
+  "figure_ref": "PDF printed page 20 (zero-based page 19), right wealth-cohort bubble panel",
+  "chart_key": "PDF printed page 20 (zero-based page 19), right wealth-cohort bubble panel",
+  "business_context": "미국 가계 자산은 계층별 규모와 성장률이 다르다. 상위 1%는 가구당 4,000만 달러로 표시되며 하위 50%는 6만 달러다. 보고서는 계층별로 차별화된 패션 가치 제안을 논의한다.",
+  "key_message": "상위 1%는 절대 자산이 압도적이지만 하위 50%의 공개 CAGR은 13%로 더 높다.",
+  "chart_type": "bubble",
+  "encoding": "Bubble matrix: cohort rows; two time columns; circle area proportional to displayed wealth with minimum for legibility; direct labels; reported CAGR column; short implications.",
+  "data_spec": {
+    "fields": [
+      "panel",
+      "metric",
+      "series",
+      "order",
+      "value",
+      "unit",
+      "period",
+      "denominator",
+      "provenance"
+    ],
+    "source": "Federal Reserve Board Distributional Financial Accounts; US Census Bureau",
+    "provenance": "reported"
+  },
+  "data_recipe": [
+    "계층별 두 시점의 동일 정의 가구당 자산을 수집",
+    "단위를 백만 달러로 통일하고 공개 CAGR은 별도 보존",
+    "공통 면적 척도와 최소 도형 크기로 두 시점 비교",
+    "행별 전략 가설은 별도 설정에 기록"
+  ],
+  "message_conditions": [
+    "Comparable measurement definitions, periods, denominators",
+    "공개 자산값이 거칠게 반올림되어 CAGR을 끝값에서 재계산하면 차이가 난다. 명목/실질 기준과 계층별 가구 수는 패널에 명시되지 않았다. 자산은 소득이나 지출이 아니다. 최소 원 크기는 작은 값의 가독성을 위한 근사이며 원본의 정확한 크기 함수는 미공개."
+  ],
+  "design_moves": "Bubble matrix: cohort rows; two time columns; circle area proportional to displayed wealth with minimum for legibility; direct labels; reported CAGR column; short implications.",
+  "diff_notes": "원본 오른쪽 정량 패널만 재현; 제목과 해설을 재작성, 원 면적 척도와 최소 크기 및 글꼴 근사.",
+  "split_group": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+  "training_eligible": false,
+  "training_pair": {
+    "instruction": "고객군별 자산·매출·수익 규모와 성장률의 동시 비교에 동일 구조의 차트를 생성하라.",
+    "response": {
+      "code_file": "chart.py",
+      "data_file": "data.csv",
+      "config_file": "config.json",
+      "command": "python chart.py --theme source --output source.png --dpi 200",
+      "data_csv": "panel,metric,series,order,value,unit,period,denominator,provenance\nTop 1%,wealth,Q4 2019,0,25,USD million,Q4 2019–Q1 2026,households in wealth cohort,reported\nTop 1%,wealth,Q1 2026,1,40,USD million,Q4 2019–Q1 2026,households in wealth cohort,reported\nTop 1%,wealth,CAGR,2,8,percent,Q4 2019–Q1 2026,households in wealth cohort,reported\n90–99%,wealth,Q4 2019,0,4,USD million,Q4 2019–Q1 2026,households in wealth cohort,reported\n90–99%,wealth,Q1 2026,1,5,USD million,Q4 2019–Q1 2026,households in wealth cohort,reported\n90–99%,wealth,CAGR,2,6,percent,Q4 2019–Q1 2026,households in wealth cohort,reported\n50–90%,wealth,Q4 2019,0,0.6,USD million,Q4 2019–Q1 2026,households in wealth cohort,reported\n50–90%,wealth,Q1 2026,1,1,USD million,Q4 2019–Q1 2026,households in wealth cohort,reported\n50–90%,wealth,CAGR,2,8,percent,Q4 2019–Q1 2026,households in wealth cohort,reported\nBottom 50%,wealth,Q4 2019,0,0.03,USD million,Q4 2019–Q1 2026,households in wealth cohort,reported\nBottom 50%,wealth,Q1 2026,1,0.06,USD million,Q4 2019–Q1 2026,households in wealth cohort,reported\nBottom 50%,wealth,CAGR,2,13,percent,Q4 2019–Q1 2026,households in wealth cohort,reported\n",
+      "config": {
+        "THEME": {
+          "source": {
+            "background": "#ffffff",
+            "text": "#191919",
+            "line": "#c4c4c4",
+            "muted": "#777777",
+            "accent": "#0079b9",
+            "colors": [
+              "#b8e3fa"
+            ]
+          },
+          "neutral": {
+            "background": "#ffffff",
+            "text": "#191919",
+            "line": "#c4c4c4",
+            "muted": "#777777",
+            "accent": "#345e6c",
+            "colors": [
+              "#83aeb8",
+              "#b9c4c8",
+              "#7e8c9c",
+              "#465d70"
+            ],
+            "cards": [
+              "#d7e7e9",
+              "#e6ebed"
+            ]
+          }
+        },
+        "CONTEXT": {
+          "kind": "bubble",
+          "figsize": [
+            10.5,
+            7.5
+          ],
+          "title_size": 19,
+          "title": "US household wealth by cohort",
+          "subtitle": "Wealth per household, USD millions | Q4 2019 to Q1 2026",
+          "rect": [
+            0.04,
+            0.12,
+            0.92,
+            0.74
+          ],
+          "positions": [
+            0.0,
+            0.17,
+            0.285,
+            0.42,
+            0.52
+          ],
+          "series": [
+            "Q4 2019",
+            "Q1 2026"
+          ],
+          "area_scale": 112,
+          "min_area": 18,
+          "inside_threshold": 3,
+          "implications": {
+            "Top 1%": "Focus on exclusivity and access.",
+            "90–99%": "Offer accessible luxury with quality.",
+            "50–90%": "Selective small luxuries and resale.",
+            "Bottom 50%": "Value and affordability are key."
+          },
+          "footnote": "Source: Federal Reserve Board Distributional Financial Accounts; US Census Bureau. Published CAGR preserved."
+        }
+      }
+    }
+  },
+  "validation_status": "verified",
+  "fidelity_score": 4.57
+}

@@ -1,0 +1,55 @@
+{
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "human_review": "pending",
+  "original_inspected": true,
+  "original_evidence": "PDF printed page 20 (zero-based page 19), right wealth-cohort bubble panel",
+  "render_passed": true,
+  "data_checks_passed": true,
+  "reuse_test_passed": true,
+  "render_iterations": 3,
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200",
+    "python test_today.py"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5"
+  },
+  "scores": {
+    "type": 5,
+    "values_order": 5,
+    "axis": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 4,
+    "title_legend": 4,
+    "ratio_spacing": 4
+  },
+  "score_basis": {
+    "type": "Original panel structure preserved",
+    "values_order": "All direct labels and panel ordering transcribed",
+    "axis": "Same encoding / shared scale where applicable",
+    "color_emphasis": "Category colors approximated, emphasis preserved",
+    "labels_annotations": "Direct labels retained; notes shortened",
+    "title_legend": "Title and explanatory text paraphrased",
+    "ratio_spacing": "Original spacing and fonts approximated"
+  },
+  "checks": {
+    "unit_and_period": "preserved; CAGR percent separate",
+    "provenance": "all reported",
+    "semantics": "public labels checked; no normalization",
+    "png": "both 200 dpi, visually inspected",
+    "unit_tests": "5 passed; isolated",
+    "repository_full_local_validation": "not run: DNS blocked clone"
+  },
+  "diff_notes": "원본 오른쪽 정량 패널만 재현; 제목과 해설을 재작성, 원 면적 척도와 최소 크기 및 글꼴 근사.",
+  "limitations": "공개 자산값이 거칠게 반올림되어 CAGR을 끝값에서 재계산하면 차이가 난다. 명목/실질 기준과 계층별 가구 수는 패널에 명시되지 않았다. 자산은 소득이나 지출이 아니다. 최소 원 크기는 작은 값의 가독성을 위한 근사이며 원본의 정확한 크기 함수는 미공개.",
+  "iteration_notes": [
+    "Initial render both themes",
+    "Adjusted bubble header spacing/minimum dot and rank-grid vertical layout",
+    "Added duplicate/range validation, rendered both themes again and inspected"
+  ]
+}

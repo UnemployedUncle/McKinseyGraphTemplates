@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "counts": {
-    "bronze": 110,
+    "bronze": 113,
     "silver": 0,
     "gold": 0
   },
@@ -1544,6 +1544,48 @@
       "key_message": "2027년 매출 물량 증가 기대는 68%, 가격 인상 기대는 66%이며, 가격 동결 응답은 전년 대비 9%p 증가했다.",
       "historical_agent_status": "verified",
       "historical_agent_score": 4.71,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261206_bain_windfall_consumer_choices_snap",
+      "tier": "bronze",
+      "path": "bronze/2026-12-06/bain_windfall_consumer_choices_snap",
+      "contract": "render-v1",
+      "payload_sha256": "1b859800204a790932edd5cc1952b52b6ef03a39f7bdeb53e089a94f3e8acb07",
+      "human_review": "pending",
+      "source_url": "https://www.bain.com/insights/how-consumers-would-indulge-themselves-after-a-windfall-bonus-snap-chart/",
+      "figure_ref": "Snap Chart (Flourish 30403003)",
+      "key_message": "여행은 표시된 12개 지역 패널 중 중국을 제외한 11곳에서 최다 선택이며 중국은 외식 43%, 개인 쇼핑 42%, 여행 36%다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261206_bcg_banking_revenue_in_play_ex2",
+      "tier": "bronze",
+      "path": "bronze/2026-12-06/bcg_banking_revenue_in_play_ex2",
+      "contract": "render-v1",
+      "payload_sha256": "c67b24ff11512ecc725d41158254fba5969e140d4972be2f2a0f8a2357dd49e5",
+      "human_review": "pending",
+      "source_url": "https://www.bcg.com/publications/2026/ai-retail-banking-customer-behavior",
+      "figure_ref": "Exhibit 2",
+      "key_message": "경쟁에 노출되는 은행 수익은 2025년 6360억 달러에서 2030년 9670억 달러로 성장하는 시나리오이며 연 8.7%로 비노출 수익의 4.5%보다 빠르다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261206_mckinsey_fashion_wealth_cohort_p20",
+      "tier": "bronze",
+      "path": "bronze/2026-12-06/mckinsey_fashion_wealth_cohort_p20",
+      "contract": "render-v1",
+      "payload_sha256": "8311bde7fbe279e3708c5e9521dc49bea5498532c9f0985d9c13a70cca0987f2",
+      "human_review": "pending",
+      "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+      "figure_ref": "PDF printed page 20 (zero-based page 19), right wealth-cohort bubble panel",
+      "key_message": "상위 1%는 절대 자산이 압도적이지만 하위 50%의 공개 CAGR은 13%로 더 높다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
       "training_eligible": false
     }
   ]

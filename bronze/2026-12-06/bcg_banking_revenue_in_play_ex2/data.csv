@@ -1,0 +1,37 @@
+panel,metric,series,order,value,unit,period,denominator,provenance
+Total,In play,2025,0,636,USD billion,2025–2030,"retail banking revenue, China excluded",reported
+Total,In play,2030,1,967,USD billion,2025–2030,"retail banking revenue, China excluded",reported
+Total,In play,CAGR,2,8.7,percent,2025–2030,"retail banking revenue, China excluded",reported
+Total,Not in play,2025,0,2030,USD billion,2025–2030,"retail banking revenue, China excluded",reported
+Total,Not in play,2030,1,2531,USD billion,2025–2030,"retail banking revenue, China excluded",reported
+Total,Not in play,CAGR,2,4.5,percent,2025–2030,"retail banking revenue, China excluded",reported
+Americas,In play,2025,0,382,USD billion,2025–2030,"retail banking revenue, China excluded",reported
+Americas,In play,2030,1,567,USD billion,2025–2030,"retail banking revenue, China excluded",reported
+Americas,In play,CAGR,2,8.2,percent,2025–2030,"retail banking revenue, China excluded",reported
+Americas,Not in play,2025,0,1294,USD billion,2025–2030,"retail banking revenue, China excluded",reported
+Americas,Not in play,2030,1,1590,USD billion,2025–2030,"retail banking revenue, China excluded",reported
+Americas,Not in play,CAGR,2,4.2,percent,2025–2030,"retail banking revenue, China excluded",reported
+"Europe, Middle East,
+and Africa",In play,2025,0,144,USD billion,2025–2030,"retail banking revenue, China excluded",reported
+"Europe, Middle East,
+and Africa",In play,2030,1,212,USD billion,2025–2030,"retail banking revenue, China excluded",reported
+"Europe, Middle East,
+and Africa",In play,CAGR,2,8.1,percent,2025–2030,"retail banking revenue, China excluded",reported
+"Europe, Middle East,
+and Africa",Not in play,2025,0,465,USD billion,2025–2030,"retail banking revenue, China excluded",reported
+"Europe, Middle East,
+and Africa",Not in play,2030,1,562,USD billion,2025–2030,"retail banking revenue, China excluded",reported
+"Europe, Middle East,
+and Africa",Not in play,CAGR,2,3.9,percent,2025–2030,"retail banking revenue, China excluded",reported
+"Asia-Pacific
+(excluding China)",In play,2025,0,110,USD billion,2025–2030,"retail banking revenue, China excluded",reported
+"Asia-Pacific
+(excluding China)",In play,2030,1,188,USD billion,2025–2030,"retail banking revenue, China excluded",reported
+"Asia-Pacific
+(excluding China)",In play,CAGR,2,11.2,percent,2025–2030,"retail banking revenue, China excluded",reported
+"Asia-Pacific
+(excluding China)",Not in play,2025,0,271,USD billion,2025–2030,"retail banking revenue, China excluded",reported
+"Asia-Pacific
+(excluding China)",Not in play,2030,1,379,USD billion,2025–2030,"retail banking revenue, China excluded",reported
+"Asia-Pacific
+(excluding China)",Not in play,CAGR,2,7.0,percent,2025–2030,"retail banking revenue, China excluded",reported

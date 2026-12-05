@@ -1,0 +1,55 @@
+{
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "human_review": "pending",
+  "original_inspected": true,
+  "original_evidence": "Exhibit 2",
+  "render_passed": true,
+  "data_checks_passed": true,
+  "reuse_test_passed": true,
+  "render_iterations": 3,
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200",
+    "python test_today.py"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5"
+  },
+  "scores": {
+    "type": 5,
+    "values_order": 5,
+    "axis": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 4,
+    "title_legend": 4,
+    "ratio_spacing": 4
+  },
+  "score_basis": {
+    "type": "Original panel structure preserved",
+    "values_order": "All direct labels and panel ordering transcribed",
+    "axis": "Same encoding / shared scale where applicable",
+    "color_emphasis": "Category colors approximated, emphasis preserved",
+    "labels_annotations": "Direct labels retained; notes shortened",
+    "title_legend": "Title and explanatory text paraphrased",
+    "ratio_spacing": "Original spacing and fonts approximated"
+  },
+  "checks": {
+    "unit_and_period": "preserved; CAGR percent separate",
+    "provenance": "all reported",
+    "semantics": "public labels checked; no normalization",
+    "png": "both 200 dpi, visually inspected",
+    "unit_tests": "5 passed; isolated",
+    "repository_full_local_validation": "not run: DNS blocked clone"
+  },
+  "diff_notes": "원본 이미지 직접 확인. 글꼴과 제목 및 설명을 재작성, 원본 회색 경계선 생략, 카드와 막대 간격 근사.",
+  "limitations": "2030 모형 시나리오이며 AI 때문에 상실되는 수익이 아니다. 2025년 평균 환율 기준이며 명목/실질 구분과 모형 세부 산식은 미공개. 표시 지역 합과 총량은 일치하며 공개 CAGR은 표시된 끝값의 반올림 때문에 재계산값과 미세하게 다를 수 있다. 본문 일부의 inert 표현과 이미지 대체텍스트가 실제 그림과 불일치하여 직접 확인한 Exhibit 2를 우선했다.",
+  "iteration_notes": [
+    "Initial render both themes",
+    "Adjusted bubble header spacing/minimum dot and rank-grid vertical layout",
+    "Added duplicate/range validation, rendered both themes again and inspected"
+  ]
+}

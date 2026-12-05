@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261206_bain_windfall_consumer_choices_snap",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-05T18:21:31.637874+00:00",
+  "source_url": "https://www.bain.com/insights/how-consumers-would-indulge-themselves-after-a-windfall-bonus-snap-chart/",
+  "figure_ref": "Snap Chart (Flourish 30403003)",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "card.md": "34b1725c9278e71c03ddfb72fad9199192e7fd2e6c153036ff813809384f0674",
+    "chart.py": "25dd0c4a3eb6749c7847f96ac8c9f1a6ad589ac55fa5f9b6a6390a096c1cd5a5",
+    "config.json": "b1645ded475e307ceda930cc957c0ca15fdb52ccd76c29727117639d7f01266f",
+    "validation.json": "154264163528625d91f1a43dbaed14e25966344d9835f1357d77a07a23bbfb4e",
+    "record.json": "379c068427d65f93beff1203f2bfadb1a6424d7f007ac945d059877b6cf824d8",
+    "requirements.txt": "977885e13b189ea9e7a1b185f9eb7bfa710f54368ce819dbda1dc7f2472922fb",
+    "data.csv": "899882778b0511a92e37b73b505095530ba8a4e9db4250699719bb1a4863da1a"
+  },
+  "payload_sha256": "1b859800204a790932edd5cc1952b52b6ef03a39f7bdeb53e089a94f3e8acb07"
+}

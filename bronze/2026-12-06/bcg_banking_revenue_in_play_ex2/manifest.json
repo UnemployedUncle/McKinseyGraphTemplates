@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261206_bcg_banking_revenue_in_play_ex2",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-05T18:21:31.632524+00:00",
+  "source_url": "https://www.bcg.com/publications/2026/ai-retail-banking-customer-behavior",
+  "figure_ref": "Exhibit 2",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "card.md": "021dbf97603f7b0f61565a1d370ce5179fdf29697533ee8fcb51601661da095f",
+    "chart.py": "25dd0c4a3eb6749c7847f96ac8c9f1a6ad589ac55fa5f9b6a6390a096c1cd5a5",
+    "config.json": "669bbf86853b647198438f6d56d2b8e0de3a57cd5509ec35e1a518aab4f3aa9e",
+    "validation.json": "cc514e610423b6815c97930b9312d566fc2134363b746b7dbab59d57a5a72c79",
+    "record.json": "2983a339d132539305dfa4ec84473ad4f4a09c2e0a8e7c16766a0e0e2fd382c7",
+    "requirements.txt": "977885e13b189ea9e7a1b185f9eb7bfa710f54368ce819dbda1dc7f2472922fb",
+    "data.csv": "8a9ad251ceb872f06deaef8d03c211b20df13aff8387b408f4d67e39fb00f4f0"
+  },
+  "payload_sha256": "c67b24ff11512ecc725d41158254fba5969e140d4972be2f2a0f8a2357dd49e5"
+}

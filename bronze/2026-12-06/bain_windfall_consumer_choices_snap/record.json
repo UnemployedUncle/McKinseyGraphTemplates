@@ -1,0 +1,113 @@
+{
+  "source_url": "https://www.bain.com/insights/how-consumers-would-indulge-themselves-after-a-windfall-bonus-snap-chart/",
+  "source_title": "How Consumers Would Indulge Themselves After a Windfall Bonus",
+  "published_date": "2026-12-01",
+  "collected_date": "2026-12-06",
+  "figure_ref": "Snap Chart (Flourish 30403003)",
+  "chart_key": "Snap Chart (Flourish 30403003)",
+  "business_context": "Bain은 일주일 소득 규모의 가상 보너스를 여가 지출에 쓴다는 상황을 조사했다. 대부분의 표시 시장에서 여행이 가장 많이 선택됐다. 중국은 외식과 개인 쇼핑이 여행보다 높은 예외 시장이다.",
+  "key_message": "여행은 표시된 12개 지역 패널 중 중국을 제외한 11곳에서 최다 선택이며 중국은 외식 43%, 개인 쇼핑 42%, 여행 36%다.",
+  "chart_type": "rank_grid",
+  "encoding": "3×4 small multiples ranked columns; color encodes purchase category consistently even when rank changes; direct percentage labels; common scale; no y ticks.",
+  "data_spec": {
+    "fields": [
+      "panel",
+      "metric",
+      "series",
+      "order",
+      "value",
+      "unit",
+      "period",
+      "denominator",
+      "provenance"
+    ],
+    "source": "Bain Consumer Pulse Survey, May 2026; US n=1496, Mexico n=1434, APAC n=4528, Europe n=8965",
+    "provenance": "reported"
+  },
+  "data_recipe": [
+    "동일 설문 문항과 선택 가능 수를 정의",
+    "시장별 응답자 대비 각 선택 비중 집계",
+    "시장별 상위 세 항목을 정렬하되 동률 표시 순서는 보존",
+    "카테고리별 색을 패널 간 고정하고 동일 척도 사용"
+  ],
+  "message_conditions": [
+    "Comparable measurement definitions, periods, denominators",
+    "복수 응답(최대 3개)이며 표시값 합이 100%일 필요가 없다. 상위 세 항목만 표시되므로 나머지 값은 알 수 없다. Europe average는 국가와 별도 집계이며 중복 합산 불가. 가상 응답은 실제 소비 또는 지출 금액이 아니다. APAC/Europe 내 국가별 표본은 미공개."
+  ],
+  "design_moves": "3×4 small multiples ranked columns; color encodes purchase category consistently even when rank changes; direct percentage labels; common scale; no y ticks.",
+  "diff_notes": "원본 30403003 썸네일의 36개 직접값 및 패널 순서 보존. 원본 제목·글꼴·여백은 근사하며 인터랙션은 제외.",
+  "split_group": "https://www.bain.com/insights/how-consumers-would-indulge-themselves-after-a-windfall-bonus-snap-chart/",
+  "training_eligible": false,
+  "training_pair": {
+    "instruction": "조직·지역별 선호 기능 상위 3개를 비교하되 색을 고정해 순위 역전 확인에 동일 구조의 차트를 생성하라.",
+    "response": {
+      "code_file": "chart.py",
+      "data_file": "data.csv",
+      "config_file": "config.json",
+      "command": "python chart.py --theme source --output source.png --dpi 200",
+      "data_csv": "panel,metric,series,order,value,unit,period,denominator,provenance\nUS,choice,Travel,0,44,percent,May 2026,\"respondents in geography, up to 3 choices\",reported\nUS,choice,Dining out,1,31,percent,May 2026,\"respondents in geography, up to 3 choices\",reported\nUS,choice,Personal shopping,2,30,percent,May 2026,\"respondents in geography, up to 3 choices\",reported\nMexico,choice,Travel,0,38,percent,May 2026,\"respondents in geography, up to 3 choices\",reported\nMexico,choice,Personal shopping,1,37,percent,May 2026,\"respondents in geography, up to 3 choices\",reported\nMexico,choice,Dining out,2,29,percent,May 2026,\"respondents in geography, up to 3 choices\",reported\nChina,choice,Dining out,0,43,percent,May 2026,\"respondents in geography, up to 3 choices\",reported\nChina,choice,Personal shopping,1,42,percent,May 2026,\"respondents in geography, up to 3 choices\",reported\nChina,choice,Travel,2,36,percent,May 2026,\"respondents in geography, up to 3 choices\",reported\nJapan,choice,Travel,0,39,percent,May 2026,\"respondents in geography, up to 3 choices\",reported\nJapan,choice,Dining out,1,36,percent,May 2026,\"respondents in geography, up to 3 choices\",reported\nJapan,choice,Personal shopping,2,36,percent,May 2026,\"respondents in geography, up to 3 choices\",reported\nIndonesia,choice,Travel,0,49,percent,May 2026,\"respondents in geography, up to 3 choices\",reported\nIndonesia,choice,Dining out,1,45,percent,May 2026,\"respondents in geography, up to 3 choices\",reported\nIndonesia,choice,Personal shopping,2,44,percent,May 2026,\"respondents in geography, up to 3 choices\",reported\nEurope average,choice,Travel,0,48,percent,May 2026,\"respondents in geography, up to 3 choices\",reported\nEurope average,choice,Dining out,1,25,percent,May 2026,\"respondents in geography, up to 3 choices\",reported\nEurope average,choice,Personal shopping,2,25,percent,May 2026,\"respondents in geography, up to 3 choices\",reported\nUK,choice,Travel,0,48,percent,May 2026,\"respondents in geography, up to 3 choices\",reported\nUK,choice,Dining out,1,31,percent,May 2026,\"respondents in geography, up to 3 choices\",reported\nUK,choice,Personal shopping,2,29,percent,May 2026,\"respondents in geography, up to 3 choices\",reported\nFrance,choice,Travel,0,43,percent,May 2026,\"respondents in geography, up to 3 choices\",reported\nFrance,choice,Dining out,1,26,percent,May 2026,\"respondents in geography, up to 3 choices\",reported\nFrance,choice,Personal shopping,2,22,percent,May 2026,\"respondents in geography, up to 3 choices\",reported\nGermany,choice,Travel,0,46,percent,May 2026,\"respondents in geography, up to 3 choices\",reported\nGermany,choice,Dining out,1,28,percent,May 2026,\"respondents in geography, up to 3 choices\",reported\nGermany,choice,Personal shopping,2,23,percent,May 2026,\"respondents in geography, up to 3 choices\",reported\nItaly,choice,Travel,0,56,percent,May 2026,\"respondents in geography, up to 3 choices\",reported\nItaly,choice,Dining out,1,28,percent,May 2026,\"respondents in geography, up to 3 choices\",reported\nItaly,choice,Personal shopping,2,26,percent,May 2026,\"respondents in geography, up to 3 choices\",reported\nSpain,choice,Travel,0,53,percent,May 2026,\"respondents in geography, up to 3 choices\",reported\nSpain,choice,Dining out,1,24,percent,May 2026,\"respondents in geography, up to 3 choices\",reported\nSpain,choice,Personal shopping,2,21,percent,May 2026,\"respondents in geography, up to 3 choices\",reported\nPoland,choice,Travel,0,43,percent,May 2026,\"respondents in geography, up to 3 choices\",reported\nPoland,choice,Personal shopping,1,29,percent,May 2026,\"respondents in geography, up to 3 choices\",reported\nPoland,choice,Gifts for others,2,20,percent,May 2026,\"respondents in geography, up to 3 choices\",reported\n",
+      "config": {
+        "THEME": {
+          "source": {
+            "background": "#ffffff",
+            "text": "#191919",
+            "line": "#c4c4c4",
+            "muted": "#777777",
+            "accent": "#0079b9",
+            "colors": [
+              "#cc0000",
+              "#d9d5fa",
+              "#9e90eb",
+              "#5845ce"
+            ]
+          },
+          "neutral": {
+            "background": "#ffffff",
+            "text": "#191919",
+            "line": "#c4c4c4",
+            "muted": "#777777",
+            "accent": "#345e6c",
+            "colors": [
+              "#83aeb8",
+              "#b9c4c8",
+              "#7e8c9c",
+              "#465d70"
+            ],
+            "cards": [
+              "#d7e7e9",
+              "#e6ebed"
+            ]
+          }
+        },
+        "CONTEXT": {
+          "kind": "rank_grid",
+          "figsize": [
+            12,
+            10.2
+          ],
+          "title_size": 18,
+          "title": "How consumers would spend a discretionary bonus",
+          "subtitle": "Top three choices by geography, % selecting",
+          "columns": 4,
+          "series": [
+            "Travel",
+            "Dining out",
+            "Personal shopping",
+            "Gifts for others"
+          ],
+          "grid": {
+            "left": 0.04,
+            "right": 0.96,
+            "top": 0.83,
+            "bottom": 0.1,
+            "wspace": 0.18,
+            "hspace": 0.36
+          },
+          "footnote": "Source: Bain Consumer Pulse Survey, May 2026. Up to three enjoyable purchases; US n=1,496; Mexico n=1,434; APAC n=4,528; Europe n=8,965."
+        }
+      }
+    }
+  },
+  "validation_status": "verified",
+  "fidelity_score": 4.57
+}
