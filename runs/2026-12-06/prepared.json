@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-06",
+  "timezone": "Asia/Seoul",
+  "started_at": "2026-12-06T03:15:26+09:00",
+  "local_verified_at": "2026-12-06T03:21:30+09:00",
+  "prepared_at": "2026-12-06T03:25:04+09:00",
+  "prepared_complete": true,
+  "delivery_ready": true,
+  "delivered": false,
+  "completed": 3,
+  "target": 3,
+  "counts": {
+    "bronze": 113,
+    "silver": 0,
+    "gold": 0
+  },
+  "verified_total": 46,
+  "verified_new": 3,
+  "bronze_commit": "25d50f03737ad6d7dca16104dfcf9c8c2fe079a7",
+  "ci": {
+    "run_id": 47553415962,
+    "status": "completed",
+    "conclusion": "success",
+    "url": "https://github.com/UnemployedUncle/McKinseyGraphTemplates/actions/runs/47553415962"
+  },
+  "package": {
+    "filename": "Consulting_Graph_Template_2026-12-06_PREPARED.zip",
+    "sha256": "b5b25ba77fa36b21759bbad03dc1b8d5d6ba1d0cf9f17a53d1b9dae8ff4204a8",
+    "bytes": 1089047,
+    "file_count": 36,
+    "library_saved": true
+  },
+  "bundles": [
+    {
+      "path": "bronze/2026-12-06/bain_windfall_consumer_choices_snap",
+      "payload_sha256": "1b859800204a790932edd5cc1952b52b6ef03a39f7bdeb53e089a94f3e8acb07"
+    },
+    {
+      "path": "bronze/2026-12-06/bcg_banking_revenue_in_play_ex2",
+      "payload_sha256": "c67b24ff11512ecc725d41158254fba5969e140d4972be2f2a0f8a2357dd49e5"
+    },
+    {
+      "path": "bronze/2026-12-06/mckinsey_fashion_wealth_cohort_p20",
+      "payload_sha256": "8311bde7fbe279e3708c5e9521dc49bea5498532c9f0985d9c13a70cca0987f2"
+    }
+  ],
+  "image_sha256": {
+    "artifacts/bain_windfall_consumer_choices_snap/neutral.png": "ba659370560a189fdae274d9f03af232e86898cfce556944d1e0ecfd34c96732",
+    "artifacts/bain_windfall_consumer_choices_snap/source.png": "8e87b74e09d7934561e5aa512dc19bcc5ab6558326fb48268b51efa0faee7fbc",
+    "artifacts/bcg_banking_revenue_in_play_ex2/neutral.png": "9514b6956a39a6425ce6c95358af84c002c9fb98a10fa3456ec753716a030836",
+    "artifacts/bcg_banking_revenue_in_play_ex2/source.png": "266c25eb8d2dca0a7afeddbcb9b655833b718ea22c825bee09a8fdbe42fbbc8e",
+    "artifacts/mckinsey_fashion_wealth_cohort_p20/neutral.png": "ae87c8320f91b396ff129e25701cd7cd276abdd6583049af77a97e80938df510",
+    "artifacts/mckinsey_fashion_wealth_cohort_p20/source.png": "90693209a548cfb60fafdabde8d16d028477620a21110bc36a96ea5b2a7edc43"
+  },
+  "checks": {
+    "local_unit_tests": "5/5",
+    "package_replay_tests": "5/5",
+    "png": "6/6 200dpi",
+    "file_sha256": "21/21",
+    "payload_sha256": "3/3",
+    "remote_blob_sha": "24/24",
+    "index_jsonl_match": true,
+    "full_local_repo_validation": false,
+    "full_ci_confirmed": true
+  },
+  "limitations": [
+    "DNS prevented full local repository clone; eight relevant repository medallion functions matched by length and FNV-1a, executed to generate manifests and new rows, merged with preserved 110 remote rows",
+    "BCG source image overrides inconsistent alternative text; 2030 scenario not lost revenue",
+    "McKinsey p.20 right panel only; bubble area scale and minimum dot approximated; reported rounded values may not reproduce published CAGR",
+    "Bain only displayed top three choices per panel; multiple response, no normalization",
+    "Original typography and layout approximated; no human approval"
+  ],
+  "report_path": "runs/2026-12-06/RUN_REPORT.md"
+}
