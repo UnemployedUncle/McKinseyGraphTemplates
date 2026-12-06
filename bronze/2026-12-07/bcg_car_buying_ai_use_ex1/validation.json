@@ -1,0 +1,50 @@
+{
+  "status": "verified",
+  "fidelity_score": 4.57,
+  "criteria": {
+    "type": 5,
+    "data_order": 5,
+    "axis": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 4,
+    "title_legend": 4,
+    "ratio_spacing": 4
+  },
+  "score_basis": {
+    "type": "horizontal ranked bars",
+    "data_order": "eight direct values and residual last",
+    "axis": "zero baseline, 0–50 scale",
+    "color_emphasis": "green, orange highlight, gray residual",
+    "labels_annotations": "one decimal direct labels; text paraphrased",
+    "title_legend": "title and legend paraphrased",
+    "ratio_spacing": "typography and spacing approximated"
+  },
+  "original_inspected": true,
+  "original_figure": "Exhibit 1",
+  "render_passed": true,
+  "data_checks_passed": true,
+  "reuse_test_passed": true,
+  "human_review": "pending",
+  "render_iterations": 1,
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200",
+    "python test_today.py"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3"
+  },
+  "checks": [
+    "both generated PNGs directly visually inspected via contact sheet",
+    "isolated unit tests 5/5",
+    "all source values retain provenance; no synthetic observations",
+    "chart-specific semantic checks; theme reuse and input change; duplicate/revision/tamper"
+  ],
+  "remaining_differences": "원본 공개값 8개 및 순서 보존. 범주명·제목·글꼴·주석은 간결하게 재작성, 색과 여백 근사.",
+  "output_sha256": {
+    "source": "e8bfb3f6e400760d2aaf2259be786047f11c62199eb87e543b7fc93171d221dc",
+    "neutral": "03e3d1358532d6df277b2a9f8dfb974b9b0a51d2b638c9da34d86165ec05e2c3"
+  }
+}

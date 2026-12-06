@@ -1,0 +1,73 @@
+{
+  "THEME": {
+    "source": {
+      "background": "#ffffff",
+      "text": "#242424",
+      "muted": "#595959",
+      "grid": "#dadada",
+      "band": "#f1eeeb",
+      "series": {
+        "operating": "#ec8b83",
+        "construction": "#a91624",
+        "planned": "#c6c5c3"
+      },
+      "line": "#171717"
+    },
+    "neutral": {
+      "background": "#ffffff",
+      "text": "#242424",
+      "muted": "#595959",
+      "grid": "#dadada",
+      "primary": "#3c8277",
+      "highlight": "#c77b46",
+      "residual": "#bfc5c8",
+      "classes": {
+        "below": "#e7eeeb",
+        "mid": "#9dc8ba",
+        "high": "#287564"
+      },
+      "band": "#e9eeed",
+      "series": {
+        "operating": "#7eaba0",
+        "construction": "#326e64",
+        "planned": "#d3d9d7"
+      },
+      "line": "#243b48"
+    }
+  },
+  "CONTEXT": {
+    "kind": "capacity",
+    "figsize": [
+      11,
+      6.5
+    ],
+    "margins": {
+      "left": 0.09,
+      "right": 0.97,
+      "top": 0.82,
+      "bottom": 0.24
+    },
+    "title": "LNG capacity is projected to outpace demand",
+    "subtitle": "Annual capacity by project status and demand, 2025–2035",
+    "footer": "Source: Bain, Figure 1; GIIGNL, Bain Intersect, Bain analysis. All plotted values are digitized estimates.",
+    "band": [
+      2030,
+      2034
+    ],
+    "band_label": "Next glut: <75% committed utilization (source scenario)",
+    "stack": [
+      "operating",
+      "construction",
+      "planned"
+    ],
+    "labels": {
+      "operating": "Operating capacity (incl. offline)",
+      "construction": "Under construction",
+      "planned": "Planned, not sanctioned",
+      "demand": "Demand"
+    },
+    "ymax": 1200,
+    "tick_step": 200,
+    "ylabel": "Million tonnes per year"
+  }
+}

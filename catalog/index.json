@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "counts": {
-    "bronze": 113,
+    "bronze": 116,
     "silver": 0,
     "gold": 0
   },
@@ -1584,6 +1584,48 @@
       "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
       "figure_ref": "PDF printed page 20 (zero-based page 19), right wealth-cohort bubble panel",
       "key_message": "상위 1%는 절대 자산이 압도적이지만 하위 50%의 공개 CAGR은 13%로 더 높다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261207_bain_lng_capacity_demand_fig1",
+      "tier": "bronze",
+      "path": "bronze/2026-12-07/bain_lng_capacity_demand_fig1",
+      "contract": "render-v1",
+      "payload_sha256": "e075b9fa00cb7149ce265564014a9e5689fa9611e8a00d2419b857f103695220",
+      "human_review": "pending",
+      "source_url": "https://www.bain.com/insights/lng-glut-how-to-win-when-trading-gets-crowded/",
+      "figure_ref": "Figure 1 (Flourish 30749363)",
+      "key_message": "Bain은 2030~2034년 확정 설비의 가동률이 75% 미만인 공급 과잉 시나리오를 제시한다. 차트 판독값에서도 수요보다 건설 완료 기준 공급능력이 크다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261207_bcg_car_buying_ai_use_ex1",
+      "tier": "bronze",
+      "path": "bronze/2026-12-07/bcg_car_buying_ai_use_ex1",
+      "contract": "render-v1",
+      "payload_sha256": "c57a69544a99ae6bd7286f1795cfc2ef1bee70078ab1b7d573dcdaaa0c448dac",
+      "human_review": "pending",
+      "source_url": "https://www.bcg.com/publications/2026/ai-car-buying-buyer-frustration",
+      "figure_ref": "Exhibit 1",
+      "key_message": "AI 이용 구매자의 모델·기능 비교는 44.1%, 금융·대출 질문은 3.3%로 명시된 사용 목적 중 가장 낮다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261207_mckinsey_fashion_store_openings_p21",
+      "tier": "bronze",
+      "path": "bronze/2026-12-07/mckinsey_fashion_store_openings_p21",
+      "contract": "render-v1",
+      "payload_sha256": "da3a18a4866075cbf147b5abcbbc697d627733db78cc9b227ff0d7eb25cb8497",
+      "human_review": "pending",
+      "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+      "figure_ref": "PDF printed page 21 (zero-based page 20), left US city store-opening panel",
+      "key_message": "Dallas와 Houston은 인구 성장 배수가 모두 2.3이지만 럭셔리 점포 출점 강도는 Dallas가 평균 1.5배 초과, Houston은 평균 미만이다.",
       "historical_agent_status": "verified",
       "historical_agent_score": 4.57,
       "training_eligible": false

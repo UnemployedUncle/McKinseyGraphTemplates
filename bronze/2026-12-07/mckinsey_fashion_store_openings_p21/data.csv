@@ -1,0 +1,11 @@
+order,city,luxury_class,midmarket_class,value_class,population_growth_multiple,income_per_capita_kusd,income_growth_percent,class_provenance,numeric_provenance,exact_opening_rate_provenance,period,denominator
+1,New York City,below,below,below,0.7,77.4,3.1,reported,reported,missing,2023–2026; openings Jan 2023–Oct 2026,openings per million residents vs top-ten CBSA mean; population CAGR vs US CAGR; income per capita
+2,Los Angeles,below,below,below,-0.4,72.4,7.3,reported,reported,missing,2023–2026; openings Jan 2023–Oct 2026,openings per million residents vs top-ten CBSA mean; population CAGR vs US CAGR; income per capita
+3,Chicago,below,below,below,0.4,65.8,2.9,reported,reported,missing,2023–2026; openings Jan 2023–Oct 2026,openings per million residents vs top-ten CBSA mean; population CAGR vs US CAGR; income per capita
+4,Dallas,high,below,below,2.3,63.1,0.8,reported,reported,missing,2023–2026; openings Jan 2023–Oct 2026,openings per million residents vs top-ten CBSA mean; population CAGR vs US CAGR; income per capita
+5,Houston,below,below,below,2.3,62.5,0.4,reported,reported,missing,2023–2026; openings Jan 2023–Oct 2026,openings per million residents vs top-ten CBSA mean; population CAGR vs US CAGR; income per capita
+6,Atlanta,mid,below,below,1.5,57.6,2.1,reported,reported,missing,2023–2026; openings Jan 2023–Oct 2026,openings per million residents vs top-ten CBSA mean; population CAGR vs US CAGR; income per capita
+7,Washington DC,below,high,mid,1.0,75.0,0.5,reported,reported,missing,2023–2026; openings Jan 2023–Oct 2026,openings per million residents vs top-ten CBSA mean; population CAGR vs US CAGR; income per capita
+8,Miami / West Palm Beach,high,below,high,0.2,75.0,5.7,reported,reported,missing,2023–2026; openings Jan 2023–Oct 2026,openings per million residents vs top-ten CBSA mean; population CAGR vs US CAGR; income per capita
+9,Philadelphia,below,high,mid,0.4,66.3,3.2,reported,reported,missing,2023–2026; openings Jan 2023–Oct 2026,openings per million residents vs top-ten CBSA mean; population CAGR vs US CAGR; income per capita
+10,Phoenix,mid,high,below,1.6,57.1,2.5,reported,reported,missing,2023–2026; openings Jan 2023–Oct 2026,openings per million residents vs top-ten CBSA mean; population CAGR vs US CAGR; income per capita

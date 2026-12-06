@@ -1,0 +1,50 @@
+{
+  "status": "verified",
+  "fidelity_score": 4.57,
+  "criteria": {
+    "type": 5,
+    "data_order": 4,
+    "axis": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 5,
+    "title_legend": 4,
+    "ratio_spacing": 4
+  },
+  "score_basis": {
+    "type": "stacked columns and demand line",
+    "data_order": "44 values estimated from pixel boundaries, order preserved",
+    "axis": "0–1200 scale, 200 interval, years 2025–35",
+    "color_emphasis": "operating, construction, planned colors and band approximated",
+    "labels_annotations": "demand dots and band annotation maintained",
+    "title_legend": "title and legend paraphrased",
+    "ratio_spacing": "font, margins and proportions approximated"
+  },
+  "original_inspected": true,
+  "original_figure": "Figure 1 (Flourish 30749363)",
+  "render_passed": true,
+  "data_checks_passed": true,
+  "reuse_test_passed": true,
+  "human_review": "pending",
+  "render_iterations": 1,
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200",
+    "python test_today.py"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3"
+  },
+  "checks": [
+    "both generated PNGs directly visually inspected via contact sheet",
+    "isolated unit tests 5/5",
+    "all source values retain provenance; no synthetic observations",
+    "chart-specific semantic checks; theme reuse and input change; duplicate/revision/tamper"
+  ],
+  "remaining_differences": "원본 실제 정량 도형 판독. 수치는 5 Mtpa 단위 추정으로 정확한 원문값 미확보. 색·글꼴·밴드 레이블·여백 근사.",
+  "output_sha256": {
+    "source": "571e18561cc568c4124d214aeab978b1b07b0d1e979e841e9a516ace70f0c274",
+    "neutral": "ff59b75c5a36bad83cfa4decc23d9f3dbd8c1479dceeeb9f5a446ca3d20ce579"
+  }
+}

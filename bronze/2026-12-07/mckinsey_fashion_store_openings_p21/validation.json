@@ -1,0 +1,50 @@
+{
+  "status": "verified",
+  "fidelity_score": 4.57,
+  "criteria": {
+    "type": 5,
+    "data_order": 5,
+    "axis": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 4,
+    "title_legend": 4,
+    "ratio_spacing": 4
+  },
+  "score_basis": {
+    "type": "categorical heatmap with numeric columns",
+    "data_order": "30 displayed numbers and 30 categorical cells transcribed in order",
+    "axis": "no quantitative color axis invented",
+    "color_emphasis": "three relative intensity colors approximated",
+    "labels_annotations": "headers paraphrased; row separators preserved",
+    "title_legend": "title and legend paraphrased",
+    "ratio_spacing": "panel-only margins and font approximated"
+  },
+  "original_inspected": true,
+  "original_figure": "PDF printed page 21 (zero-based page 20), left US city store-opening panel",
+  "render_passed": true,
+  "data_checks_passed": true,
+  "reuse_test_passed": true,
+  "human_review": "pending",
+  "render_iterations": 1,
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200",
+    "python test_today.py"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3"
+  },
+  "checks": [
+    "both generated PNGs directly visually inspected via contact sheet",
+    "isolated unit tests 5/5",
+    "all source values retain provenance; no synthetic observations",
+    "chart-specific semantic checks; theme reuse and input change; duplicate/revision/tamper"
+  ],
+  "remaining_differences": "원본 좌측 정량 패널만 재현. 색·글꼴·제목·여백 및 열 너비 근사. 수치 30개와 출점 분류 30개를 보존.",
+  "output_sha256": {
+    "source": "fa5692ea6ac85437603fa2ef94b17cd30aa517cc89991017b8e9bfc7a4d9d6d6",
+    "neutral": "2dce72eb9ef017884b9bb975d91f64a612ed7ea1762efdb5749bf8bb49ab59b1"
+  }
+}

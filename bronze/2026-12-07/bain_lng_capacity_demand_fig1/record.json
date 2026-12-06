@@ -1,0 +1,61 @@
+{
+  "source_url": "https://www.bain.com/insights/lng-glut-how-to-win-when-trading-gets-crowded/",
+  "source_title": "LNG Glut: How to Win When Trading Gets Crowded",
+  "published_date": "2026-11-18",
+  "collected_date": "2026-12-07",
+  "figure_ref": "Figure 1 (Flourish 30749363)",
+  "chart_key": "Figure 1 (Flourish 30749363)",
+  "business_context": "Bain은 LNG 공급 프로젝트와 수요 성장 경로를 비교했다. 건설 중인 설비까지 포함한 공급능력이 수요보다 빠르게 증가할 시나리오를 제시했다. 2030~2034년 과잉 공급 시기에는 거래 경쟁이 더 강해질 수 있다.",
+  "key_message": "Bain은 2030~2034년 확정 설비의 가동률이 75% 미만인 공급 과잉 시나리오를 제시한다. 차트 판독값에서도 수요보다 건설 완료 기준 공급능력이 크다.",
+  "chart_type": "capacity",
+  "encoding": "Stacked columns (operating/construction/planned) plus black demand line with dots, common zero baseline, shaded forecast interval.",
+  "data_spec": {
+    "fields": [
+      "year",
+      "series",
+      "value",
+      "unit",
+      "provenance",
+      "pixel_top",
+      "pixel_bottom",
+      "error_mtpa",
+      "status",
+      "period",
+      "denominator"
+    ],
+    "source": "GIIGNL, Bain Intersect, Bain analysis; original Flourish 30749363 desktop thumbnail. All 44 values digitized, no exact labels."
+  },
+  "data_recipe": [
+    "연도별 운영 설비, 건설 중, 계획 미확정 용량을 상호 배타적으로 정의한다.",
+    "수요 전망을 같은 단위로 맞춘다.",
+    "각 구성 설비를 누적하고 동일 척도로 수요선을 그린다.",
+    "공급 과잉 기준은 확정 용량 대비 수요로 계산하고 추정 오차와 가정을 표시한다."
+  ],
+  "message_conditions": [
+    "Comparable measurement definitions, periods and denominators",
+    "1000×558 이미지에서 y=524가 영점, 200단위 약 66픽셀. 5 Mtpa 단위 반올림, 단일 경계 ±10 Mtpa, 두 경계 차 ±15 Mtpa의 보수적 판독 오차. 0은 시각적 부재. 구간 경계에서는 오차가 75%를 가로지를 수 있다. 원문 밴드를 유지했고 자체 임계값 산정은 아님. 실제 미래 공급/가동률과 모델 상세는 미확정."
+  ],
+  "design_moves": "Stacked columns (operating/construction/planned) plus black demand line with dots, common zero baseline, shaded forecast interval.",
+  "diff_notes": "원본 실제 정량 도형 판독. 수치는 5 Mtpa 단위 추정으로 정확한 원문값 미확보. 색·글꼴·밴드 레이블·여백 근사.",
+  "split_group": "https://www.bain.com/insights/lng-glut-how-to-win-when-trading-gets-crowded/",
+  "training_eligible": false,
+  "training_pair": {
+    "instruction": "Trading 제품군별 공급·수요 시나리오와 공급 과잉 구간 판단. 동일 차트 구조로 작성하라.",
+    "response": {
+      "code_file": "chart.py",
+      "data_file": "data.csv",
+      "config_file": "config.json",
+      "command": "python chart.py --theme source --output source.png --dpi 200",
+      "python": "from chart import render\nimport pandas as pd, json\nc = json.load(open(\"config.json\"))\nrender(pd.read_csv(\"data.csv\"),c[\"THEME\"][\"source\"],c[\"CONTEXT\"]).savefig(\"source.png\",dpi=200)",
+      "data_csv": "year,series,value,unit,provenance,pixel_top,pixel_bottom,error_mtpa,status,period,denominator\n2025,operating,510,Mtpa,digitized_estimate,355,524,10,2025 model baseline,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2025,construction,0,Mtpa,digitized_estimate,355,355,15,2025 model baseline,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2025,planned,0,Mtpa,digitized_estimate,355,355,15,2025 model baseline,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2025,demand,425,Mtpa,digitized_estimate,384,524,10,2025 model baseline,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2026,operating,490,Mtpa,digitized_estimate,362,524,10,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2026,construction,0,Mtpa,digitized_estimate,362,362,15,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2026,planned,0,Mtpa,digitized_estimate,362,362,15,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2026,demand,445,Mtpa,digitized_estimate,377,524,10,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2027,operating,530,Mtpa,digitized_estimate,349,524,10,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2027,construction,20,Mtpa,digitized_estimate,343,349,15,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2027,planned,0,Mtpa,digitized_estimate,343,343,15,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2027,demand,470,Mtpa,digitized_estimate,369,524,10,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2028,operating,555,Mtpa,digitized_estimate,341,524,10,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2028,construction,85,Mtpa,digitized_estimate,313,341,15,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2028,planned,0,Mtpa,digitized_estimate,313,313,15,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2028,demand,500,Mtpa,digitized_estimate,359,524,10,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2029,operating,560,Mtpa,digitized_estimate,340,524,10,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2029,construction,130,Mtpa,digitized_estimate,297,340,15,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2029,planned,0,Mtpa,digitized_estimate,297,297,15,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2029,demand,530,Mtpa,digitized_estimate,349,524,10,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2030,operating,565,Mtpa,digitized_estimate,337,524,10,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2030,construction,170,Mtpa,digitized_estimate,281,337,15,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2030,planned,35,Mtpa,digitized_estimate,270,281,15,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2030,demand,545,Mtpa,digitized_estimate,344,524,10,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2031,operating,560,Mtpa,digitized_estimate,339,524,10,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2031,construction,225,Mtpa,digitized_estimate,265,339,15,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2031,planned,85,Mtpa,digitized_estimate,237,265,15,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2031,demand,565,Mtpa,digitized_estimate,337,524,10,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2032,operating,560,Mtpa,digitized_estimate,339,524,10,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2032,construction,230,Mtpa,digitized_estimate,263,339,15,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2032,planned,195,Mtpa,digitized_estimate,198,263,15,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2032,demand,580,Mtpa,digitized_estimate,333,524,10,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2033,operating,560,Mtpa,digitized_estimate,340,524,10,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2033,construction,240,Mtpa,digitized_estimate,260,340,15,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2033,planned,275,Mtpa,digitized_estimate,170,260,15,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2033,demand,590,Mtpa,digitized_estimate,329,524,10,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2034,operating,560,Mtpa,digitized_estimate,340,524,10,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2034,construction,250,Mtpa,digitized_estimate,257,340,15,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2034,planned,300,Mtpa,digitized_estimate,158,257,15,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2034,demand,605,Mtpa,digitized_estimate,325,524,10,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2035,operating,550,Mtpa,digitized_estimate,343,524,10,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2035,construction,250,Mtpa,digitized_estimate,260,343,15,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2035,planned,310,Mtpa,digitized_estimate,158,260,15,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n2035,demand,610,Mtpa,digitized_estimate,322,524,10,forecast / estimate,2025–2035,\"annual LNG capacity or demand, million tonnes per year\"\n"
+    }
+  },
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "agent_validation": {
+    "render_passed": true,
+    "data_checks_passed": true,
+    "original_comparison": "visual comparison; not pixel exact",
+    "human_review": "pending"
+  }
+}

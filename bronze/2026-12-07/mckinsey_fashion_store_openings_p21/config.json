@@ -1,0 +1,82 @@
+{
+  "THEME": {
+    "source": {
+      "background": "#ffffff",
+      "text": "#242424",
+      "muted": "#595959",
+      "grid": "#dadada",
+      "classes": {
+        "below": "#dbeefb",
+        "mid": "#7bc8f7",
+        "high": "#006eae"
+      }
+    },
+    "neutral": {
+      "background": "#ffffff",
+      "text": "#242424",
+      "muted": "#595959",
+      "grid": "#dadada",
+      "primary": "#3c8277",
+      "highlight": "#c77b46",
+      "residual": "#bfc5c8",
+      "classes": {
+        "below": "#e7eeeb",
+        "mid": "#9dc8ba",
+        "high": "#287564"
+      },
+      "band": "#e9eeed",
+      "series": {
+        "operating": "#7eaba0",
+        "construction": "#326e64",
+        "planned": "#d3d9d7"
+      },
+      "line": "#243b48"
+    }
+  },
+  "CONTEXT": {
+    "kind": "heatmap",
+    "figsize": [
+      12,
+      8
+    ],
+    "margins": {
+      "left": 0.04,
+      "right": 0.98,
+      "bottom": 0.16,
+      "top": 0.84
+    },
+    "title": "US store openings differ across cities and segments",
+    "subtitle": "Top 10 CBSAs by population; store-opening intensity relative to average",
+    "footer": "Source: McKinsey, The State of Fashion 2027, p.21. Directional reported openings, Jan 2023–Oct 2026.",
+    "class_fields": [
+      "luxury_class",
+      "midmarket_class",
+      "value_class"
+    ],
+    "class_labels": [
+      "Luxury",
+      "Midmarket",
+      "Value"
+    ],
+    "metric_fields": [
+      "population_growth_multiple",
+      "income_per_capita_kusd",
+      "income_growth_percent"
+    ],
+    "metric_labels": [
+      "Population\ngrowth vs US (×)",
+      "Income per\ncapita ($K)",
+      "Income\ngrowth (%)"
+    ],
+    "metric_formats": [
+      ".1f",
+      ".1f",
+      ".1f"
+    ],
+    "class_legend": {
+      "below": "Below average",
+      "mid": "1–1.5× average",
+      "high": ">1.5× average"
+    }
+  }
+}

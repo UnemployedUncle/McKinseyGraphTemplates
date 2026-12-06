@@ -1,0 +1,54 @@
+{
+  "THEME": {
+    "source": {
+      "background": "#ffffff",
+      "text": "#242424",
+      "muted": "#595959",
+      "grid": "#dadada",
+      "primary": "#20b75c",
+      "highlight": "#d06b20",
+      "residual": "#d1cec6"
+    },
+    "neutral": {
+      "background": "#ffffff",
+      "text": "#242424",
+      "muted": "#595959",
+      "grid": "#dadada",
+      "primary": "#3c8277",
+      "highlight": "#c77b46",
+      "residual": "#bfc5c8",
+      "classes": {
+        "below": "#e7eeeb",
+        "mid": "#9dc8ba",
+        "high": "#287564"
+      },
+      "band": "#e9eeed",
+      "series": {
+        "operating": "#7eaba0",
+        "construction": "#326e64",
+        "planned": "#d3d9d7"
+      },
+      "line": "#243b48"
+    }
+  },
+  "CONTEXT": {
+    "kind": "bar",
+    "figsize": [
+      11,
+      6.5
+    ],
+    "margins": {
+      "left": 0.36,
+      "right": 0.95,
+      "top": 0.82,
+      "bottom": 0.23
+    },
+    "title": "AI use in car buying is concentrated in research",
+    "subtitle": "Share of buyers using AI for each reported activity (%)",
+    "footer": "Source: BCG, Exhibit 1; AI-using buyers n=952; open-text coding, multiple mentions possible.",
+    "xmax": 50,
+    "tick_step": 10,
+    "xlabel": "Share of AI-using buyers (%)",
+    "highlight_label": "Financing is the least-mentioned named use case"
+  }
+}

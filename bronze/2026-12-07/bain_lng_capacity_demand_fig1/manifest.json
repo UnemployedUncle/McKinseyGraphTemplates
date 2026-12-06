@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261207_bain_lng_capacity_demand_fig1",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-06T18:25:06.771336+00:00",
+  "source_url": "https://www.bain.com/insights/lng-glut-how-to-win-when-trading-gets-crowded/",
+  "figure_ref": "Figure 1 (Flourish 30749363)",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "validation.json": "0c9ede063cbd62bd5bc2395cc4e6f34c12cbff26bdbc5dab8aa5531c1a628c7f",
+    "card.md": "e6631f49b19077fa252fa0c59eeff9a02b5bdb67e0349e80e5b173e0291e84fd",
+    "requirements.txt": "2885a5c04e67a1d857c29932f47574d4d127d5f093a51dab1f3c2cccf7e7fde4",
+    "record.json": "255fb7ee7e23e56d0dc7ab98dd01eb01b0f5bc47d6a4a92da4bb907852243938",
+    "data.csv": "d88782984d8658fee5855ea1627f6d3c877dc89353e96918527cf29677c749b7",
+    "chart.py": "38a96bcb2064864d6bb27a35762e33111444dd1e97a7c51ba72eb82140958634",
+    "config.json": "fb84306a37af4a3caa26cb576e268c30f3da6af115ebe1440238175afed745db"
+  },
+  "payload_sha256": "e075b9fa00cb7149ce265564014a9e5689fa9611e8a00d2419b857f103695220"
+}

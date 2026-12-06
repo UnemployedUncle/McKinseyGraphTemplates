@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261207_mckinsey_fashion_store_openings_p21",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-06T18:25:06.791920+00:00",
+  "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+  "figure_ref": "PDF printed page 21 (zero-based page 20), left US city store-opening panel",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "validation.json": "ed61471d8e35aba30717b64e639dc9ea1e2d90ab3a2c2cc7d0b2271fb3349933",
+    "card.md": "f39f3dc0a2f229e8f22e44ea3d5925ad92b0a58d4edb77cb8bca47ebc3c2f2ce",
+    "requirements.txt": "2885a5c04e67a1d857c29932f47574d4d127d5f093a51dab1f3c2cccf7e7fde4",
+    "record.json": "928acc718f1bb763670be958f48fcde3f94e3a1444512a62be86fb026dfeb327",
+    "data.csv": "456b74549a5cafd5e544adb60d182994e70c1e544574d18677d63e27107a96c4",
+    "chart.py": "38a96bcb2064864d6bb27a35762e33111444dd1e97a7c51ba72eb82140958634",
+    "config.json": "bdf1b2d80479570498b82d315bd5b42e879682bced35d91165ca38501487a229"
+  },
+  "payload_sha256": "da3a18a4866075cbf147b5abcbbc697d627733db78cc9b227ff0d7eb25cb8497"
+}
