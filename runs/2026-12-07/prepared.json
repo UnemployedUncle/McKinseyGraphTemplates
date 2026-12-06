@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-07",
+  "timezone": "Asia/Seoul",
+  "started_at": "2026-12-07T03:18:30+09:00",
+  "local_verified_at": "2026-12-07T03:25:07+09:00",
+  "prepared_at": "2026-12-07T03:28:15.201+09:00",
+  "prepared_complete": true,
+  "delivery_ready": true,
+  "delivered": false,
+  "completed": 3,
+  "target": 3,
+  "counts": {
+    "bronze": 116,
+    "silver": 0,
+    "gold": 0
+  },
+  "verified_total": 49,
+  "verified_new": 3,
+  "bronze_commit": "6063ecc43b8623f601247c8162c3a2e1f4ce66cc",
+  "ci": {
+    "run_id": 47685211493,
+    "status": "in_progress",
+    "conclusion": null,
+    "url": "https://github.com/UnemployedUncle/McKinseyGraphTemplates/actions/runs/47685211493",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/setup-python@v5",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run python -m pip install -r requirements.txt",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run python -m unittest discover -s tests -v",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run python scripts/medallion.py validate",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run python scripts/render_all.py",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "name": "Run actions/upload-artifact@v4",
+        "status": "pending",
+        "conclusion": null
+      },
+      {
+        "name": "Post Run actions/setup-python@v5",
+        "status": "pending",
+        "conclusion": null
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "pending",
+        "conclusion": null
+      }
+    ]
+  },
+  "package": {
+    "filename": "Consulting_Graph_Template_2026-12-07_PREPARED.zip",
+    "sha256": "117d40fffd6ff6f680f438b77f4e147a479b5cb7adfc12498b15f10e17b1b96a",
+    "bytes": 1042179,
+    "file_count": 37,
+    "library_saved": true
+  },
+  "bundles": [
+    {
+      "path": "bronze/2026-12-07/bain_lng_capacity_demand_fig1",
+      "payload_sha256": "e075b9fa00cb7149ce265564014a9e5689fa9611e8a00d2419b857f103695220"
+    },
+    {
+      "path": "bronze/2026-12-07/bcg_car_buying_ai_use_ex1",
+      "payload_sha256": "c57a69544a99ae6bd7286f1795cfc2ef1bee70078ab1b7d573dcdaaa0c448dac"
+    },
+    {
+      "path": "bronze/2026-12-07/mckinsey_fashion_store_openings_p21",
+      "payload_sha256": "da3a18a4866075cbf147b5abcbbc697d627733db78cc9b227ff0d7eb25cb8497"
+    }
+  ],
+  "image_sha256": {
+    "artifacts/bain_lng_capacity_demand_fig1/neutral.png": "ff59b75c5a36bad83cfa4decc23d9f3dbd8c1479dceeeb9f5a446ca3d20ce579",
+    "artifacts/bain_lng_capacity_demand_fig1/source.png": "571e18561cc568c4124d214aeab978b1b07b0d1e979e841e9a516ace70f0c274",
+    "artifacts/bcg_car_buying_ai_use_ex1/neutral.png": "03e3d1358532d6df277b2a9f8dfb974b9b0a51d2b638c9da34d86165ec05e2c3",
+    "artifacts/bcg_car_buying_ai_use_ex1/source.png": "e8bfb3f6e400760d2aaf2259be786047f11c62199eb87e543b7fc93171d221dc",
+    "artifacts/mckinsey_fashion_store_openings_p21/neutral.png": "2dce72eb9ef017884b9bb975d91f64a612ed7ea1762efdb5749bf8bb49ab59b1",
+    "artifacts/mckinsey_fashion_store_openings_p21/source.png": "fa5692ea6ac85437603fa2ef94b17cd30aa517cc89991017b8e9bfc7a4d9d6d6"
+  },
+  "checks": {
+    "local_unit_tests": "5/5",
+    "package_replay_tests": "5/5",
+    "png": "6/6 200dpi",
+    "file_sha256": "21/21",
+    "payload_sha256": "3/3",
+    "remote_blob_sha": "24/24",
+    "index_jsonl_match": true,
+    "full_local_repo_validation": false,
+    "full_ci_confirmed": false
+  },
+  "limitations": [
+    "DNS prevented full local clone; eight relevant repository medallion functions matched by length and FNV-1a and executed for new entries; preserved and merged existing 113 remote rows",
+    "McKinsey p.21 left panel only; exact store-opening rates not disclosed, categories preserved",
+    "BCG multiple coded mentions not normalized; financing lower usage not causal",
+    "Bain 44 digitized estimates with ±10/15 Mtpa bounds, not reported exact values; original scenario band retained; 30-day fallback",
+    "Original typography/layout approximated; human approval pending"
+  ],
+  "report_path": "runs/2026-12-07/RUN_REPORT.md"
+}
