@@ -1,0 +1,13 @@
+order,category,series,value,unit,period,denominator,provenance,pixel_y,error_pp
+0,First month,Spend less,27,percent,2026/2027 survey; time since starting treatment,Respondents in each treatment-duration group; n not disclosed,reported,,
+0,First month,Spend the same,17,percent,2026/2027 survey; time since starting treatment,Respondents in each treatment-duration group; n not disclosed,reported,,
+0,First month,Spend more,56,percent,2026/2027 survey; time since starting treatment,Respondents in each treatment-duration group; n not disclosed,reported,,
+1,2–12 months,Spend less,19,percent,2026/2027 survey; time since starting treatment,Respondents in each treatment-duration group; n not disclosed,reported,,
+1,2–12 months,Spend the same,21,percent,2026/2027 survey; time since starting treatment,Respondents in each treatment-duration group; n not disclosed,reported,,
+1,2–12 months,Spend more,60,percent,2026/2027 survey; time since starting treatment,Respondents in each treatment-duration group; n not disclosed,reported,,
+2,12–18 months,Spend less,17,percent,2026/2027 survey; time since starting treatment,Respondents in each treatment-duration group; n not disclosed,reported,,
+2,12–18 months,Spend the same,26,percent,2026/2027 survey; time since starting treatment,Respondents in each treatment-duration group; n not disclosed,reported,,
+2,12–18 months,Spend more,57,percent,2026/2027 survey; time since starting treatment,Respondents in each treatment-duration group; n not disclosed,reported,,
+3,18+ months,Spend less,21,percent,2026/2027 survey; time since starting treatment,Respondents in each treatment-duration group; n not disclosed,reported,,
+3,18+ months,Spend the same,28,percent,2026/2027 survey; time since starting treatment,Respondents in each treatment-duration group; n not disclosed,reported,,
+3,18+ months,Spend more,51,percent,2026/2027 survey; time since starting treatment,Respondents in each treatment-duration group; n not disclosed,reported,,

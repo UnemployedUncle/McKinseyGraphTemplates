@@ -1,0 +1,25 @@
+order,category,series,value,unit,period,denominator,provenance,pixel_y,error_pp
+0,"Discovery /
+early research",AI-assisted buyers,91,percent,2026 survey; fieldwork month not stated,Experienced stage within each buyer group; exact stage n not disclosed,reported,,
+0,"Discovery /
+early research",Non-AI buyers,87.6,percent,2026 survey; fieldwork month not stated,Experienced stage within each buyer group; exact stage n not disclosed,reported,,
+1,"Comparison /
+configuration",AI-assisted buyers,91.8,percent,2026 survey; fieldwork month not stated,Experienced stage within each buyer group; exact stage n not disclosed,reported,,
+1,"Comparison /
+configuration",Non-AI buyers,89.3,percent,2026 survey; fieldwork month not stated,Experienced stage within each buyer group; exact stage n not disclosed,reported,,
+2,"Pricing /
+negotiation",AI-assisted buyers,82.2,percent,2026 survey; fieldwork month not stated,Experienced stage within each buyer group; exact stage n not disclosed,reported,,
+2,"Pricing /
+negotiation",Non-AI buyers,80.9,percent,2026 survey; fieldwork month not stated,Experienced stage within each buyer group; exact stage n not disclosed,reported,,
+3,"Financing /
+payment",AI-assisted buyers,84.7,percent,2026 survey; fieldwork month not stated,Experienced stage within each buyer group; exact stage n not disclosed,reported,,
+3,"Financing /
+payment",Non-AI buyers,82.5,percent,2026 survey; fieldwork month not stated,Experienced stage within each buyer group; exact stage n not disclosed,reported,,
+4,"Service /
+ownership",AI-assisted buyers,89.6,percent,2026 survey; fieldwork month not stated,Experienced stage within each buyer group; exact stage n not disclosed,reported,,
+4,"Service /
+ownership",Non-AI buyers,86.1,percent,2026 survey; fieldwork month not stated,Experienced stage within each buyer group; exact stage n not disclosed,reported,,
+5,"Loyalty /
+next purchase",AI-assisted buyers,83.2,percent,2026 survey; fieldwork month not stated,Experienced stage within each buyer group; exact stage n not disclosed,reported,,
+5,"Loyalty /
+next purchase",Non-AI buyers,77.6,percent,2026 survey; fieldwork month not stated,Experienced stage within each buyer group; exact stage n not disclosed,reported,,

@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261208_bain_banking_roe_fig1",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-07T18:16:27.351555+00:00",
+  "source_url": "https://www.bain.com/insights/future-of-banking-strategy-for-ai-era/",
+  "figure_ref": "Figure 1 (Flourish 30542253)",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "record.json": "1391eb92b135466e2c727410a266984236e290562669b528fcca28ccb65fa443",
+    "chart.py": "b8ff5c0cb0d77d33ea4ed88b3103bfa009d71d1886a07c472f91d32b8c1e5142",
+    "data.csv": "d34c261e348af8f58cc68a48c0076d183024d8ca31f0803e7da9094fd1f74439",
+    "card.md": "c0fed0ec4f58604de20a903974eebebaa51d0ff36f1590593f9871200ee4e2cd",
+    "config.json": "0eac4f6744c9728bb8a960684f2dc86eb75f95861c5a8349e5227f06470d0ce8",
+    "validation.json": "d6e86eb025ef76fe0aed7f95993382a1aef24eefe996b23434fc423677225ef6",
+    "requirements.txt": "decaf84e71ecdd5e3492b6be604ae24a5af3c59edbdd3bd33f988ec65563fe67"
+  },
+  "payload_sha256": "a0df4849e46318823f4245d1dbeee6843de15862637b86292e5a25499b38c1c2"
+}

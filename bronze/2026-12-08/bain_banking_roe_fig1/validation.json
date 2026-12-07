@@ -1,0 +1,50 @@
+{
+  "status": "verified",
+  "fidelity_score": 4.57,
+  "criteria": {
+    "type": 5,
+    "data_order": 4,
+    "axis": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 5,
+    "title_legend": 4,
+    "ratio_spacing": 4
+  },
+  "score_basis": {
+    "type": "원본의 차트 유형 보존",
+    "data_order": "원본 84개 위치를 수동 근사; 정확값 미확보",
+    "axis": "영점 및 원본 공통 척도 유지",
+    "color_emphasis": "원본 계열색과 강조 근사",
+    "labels_annotations": "연도 눈금, 국면 밴드명 및 마지막 계열명 유지",
+    "title_legend": "제목을 직접 재작성, 계열 의미 유지",
+    "ratio_spacing": "원본 글꼴 및 패널 여백 근사"
+  },
+  "original_inspected": true,
+  "original_figure": "Figure 1 (Flourish 30542253)",
+  "render_passed": true,
+  "data_checks_passed": true,
+  "reuse_test_passed": true,
+  "human_review": "pending",
+  "render_iterations": 2,
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200",
+    "python finalize.py"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3"
+  },
+  "checks": [
+    "both generated themes viewed in contact sheet twice",
+    "3 chart-specific unit tests passed",
+    "input change, duplicate and missing rejection, PNG resolution/dpi",
+    "first pass clipped McKinsey annotation; second pass fixes annotation; BCG legend spacing and Bain label offsets refined"
+  ],
+  "remaining_differences": "84개 값 모두 썸네일 픽셀 수동 판독. 축 y=424 at 0%, y=100 at 20%; 16.2px/pp; x=51+42.35*(year−2005). 보수적으로 모든 점 ±0.8pp. 정확한 원본 값과 인터랙티브 툴팁은 미확보. 국면 경계 2008/2013/2022. 제목·여백·색 근사.",
+  "output_sha256": {
+    "source": "38914ba832142f92ea68b49beb194d1ea47718a3178948307c669daf474dc9e4",
+    "neutral": "b868a39cc7693a88786fe26ce2921accc14ff21e77c4a5b5483b4887878f01fe"
+  }
+}

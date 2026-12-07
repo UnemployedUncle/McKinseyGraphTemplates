@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "counts": {
-    "bronze": 116,
+    "bronze": 119,
     "silver": 0,
     "gold": 0
   },
@@ -1626,6 +1626,48 @@
       "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
       "figure_ref": "PDF printed page 21 (zero-based page 20), left US city store-opening panel",
       "key_message": "Dallas와 Houston은 인구 성장 배수가 모두 2.3이지만 럭셔리 점포 출점 강도는 Dallas가 평균 1.5배 초과, Houston은 평균 미만이다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261208_bain_banking_roe_fig1",
+      "tier": "bronze",
+      "path": "bronze/2026-12-08/bain_banking_roe_fig1",
+      "contract": "render-v1",
+      "payload_sha256": "a0df4849e46318823f4245d1dbeee6843de15862637b86292e5a25499b38c1c2",
+      "human_review": "pending",
+      "source_url": "https://www.bain.com/insights/future-of-banking-strategy-for-ai-era/",
+      "figure_ref": "Figure 1 (Flourish 30542253)",
+      "key_message": "2025년 표시된 4개 ROE 계열은 2006년 고점보다 낮다. 미국권은 2025년 가장 높은 표시 계열이다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261208_bcg_car_buying_satisfaction_ex2",
+      "tier": "bronze",
+      "path": "bronze/2026-12-08/bcg_car_buying_satisfaction_ex2",
+      "contract": "render-v1",
+      "payload_sha256": "cd61d8267d9c029fd0ba67f66c5345ac2551853798650f8f958c62aa3c36acaa",
+      "human_review": "pending",
+      "source_url": "https://www.bcg.com/publications/2026/ai-car-buying-buyer-frustration",
+      "figure_ref": "Exhibit 2",
+      "key_message": "AI 이용 구매자의 단계별 만족도는 모든 표시 단계에서 높으며 격차는 재구매/충성도 단계 +5.6%p, 가격협상 +1.3%p이다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261208_mckinsey_fashion_spend_lifecycle_p39",
+      "tier": "bronze",
+      "path": "bronze/2026-12-08/mckinsey_fashion_spend_lifecycle_p39",
+      "contract": "render-v1",
+      "payload_sha256": "285d918c732be0ef44029f60bedb3e60dcf855e0d71ffb824037847887304f50",
+      "human_review": "pending",
+      "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+      "figure_ref": "PDF printed page 39 (zero-based page 38), stacked fashion spending panel",
+      "key_message": "의류 지출 증가 순응답은 치료기간 2~12개월 집단에서 +41%p로 가장 높고 18개월 이상에서는 +30%p이다.",
       "historical_agent_status": "verified",
       "historical_agent_score": 4.57,
       "training_eligible": false

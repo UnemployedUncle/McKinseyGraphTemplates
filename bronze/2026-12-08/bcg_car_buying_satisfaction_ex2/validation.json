@@ -1,0 +1,50 @@
+{
+  "status": "verified",
+  "fidelity_score": 4.57,
+  "criteria": {
+    "type": 5,
+    "data_order": 5,
+    "axis": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 4,
+    "title_legend": 4,
+    "ratio_spacing": 4
+  },
+  "score_basis": {
+    "type": "원본의 차트 유형 보존",
+    "data_order": "공개 레이블 및 원본 순서 보존",
+    "axis": "영점 및 원본 공통 척도 유지",
+    "color_emphasis": "원본 계열색과 강조 근사",
+    "labels_annotations": "직접 수치와 격차 유지; 일부 주석 생략/근사",
+    "title_legend": "제목을 직접 재작성, 계열 의미 유지",
+    "ratio_spacing": "원본 글꼴 및 패널 여백 근사"
+  },
+  "original_inspected": true,
+  "original_figure": "Exhibit 2",
+  "render_passed": true,
+  "data_checks_passed": true,
+  "reuse_test_passed": true,
+  "human_review": "pending",
+  "render_iterations": 2,
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200",
+    "python finalize.py"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3"
+  },
+  "checks": [
+    "both generated themes viewed in contact sheet twice",
+    "3 chart-specific unit tests passed",
+    "input change, duplicate and missing rejection, PNG resolution/dpi",
+    "first pass clipped McKinsey annotation; second pass fixes annotation; BCG legend spacing and Bain label offsets refined"
+  ],
+  "remaining_differences": "공개 수치 12개 보존, 6개 격차는 계산. 제목·글꼴·간격과 브래킷 근사. 원본은 화살촉 포함, 재현은 선 브래킷.",
+  "output_sha256": {
+    "source": "33f047df835ca1bcd31bc69ec22a27b02f3176eeba28777a603bbac4c29aa512",
+    "neutral": "0041effbed8d89855304da8fc8538aaeb44bce4d21637136833b4ac37cd6f42a"
+  }
+}

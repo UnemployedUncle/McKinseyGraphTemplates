@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261208_bcg_car_buying_satisfaction_ex2",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-07T18:16:27.346457+00:00",
+  "source_url": "https://www.bcg.com/publications/2026/ai-car-buying-buyer-frustration",
+  "figure_ref": "Exhibit 2",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "record.json": "446d28d22bbe82a4eac0be7fd78841cd21e939ad6506c051cc98737531bac447",
+    "chart.py": "b8ff5c0cb0d77d33ea4ed88b3103bfa009d71d1886a07c472f91d32b8c1e5142",
+    "data.csv": "64a97a97f9c77841a7aa30ec51130193251df4c660aff47eea8cfe3487b73da7",
+    "card.md": "1fc4b7fe75d7bd0f04472761a21fc54333275723098d92d5e735d84e93472827",
+    "config.json": "f66938b731b44f696f8d963a78691ac0a114fba55b9c847a8f06ff1e655fe6e4",
+    "validation.json": "ec92f142f7032971291c5f356fc9d4d54d87df1071742aa1caf9cbd725ff8ee3",
+    "requirements.txt": "decaf84e71ecdd5e3492b6be604ae24a5af3c59edbdd3bd33f988ec65563fe67"
+  },
+  "payload_sha256": "cd61d8267d9c029fd0ba67f66c5345ac2551853798650f8f958c62aa3c36acaa"
+}

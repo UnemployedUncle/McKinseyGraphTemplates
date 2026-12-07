@@ -1,0 +1,59 @@
+{
+  "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+  "source_title": "The State of Fashion 2027",
+  "published_date": "2026-11-30",
+  "collected_date": "2026-12-08",
+  "figure_ref": "PDF printed page 39 (zero-based page 38), stacked fashion spending panel",
+  "chart_key": "PDF printed page 39 (zero-based page 38), stacked fashion spending panel",
+  "business_context": "보고서는 GLP-1 이용자 소비 변화에 주목한다. 치료기간별 의류 지출 응답 구성이 다르다. 기업은 고객의 생활 변화 단계에 따라 수요를 세분화할 수 있다.",
+  "key_message": "의류 지출 증가 순응답은 치료기간 2~12개월 집단에서 +41%p로 가장 높고 18개월 이상에서는 +30%p이다.",
+  "chart_type": "stacked",
+  "encoding": "category on x, value on y, series color; original order; direct labels or line endpoints",
+  "data_spec": {
+    "fields": [
+      "order",
+      "category",
+      "series",
+      "value",
+      "unit",
+      "period",
+      "denominator",
+      "provenance",
+      "pixel_y",
+      "error_pp"
+    ],
+    "source": "BoF–McKinsey State of Fashion 2027 Consumer Survey; survey dates and group sample sizes not shown on figure",
+    "derived_labels": "Net spend = more - less (pp); group gap = AI - non-AI (pp)"
+  },
+  "data_recipe": [
+    "집단별 응답 분모와 동일 질문을 정의한다.",
+    "증가/동일/감소 비율을 계산하고 합계를 확인한다.",
+    "증가−감소의 순응답을 %p로 산출한다.",
+    "기간의 의미적 순서대로 누적 막대와 순응답을 표시한다."
+  ],
+  "message_conditions": [
+    "집단 간 표본 구성과 조사 문항이 비교 가능해야 한다. 횡단 설문은 동일 개인의 종단 변화나 약물의 인과효과를 입증하지 않는다. 전체 58%는 원문 공개값이며 집단별 분모가 없어 재계산하지 않는다."
+  ],
+  "design_moves": "100% composition and derived net labels; separate reported overall share",
+  "diff_notes": "상단 정량 패널만 재현, 하단 단계별 설명 및 원본 브래킷 생략, 제목·글꼴·여백 근사.",
+  "split_group": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "training_eligible": false,
+  "training_pair": {
+    "instruction": "Agent 이용 기간별 만족도 분포 및 순긍정 응답 비교; 동일 구조의 차트를 재현하라.",
+    "response": {
+      "code_file": "chart.py",
+      "data_file": "data.csv",
+      "config_file": "config.json",
+      "command": "python chart.py --theme source --output source.png --dpi 200",
+      "python": "from chart import render\nimport pandas as pd, json\nc=json.load(open(\"config.json\"))\nrender(pd.read_csv(\"data.csv\",dtype={\"category\":str}),c[\"THEME\"][\"source\"],c[\"CONTEXT\"]).savefig(\"source.png\",dpi=200)"
+    }
+  },
+  "agent_validation": {
+    "render_passed": true,
+    "data_checks_passed": true,
+    "original_comparison": "visual comparison, not pixel exact",
+    "human_review": "pending"
+  }
+}

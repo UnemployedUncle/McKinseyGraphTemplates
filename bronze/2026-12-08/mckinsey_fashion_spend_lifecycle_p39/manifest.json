@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261208_mckinsey_fashion_spend_lifecycle_p39",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-07T18:16:27.331127+00:00",
+  "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+  "figure_ref": "PDF printed page 39 (zero-based page 38), stacked fashion spending panel",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "record.json": "6b559cf9d2d3963acd0e8904483386eafbec46e1b7f5847910eef3eb852a893f",
+    "chart.py": "b8ff5c0cb0d77d33ea4ed88b3103bfa009d71d1886a07c472f91d32b8c1e5142",
+    "data.csv": "80f1c0621542618a99b184e5485cf65cfdf44cac7dfeac229a3a60ac9253d452",
+    "card.md": "24105e4df6d316dee0d0f55fe7b9d6da40a214aa8179a3953125ff9228397793",
+    "config.json": "d6f98ea0699fbecc71acc6427330d88c220c80c99a53ada307918ae8c26ec640",
+    "validation.json": "599ed07687afeef8f74904a213122e64558d4208cd9d54536948e7ae01fec7fd",
+    "requirements.txt": "decaf84e71ecdd5e3492b6be604ae24a5af3c59edbdd3bd33f988ec65563fe67"
+  },
+  "payload_sha256": "285d918c732be0ef44029f60bedb3e60dcf855e0d71ffb824037847887304f50"
+}
