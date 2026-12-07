@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-08",
+  "timezone": "Asia/Seoul",
+  "started_at": "2026-12-08T03:10:41+09:00",
+  "local_verified_at": "2026-12-08T03:16:27.391812+09:00",
+  "package_replay_verified_at": "2026-12-08T03:19:26+09:00",
+  "prepared_at": "2026-12-08T03:20:45+09:00",
+  "prepared_complete": true,
+  "delivery_ready": true,
+  "delivered": false,
+  "completed": 3,
+  "target": 3,
+  "counts": {
+    "bronze": 119,
+    "silver": 0,
+    "gold": 0
+  },
+  "verified_total": 52,
+  "verified_new": 3,
+  "bronze_commit": "678f6bfcd0b9246421fabf2a24dfd40ba9763e3e",
+  "ci": {
+    "run_id": 47889031195,
+    "status": "in_progress",
+    "conclusion": null,
+    "url": "https://github.com/UnemployedUncle/McKinseyGraphTemplates/actions/runs/47889031195",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/setup-python@v5",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run python -m pip install -r requirements.txt",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run python -m unittest discover -s tests -v",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run python scripts/medallion.py validate",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run python scripts/render_all.py",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "name": "Run actions/upload-artifact@v4",
+        "status": "pending",
+        "conclusion": null
+      },
+      {
+        "name": "Post Run actions/setup-python@v5",
+        "status": "pending",
+        "conclusion": null
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "pending",
+        "conclusion": null
+      }
+    ]
+  },
+  "package": {
+    "filename": "Consulting_Graph_Template_2026-12-08_PREPARED.zip",
+    "sha256": "187a4992041aca7fef2f3f82cfa2a32f2255aa8c267b61f6a52b791435943227",
+    "bytes": 1288882,
+    "file_count": 40,
+    "library_saved": true
+  },
+  "bundles": [
+    {
+      "path": "bronze/2026-12-08/bain_banking_roe_fig1",
+      "payload_sha256": "a0df4849e46318823f4245d1dbeee6843de15862637b86292e5a25499b38c1c2"
+    },
+    {
+      "path": "bronze/2026-12-08/bcg_car_buying_satisfaction_ex2",
+      "payload_sha256": "cd61d8267d9c029fd0ba67f66c5345ac2551853798650f8f958c62aa3c36acaa"
+    },
+    {
+      "path": "bronze/2026-12-08/mckinsey_fashion_spend_lifecycle_p39",
+      "payload_sha256": "285d918c732be0ef44029f60bedb3e60dcf855e0d71ffb824037847887304f50"
+    }
+  ],
+  "image_sha256": {
+    "artifacts/bain_banking_roe_fig1/neutral.png": "b868a39cc7693a88786fe26ce2921accc14ff21e77c4a5b5483b4887878f01fe",
+    "artifacts/bain_banking_roe_fig1/source.png": "38914ba832142f92ea68b49beb194d1ea47718a3178948307c669daf474dc9e4",
+    "artifacts/bcg_car_buying_satisfaction_ex2/neutral.png": "0041effbed8d89855304da8fc8538aaeb44bce4d21637136833b4ac37cd6f42a",
+    "artifacts/bcg_car_buying_satisfaction_ex2/source.png": "33f047df835ca1bcd31bc69ec22a27b02f3176eeba28777a603bbac4c29aa512",
+    "artifacts/mckinsey_fashion_spend_lifecycle_p39/neutral.png": "eefc5358335f40cba44f9b3b7d2f93d205346638f836ce96515549a0dea96b2f",
+    "artifacts/mckinsey_fashion_spend_lifecycle_p39/source.png": "bf401151567313f355ab15d362893ffbd81ada8df8f8cda64339ed24275ba318"
+  },
+  "checks": {
+    "local_unit_tests": "3/3",
+    "medallion_duplicate_revision_tamper": "3/3 sets",
+    "package_replay_tests": "6/6 PNG SHA256",
+    "png": "6/6 200dpi",
+    "file_sha256": "21/21",
+    "payload_sha256": "3/3",
+    "remote_blob_sha": "24/24",
+    "index_jsonl_match": true,
+    "existing_blobs_missing": 0,
+    "full_local_repo_validation": false,
+    "full_ci_confirmed": false
+  },
+  "limitations": [
+    "Local full clone blocked by DNS; executed isolated medallion functions matched against eight remote function fingerprints, and preserved existing catalog rows; full GitHub Actions status recorded separately.",
+    "McKinsey: 30-day fallback after 7-day candidate PDF returned HTML; selected p39 panel only, group denominators undisclosed.",
+    "BCG: nonrandom observational comparisons; stage-specific denominators undisclosed.",
+    "Bain: 30-day fallback; all 84 series values digitized estimates, ±0.8 percentage points; exact source data unavailable.",
+    "Typography and spacing approximated; scores are agent self-assessment, not human approval."
+  ],
+  "report_path": "runs/2026-12-08/RUN_REPORT.md"
+}
