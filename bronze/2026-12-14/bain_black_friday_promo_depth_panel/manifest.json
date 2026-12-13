@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261214_bain_black_friday_promo_depth_panel",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-13T18:18:09.779224+00:00",
+  "source_url": "https://www.bain.com/insights/value-seekers-shopping-trends-holiday-2026-infographic/",
+  "figure_ref": "Promo depth panel (Flourish 31142380)",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "data.csv": "695a526bf963ad2fd01693b6903010c682be6fbdcbc97855ebd1982797d7bcfa",
+    "config.json": "abac146f2c5094821bc4f14a7d4bac37087f7bda5fe10e2646d3d657b4c399e8",
+    "record.json": "f512f0f805a5ee9ae49c687463d0a4a64aab2257abe96e47ba4793af91a73235",
+    "card.md": "69678f0e857aebde5b384060f87fcd77007e8783784668fb7e7e155803dc2866",
+    "chart.py": "472648ecafac9f443b26613f5d0ab11ebb03ad8ae31ec56035f86c419df88701",
+    "requirements.txt": "decaf84e71ecdd5e3492b6be604ae24a5af3c59edbdd3bd33f988ec65563fe67",
+    "validation.json": "510c9c23bf5b533bbee013051da6621b24c6eedbaeae8a9f05d07fc5bde8e776"
+  },
+  "payload_sha256": "78eae84da57be30f75180dd146a06a8142b734dacc3e28c2bd4f5380b12f179b"
+}

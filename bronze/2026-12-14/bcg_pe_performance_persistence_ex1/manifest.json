@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261214_bcg_pe_performance_persistence_ex1",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-13T18:18:09.064036+00:00",
+  "source_url": "https://www.bcg.com/publications/2026/top-quartile-private-equity-managers",
+  "figure_ref": "Exhibit 1",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "data.csv": "38b431818dba90a29a737c7462d1c606ecd779b8d48a09c67156b057d249dff4",
+    "config.json": "1196e5ad317d039b8cc24ae932e2092e5c990786d156e579a038ca718ced5bc1",
+    "record.json": "f023dd7a0828f406a8cfbf461f339f2292136726c0a5d578491953453b3e8bd6",
+    "card.md": "46459a98e0aff0f5699353b6d0e7a43bf9075e893df004654f07ea085caab42e",
+    "chart.py": "472648ecafac9f443b26613f5d0ab11ebb03ad8ae31ec56035f86c419df88701",
+    "requirements.txt": "decaf84e71ecdd5e3492b6be604ae24a5af3c59edbdd3bd33f988ec65563fe67",
+    "validation.json": "fb3b37c918078eca01b570dd87a6f41bf6cd9a75ec6e97fd05ba274ffab100dc"
+  },
+  "payload_sha256": "9a8206052d3dc468a3c688fe7bbdc947f083dee58a3576127564ee4fc95bb76e"
+}

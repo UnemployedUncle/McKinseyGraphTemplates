@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261214_mckinsey_fashion_weather_p108",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-13T18:18:08.278716+00:00",
+  "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+  "figure_ref": "PDF printed page 108 (zero-based page 107), right clothing-type purchase panel",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "data.csv": "9b30e1d52f41843425b66804c77008fb28d28020c449ef2976d86475a39aa24a",
+    "config.json": "6d895d44f943a911cba2b70f3c098afe51a6ecfedfa1b269dc646bac4c62c1ef",
+    "record.json": "f0a3386bac242cc1f636a746cf0b6c7ff8b3dca09715705f576befbfe49b00f4",
+    "card.md": "d86a7bc5a856728d855f4c98c380b017d404f5eb8090a9dff5ceb807f76e5db7",
+    "chart.py": "472648ecafac9f443b26613f5d0ab11ebb03ad8ae31ec56035f86c419df88701",
+    "requirements.txt": "decaf84e71ecdd5e3492b6be604ae24a5af3c59edbdd3bd33f988ec65563fe67",
+    "validation.json": "d949d9aa795fa0a50566bf52f6ea87fff561d587664048b5f98672fc313cbe38"
+  },
+  "payload_sha256": "02e48f3d407a80ee4a7e177e2f1bee75159887d3173023d999dd3431858ca2b1"
+}

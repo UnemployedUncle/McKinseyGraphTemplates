@@ -1,0 +1,52 @@
+{
+  "render_status": "passed",
+  "original_comparison_status": "verified",
+  "validation_status": "verified",
+  "fidelity_score": 4.71,
+  "scores": {
+    "chart_type": 5,
+    "values_order": 5,
+    "axes": 5,
+    "colors_emphasis": 5,
+    "labels_annotations": 5,
+    "title_legend": 4,
+    "proportions_margins": 4
+  },
+  "score_rationale": {
+    "chart_type": "원본과 동일한 정량 구조",
+    "values_order": "모든 표시 정량값과 순서 직접 대조",
+    "axes": "공통 척도 및 영점/시계열 눈금 보존",
+    "colors_emphasis": "원본과 유사한 색 및 기간/시리즈 강조",
+    "labels_annotations": "수치와 핵심 주석 보존; 레이블 배치 근사",
+    "title_legend": "제목 축약 및 범례 스타일 근사",
+    "proportions_margins": "원본 비율과 여백 근사"
+  },
+  "iterations": 2,
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200",
+    "python test_templates.py"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5"
+  },
+  "data_checks": {
+    "reported_values": 12,
+    "missing": 0,
+    "synthetic": 0,
+    "units_and_denominators": "passed",
+    "values_order": "passed",
+    "semantic_checks": "passed",
+    "independent_reuse_test": "passed",
+    "weighted_averages": "36.4 and 41.0 reported; do not recompute as simple means; 10 consecutive vintage years."
+  },
+  "tests": "6/6 suite passed",
+  "source_inspection": "official chart asset opened and inspected",
+  "image_inspection": "both final themes directly viewed in contact sheet",
+  "diff_notes": "원본의 표본 제한 각주를 요약했고 폰트·세부 여백은 근사.",
+  "human_review": "pending",
+  "validated_at": "2026-12-14T03:18:08+09:00"
+}

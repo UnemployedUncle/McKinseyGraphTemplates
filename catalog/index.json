@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "counts": {
-    "bronze": 119,
+    "bronze": 122,
     "silver": 0,
     "gold": 0
   },
@@ -1668,6 +1668,48 @@
       "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
       "figure_ref": "PDF printed page 39 (zero-based page 38), stacked fashion spending panel",
       "key_message": "의류 지출 증가 순응답은 치료기간 2~12개월 집단에서 +41%p로 가장 높고 18개월 이상에서는 +30%p이다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261214_bain_black_friday_promo_depth_panel",
+      "tier": "bronze",
+      "path": "bronze/2026-12-14/bain_black_friday_promo_depth_panel",
+      "contract": "render-v1",
+      "payload_sha256": "78eae84da57be30f75180dd146a06a8142b734dacc3e28c2bd4f5380b12f179b",
+      "human_review": "pending",
+      "source_url": "https://www.bain.com/insights/value-seekers-shopping-trends-holiday-2026-infographic/",
+      "figure_ref": "Promo depth panel (Flourish 31142380)",
+      "key_message": "2025–26년 블랙프라이데이 의류 할인 깊이는 63bp 증가했지만 식료품은 39bp 얕아졌다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.71,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261214_bcg_pe_performance_persistence_ex1",
+      "tier": "bronze",
+      "path": "bronze/2026-12-14/bcg_pe_performance_persistence_ex1",
+      "contract": "render-v1",
+      "payload_sha256": "9a8206052d3dc468a3c688fe7bbdc947f083dee58a3576127564ee4fc95bb76e",
+      "human_review": "pending",
+      "source_url": "https://www.bcg.com/publications/2026/top-quartile-private-equity-managers",
+      "figure_ref": "Exhibit 1",
+      "key_message": "상위 사분위 펀드의 후속 펀드도 상위 사분위일 가중 평균 확률이 36.4%에서 41.0%로 상승했다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.71,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261214_mckinsey_fashion_weather_p108",
+      "tier": "bronze",
+      "path": "bronze/2026-12-14/mckinsey_fashion_weather_p108",
+      "contract": "render-v1",
+      "payload_sha256": "02e48f3d407a80ee4a7e177e2f1bee75159887d3173023d999dd3431858ca2b1",
+      "human_review": "pending",
+      "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+      "figure_ref": "PDF printed page 108 (zero-based page 107), right clothing-type purchase panel",
+      "key_message": "중국 응답자는 표시된 6개 의류 유형 모두에서 구매 증가 응답 비율이 미국·영국보다 높다.",
       "historical_agent_status": "verified",
       "historical_agent_score": 4.57,
       "training_eligible": false

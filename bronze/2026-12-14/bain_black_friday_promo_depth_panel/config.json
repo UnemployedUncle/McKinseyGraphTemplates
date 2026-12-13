@@ -1,0 +1,55 @@
+{
+  "THEME": {
+    "source": {
+      "background": "#ffffff",
+      "ink": "#222222",
+      "muted": "#777777",
+      "grid": "#dddddd",
+      "band": "#e3e3dc",
+      "font_size": 11,
+      "colors": [
+        "#d6d4fa",
+        "#cc0000"
+      ]
+    },
+    "neutral": {
+      "background": "#ffffff",
+      "ink": "#222222",
+      "muted": "#777777",
+      "grid": "#dddddd",
+      "band": "#e3e3dc",
+      "font_size": 11,
+      "colors": [
+        "#a5bcb6",
+        "#477b72",
+        "#254e59"
+      ]
+    }
+  },
+  "CONTEXT": {
+    "kind": "bar",
+    "figsize": [
+      10,
+      6.4
+    ],
+    "margins": {
+      "left": 0.23,
+      "right": 0.96,
+      "top": 0.73,
+      "bottom": 0.105
+    },
+    "title": "Change in Black Friday promotion depth",
+    "subtitle": "Year-over-year change, basis points",
+    "source_note": "Sources: NielsenIQ Retail Measurement Data; Data Purl; Bain analysis",
+    "group_spacing": 1.35,
+    "bar_height": 0.46,
+    "bar_fill": 0.9,
+    "xlim": [
+      -160,
+      160
+    ],
+    "signed": true,
+    "left_label": "← Deeper discounts",
+    "right_label": "Shallower discounts →"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "THEME": {
+    "source": {
+      "background": "#ffffff",
+      "ink": "#222222",
+      "muted": "#777777",
+      "grid": "#dddddd",
+      "band": "#e3e3dc",
+      "font_size": 11,
+      "colors": [
+        "#009a60"
+      ]
+    },
+    "neutral": {
+      "background": "#ffffff",
+      "ink": "#222222",
+      "muted": "#777777",
+      "grid": "#dddddd",
+      "band": "#e3e3dc",
+      "font_size": 11,
+      "colors": [
+        "#a5bcb6",
+        "#477b72",
+        "#254e59"
+      ]
+    }
+  },
+  "CONTEXT": {
+    "kind": "line",
+    "figsize": [
+      11,
+      6.5
+    ],
+    "margins": {
+      "left": 0.085,
+      "right": 0.965,
+      "top": 0.76,
+      "bottom": 0.24
+    },
+    "title": "Top-quartile performance is becoming more repeatable",
+    "subtitle": "Probability of another top-quartile PE fund by vintage (%)",
+    "source_note": "Source: Preqin; BCG analysis. 2018+ vintages excluded for insufficient data.",
+    "ylim": [
+      10,
+      75
+    ],
+    "yticks": [
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70
+    ],
+    "unit": "%",
+    "legend_label": "Share of top-quartile funds followed by another top-quartile fund"
+  }
+}

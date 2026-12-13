@@ -1,0 +1,54 @@
+{
+  "THEME": {
+    "source": {
+      "background": "#ffffff",
+      "ink": "#222222",
+      "muted": "#777777",
+      "grid": "#dddddd",
+      "band": "#e3e3dc",
+      "font_size": 11,
+      "colors": [
+        "#ffe297",
+        "#eda600",
+        "#ee4723"
+      ]
+    },
+    "neutral": {
+      "background": "#ffffff",
+      "ink": "#222222",
+      "muted": "#777777",
+      "grid": "#dddddd",
+      "band": "#e3e3dc",
+      "font_size": 11,
+      "colors": [
+        "#a5bcb6",
+        "#477b72",
+        "#254e59"
+      ]
+    }
+  },
+  "CONTEXT": {
+    "kind": "bar",
+    "figsize": [
+      7.4,
+      8.5
+    ],
+    "margins": {
+      "left": 0.37,
+      "right": 0.95,
+      "top": 0.78,
+      "bottom": 0.1
+    },
+    "title": "Clothing purchases are changing with the weather",
+    "subtitle": "Respondents buying more than two to three years ago (%)",
+    "source_note": "Source: BoF–McKinsey State of Fashion 2027 Consumer Survey",
+    "group_spacing": 1.35,
+    "bar_height": 0.24,
+    "bar_fill": 1,
+    "xlim": [
+      0,
+      71
+    ],
+    "signed": false
+  }
+}

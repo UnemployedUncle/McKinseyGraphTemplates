@@ -1,0 +1,56 @@
+{
+  "source_url": "https://www.bain.com/insights/value-seekers-shopping-trends-holiday-2026-infographic/",
+  "source_title": "2026 Holiday Shopping Trends: Value Seekers Check Every Price Twice",
+  "published_date": "2026-12-11",
+  "figure_ref": "Promo depth panel (Flourish 31142380)",
+  "chart_key": "promo_depth_31142380",
+  "collected_date": "2026-12-14",
+  "business_context": "할인 강도의 연도별 방향과 상품군별 차이 비교",
+  "key_message": "2025–26년 블랙프라이데이 의류 할인 깊이는 63bp 증가했지만 식료품은 39bp 얕아졌다.",
+  "chart_type": "signed grouped horizontal bar",
+  "encoding": {
+    "position": "year for line or category for bars",
+    "length_or_y": "value",
+    "color": "series",
+    "size": "constant",
+    "order": "original"
+  },
+  "data_spec": {
+    "unit": "basis_points",
+    "period": "Black Friday 2024–25 and 2025–26",
+    "denominator": "Products with discounts between 5% and 85% in covered categories/retailers",
+    "source": "NielsenIQ Retail Measurement Data; Data Purl; Bain analysis",
+    "provenance": "reported",
+    "method": "평균 할인 폭의 연간 변화(bp); 음수는 할인 확대, 양수는 할인 축소라는 원문 부호 규칙. 23 식료품 카테고리, 11 미용·개인관리 카테고리, 의류 51개 유통사, 홈 3개 유통사. 정확한 원시 표본·가중치 미공개."
+  },
+  "data_recipe": "두 기간 동일한 상품 범위와 할인 정의를 적용한다. 평균 할인율의 변화량을 계산하고 원문과 같은 부호 convention을 문서화한다. 두 기간을 그룹 막대에 배치하고 영점을 고정한다.",
+  "message_conditions": "할인 폭은 할인 대상 상품의 비율이나 판매량 변화와 다르다. 1bp=0.01%p; −63bp는 할인 깊이 증가 0.63%p를 뜻하며 매출에 대한 인과효과는 미확인.",
+  "design_moves": [
+    "consistent series order",
+    "direct numeric labels",
+    "shared scale"
+  ],
+  "diff_notes": "원본 정량 패널만 재현; 인터랙티브 상세정보, 선택 버튼, 상호작용 제외, 글꼴·여백 근사.",
+  "split_group": "https://www.bain.com/insights/value-seekers-shopping-trends-holiday-2026-infographic/",
+  "validation_status": "verified",
+  "fidelity_score": 4.71,
+  "training_eligible": false,
+  "training_pair": {
+    "instruction": "할인 강도의 연도별 방향과 상품군별 차이 비교 — signed grouped horizontal bar",
+    "response": {
+      "code_file": "chart.py",
+      "input_file": "data.csv",
+      "config_file": "config.json",
+      "execution": "python chart.py --theme source --output source.png --dpi 200",
+      "input_recipe": "두 기간 동일한 상품 범위와 할인 정의를 적용한다. 평균 할인율의 변화량을 계산하고 원문과 같은 부호 convention을 문서화한다. 두 기간을 그룹 막대에 배치하고 영점을 고정한다.",
+      "code": "import json, pandas as pd\nfrom chart import render\ncfg=json.load(open(\"config.json\",encoding=\"utf-8\"))\nfig=render(pd.read_csv(\"data.csv\"),cfg[\"THEME\"][\"source\"],cfg[\"CONTEXT\"])\nfig.savefig(\"source.png\",dpi=200)\n",
+      "exact_input": "Read data.csv in this same immutable bundle, including role, unit, period, denominator and provenance; use config.json without alteration. For a new chart replace both with the described recipe."
+    }
+  },
+  "agent_validation": {
+    "render_passed": true,
+    "original_comparison_passed": true,
+    "human_review": "pending",
+    "self_assessed": true
+  }
+}

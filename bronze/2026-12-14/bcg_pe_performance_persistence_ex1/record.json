@@ -1,0 +1,56 @@
+{
+  "source_url": "https://www.bcg.com/publications/2026/top-quartile-private-equity-managers",
+  "source_title": "What Sets Winning Private Equity Managers Apart",
+  "published_date": "2026-12-09",
+  "figure_ref": "Exhibit 1",
+  "chart_key": "ex1_top_quartile_persistence",
+  "collected_date": "2026-12-14",
+  "business_context": "성과 지속성의 시계열 및 코호트 비교",
+  "key_message": "상위 사분위 펀드의 후속 펀드도 상위 사분위일 가중 평균 확률이 36.4%에서 41.0%로 상승했다.",
+  "chart_type": "line with cohort annotations",
+  "encoding": {
+    "position": "year for line or category for bars",
+    "length_or_y": "value",
+    "color": "series",
+    "size": "constant",
+    "order": "original"
+  },
+  "data_spec": {
+    "unit": "percent",
+    "period": "2008–2017 predecessor fund vintage",
+    "denominator": "Top-quartile predecessor funds with eligible successor in same fund family",
+    "source": "Preqin; BCG analysis",
+    "provenance": "reported",
+    "method": "펀드 전략·빈티지·지역별 사분위 순위. 이전 상위 사분위 펀드 중 후속 펀드도 상위 사분위인 비중. 두 기간 가중평균은 원문 공개값이며 단순 연도 평균으로 대체하지 않음. 정확한 코호트별 n·가중치 미공개."
+  },
+  "data_recipe": "전임·후속 펀드 식별자를 연결한다. 동일 전략·지역·빈티지 기준 사분위를 산출한다. 빈티지별 성공 수/대상 수를 구한다. 코호트 평균은 성공 수 합계/대상 수 합계로 계산하되 원문 가중 정의 확인 후 적용한다.",
+  "message_conditions": "과거 성과의 지속성은 확정적 예측이 아니다. 충분한 후속 데이터가 있는 빈티지만 포함하며 2018년 이후는 제외된다. 선택 편향과 시장 국면을 고려한다.",
+  "design_moves": [
+    "consistent series order",
+    "direct numeric labels",
+    "shared scale"
+  ],
+  "diff_notes": "원본의 표본 제한 각주를 요약했고 폰트·세부 여백은 근사.",
+  "split_group": "https://www.bcg.com/publications/2026/top-quartile-private-equity-managers",
+  "validation_status": "verified",
+  "fidelity_score": 4.71,
+  "training_eligible": false,
+  "training_pair": {
+    "instruction": "성과 지속성의 시계열 및 코호트 비교 — line with cohort annotations",
+    "response": {
+      "code_file": "chart.py",
+      "input_file": "data.csv",
+      "config_file": "config.json",
+      "execution": "python chart.py --theme source --output source.png --dpi 200",
+      "input_recipe": "전임·후속 펀드 식별자를 연결한다. 동일 전략·지역·빈티지 기준 사분위를 산출한다. 빈티지별 성공 수/대상 수를 구한다. 코호트 평균은 성공 수 합계/대상 수 합계로 계산하되 원문 가중 정의 확인 후 적용한다.",
+      "code": "import json, pandas as pd\nfrom chart import render\ncfg=json.load(open(\"config.json\",encoding=\"utf-8\"))\nfig=render(pd.read_csv(\"data.csv\"),cfg[\"THEME\"][\"source\"],cfg[\"CONTEXT\"])\nfig.savefig(\"source.png\",dpi=200)\n",
+      "exact_input": "Read data.csv in this same immutable bundle, including role, unit, period, denominator and provenance; use config.json without alteration. For a new chart replace both with the described recipe."
+    }
+  },
+  "agent_validation": {
+    "render_passed": true,
+    "original_comparison_passed": true,
+    "human_review": "pending",
+    "self_assessed": true
+  }
+}
