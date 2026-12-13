@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-14",
+  "timezone": "Asia/Seoul",
+  "started_at": "2026-12-14T03:13:22+09:00",
+  "local_verified_at": "2026-12-14T03:18:09+09:00",
+  "package_replay_verified_at": "2026-12-14T03:23:43+09:00",
+  "prepared_at": "2026-12-14T03:23:43+09:00",
+  "prepared_complete": true,
+  "delivery_ready": true,
+  "delivered": false,
+  "completed": 3,
+  "target": 3,
+  "counts": {
+    "bronze": 122,
+    "silver": 0,
+    "gold": 0
+  },
+  "verified_total": 55,
+  "verified_new": 3,
+  "bronze_commit": "2ec9807eb53514884532d969632c8a8a2c3b214a",
+  "ci": {
+    "run_id": 49146389104,
+    "status": "in_progress",
+    "conclusion": null,
+    "url": "https://github.com/UnemployedUncle/McKinseyGraphTemplates/actions/runs/49146389104",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/setup-python@v5",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run python -m pip install -r requirements.txt",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run python -m unittest discover -s tests -v",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run python scripts/medallion.py validate",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run python scripts/render_all.py",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "name": "Run actions/upload-artifact@v4",
+        "status": "pending",
+        "conclusion": null
+      },
+      {
+        "name": "Post Run actions/setup-python@v5",
+        "status": "pending",
+        "conclusion": null
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "pending",
+        "conclusion": null
+      }
+    ]
+  },
+  "package": {
+    "filename": "Consulting_Graph_Template_2026-12-14_PREPARED.zip",
+    "sha256": "9342a5de2d3f54ce23afe3af4a75113b2a9cec154f2912a028d7d81b79f31e6f",
+    "bytes": 823086,
+    "file_count": 36,
+    "library_upload": "failed_access_denied",
+    "availability": "local conversation package; Git bundle and report durable; use CI artifacts when available"
+  },
+  "templates": [
+    {
+      "path": "bronze/2026-12-14/bain_black_friday_promo_depth_panel",
+      "payload_sha256": "78eae84da57be30f75180dd146a06a8142b734dacc3e28c2bd4f5380b12f179b",
+      "fidelity_score": 4.71,
+      "reported_values": 8,
+      "image_sha256": {
+        "neutral": "79a94d3ea03b6b1b2acf66b3dd7e64c38067ae91824db028923d560a8b7a734f",
+        "source": "3c1ebc268157900d3f7f6112cf5376de2b280070f9679c72ae70144062a10109"
+      },
+      "human_review": "pending"
+    },
+    {
+      "path": "bronze/2026-12-14/bcg_pe_performance_persistence_ex1",
+      "payload_sha256": "9a8206052d3dc468a3c688fe7bbdc947f083dee58a3576127564ee4fc95bb76e",
+      "fidelity_score": 4.71,
+      "reported_values": 12,
+      "image_sha256": {
+        "neutral": "394fc56565b2326e76b278724d2ad04689373c4851421907544175c9a622573c",
+        "source": "427ba3f000ad12535e67548477593eba53f54efc9f341b6b6551012ebaabb674"
+      },
+      "human_review": "pending"
+    },
+    {
+      "path": "bronze/2026-12-14/mckinsey_fashion_weather_p108",
+      "payload_sha256": "02e48f3d407a80ee4a7e177e2f1bee75159887d3173023d999dd3431858ca2b1",
+      "fidelity_score": 4.57,
+      "reported_values": 18,
+      "image_sha256": {
+        "neutral": "da9589ab510865385e17c744639e73effa8757bf8069804860a318cfc95b7ed4",
+        "source": "78d209854b97ee98475f1b1af35587ef5a03743d91ddc6f64ca8683d1e36fb75"
+      },
+      "human_review": "pending"
+    }
+  ],
+  "image_sha256_contact": "a977c67df9445c79aae504f1bfee10f6e919310f66fc680233c76960dca2a7cb",
+  "validation": {
+    "reported_values": 38,
+    "digitized_estimates": 0,
+    "synthetic_values": 0,
+    "rendered_pngs": 6,
+    "dpi": 200,
+    "local_unit_tests": "6/6",
+    "package_replay_tests": "6/6",
+    "medallion_exact_remote_blob": "ff0e1bc76f3b29732134f4e82cea29adb30fc788",
+    "medallion_ingest_validate": "passed",
+    "duplicate_revision_tamper_gate": "passed",
+    "remote_catalog_duplicates": 0,
+    "prior_local_candidates_checked": 15,
+    "remote_blob_matches": 24,
+    "previous_catalog_rows_preserved": 119,
+    "previous_files_preserved": 1041,
+    "full_local_repo_validation": false,
+    "full_ci_confirmed": false
+  },
+  "limitations": [
+    "Local full clone blocked by DNS; exact current remote medallion.py executed on isolated new bundles. Existing 119 index rows and 1041 non-index blobs preserved; full repo validation tracked through Actions.",
+    "Library upload AccessDeny; local ZIP created and verified; Git code/report durable, PNG archive depends on CI artifact completion or conversation attachment.",
+    "McKinsey: 30-day fallback after recent 7-day candidate PDF inaccessible; p108 right panel only. Self-reported responses, not sales volume or causal evidence.",
+    "BCG: observational cohort analysis; raw counts/weights undisclosed; weighted averages retained as reported.",
+    "Bain: negative sign represents deeper discounts; denominator/coverage differs across categories; not sales effect.",
+    "No backfill of December 9–13 candidates (15), no promotion or training approval. Typography and spacing approximated; self assessment distinct from human approval."
+  ],
+  "report_path": "runs/2026-12-14/RUN_REPORT.md"
+}
