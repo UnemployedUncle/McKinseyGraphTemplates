@@ -7,7 +7,7 @@
   "prepared_at": "2026-12-14T03:23:43+09:00",
   "prepared_complete": true,
   "delivery_ready": true,
-  "delivered": false,
+  "delivered": true,
   "completed": 3,
   "target": 3,
   "counts": {
@@ -20,59 +20,83 @@
   "bronze_commit": "2ec9807eb53514884532d969632c8a8a2c3b214a",
   "ci": {
     "run_id": 49146389104,
-    "status": "in_progress",
-    "conclusion": null,
+    "status": "completed",
+    "conclusion": "success",
     "url": "https://github.com/UnemployedUncle/McKinseyGraphTemplates/actions/runs/49146389104",
     "steps": [
       {
         "name": "Set up job",
         "status": "completed",
-        "conclusion": "success"
+        "conclusion": "success",
+        "number": 1
       },
       {
         "name": "Run actions/checkout@v4",
         "status": "completed",
-        "conclusion": "success"
+        "conclusion": "success",
+        "number": 2
       },
       {
         "name": "Run actions/setup-python@v5",
         "status": "completed",
-        "conclusion": "success"
+        "conclusion": "success",
+        "number": 3
       },
       {
         "name": "Run python -m pip install -r requirements.txt",
         "status": "completed",
-        "conclusion": "success"
+        "conclusion": "success",
+        "number": 4
       },
       {
         "name": "Run python -m unittest discover -s tests -v",
         "status": "completed",
-        "conclusion": "success"
+        "conclusion": "success",
+        "number": 5
       },
       {
         "name": "Run python scripts/medallion.py validate",
         "status": "completed",
-        "conclusion": "success"
+        "conclusion": "success",
+        "number": 6
       },
       {
         "name": "Run python scripts/render_all.py",
-        "status": "in_progress",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success",
+        "number": 7
       },
       {
         "name": "Run actions/upload-artifact@v4",
-        "status": "pending",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success",
+        "number": 8
       },
       {
         "name": "Post Run actions/setup-python@v5",
-        "status": "pending",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success",
+        "number": 15
       },
       {
         "name": "Post Run actions/checkout@v4",
-        "status": "pending",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success",
+        "number": 16
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 17
+      }
+    ],
+    "artifacts": [
+      {
+        "id": 16689452504,
+        "name": "chart-previews-and-smoke-tests",
+        "expires_at": "2027-01-12T18:25:13Z",
+        "digest": "sha256:8581a3ca9db9bddb7243ca0bce25cb83be140d67e18a358b30641f513afb249d"
       }
     ]
   },
@@ -137,7 +161,7 @@
     "previous_catalog_rows_preserved": 119,
     "previous_files_preserved": 1041,
     "full_local_repo_validation": false,
-    "full_ci_confirmed": false
+    "full_ci_confirmed": true
   },
   "limitations": [
     "Local full clone blocked by DNS; exact current remote medallion.py executed on isolated new bundles. Existing 119 index rows and 1041 non-index blobs preserved; full repo validation tracked through Actions.",
@@ -147,5 +171,19 @@
     "Bain: negative sign represents deeper discounts; denominator/coverage differs across categories; not sales effect.",
     "No backfill of December 9–13 candidates (15), no promotion or training approval. Typography and spacing approximated; self assessment distinct from human approval."
   ],
-  "report_path": "runs/2026-12-14/RUN_REPORT.md"
+  "report_path": "runs/2026-12-14/RUN_REPORT.md",
+  "delivery_recorded_at": "2026-12-14T07:24:15+09:00",
+  "delivery_verification": {
+    "package_sha256_match": true,
+    "manifest_payload_matches": 3,
+    "component_sha256_matches": 21,
+    "image_sha256_matches": 6,
+    "remote_catalog_counts": {
+      "bronze": 122,
+      "silver": 0,
+      "gold": 0
+    },
+    "remote_manifest_payload_matches": 3,
+    "original_comparison_rerun": false
+  }
 }
