@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-15",
+  "timezone": "Asia/Seoul",
+  "started_at": "2026-12-15T03:18:05+09:00",
+  "local_verified_at": "2026-12-15T03:23:17+09:00",
+  "package_replay_verified_at": "2026-12-15T03:31:07+09:00",
+  "prepared_at": "2026-12-15T03:31:52+09:00",
+  "prepared_complete": true,
+  "delivery_ready": false,
+  "delivery_readiness_reason": "Code/data/report durable; local previews verified, but remote CI artifact not yet available and Library ZIP upload failed. Recheck artifact or conversation package at delivery; no new research or rendering.",
+  "delivered": false,
+  "completed": 3,
+  "target": 3,
+  "counts": {
+    "bronze": 125,
+    "silver": 0,
+    "gold": 0
+  },
+  "verified_total": 58,
+  "verified_new": 3,
+  "bronze_commit": "c2c02cfeffc8efad642bfb21a5c6c9d15624a94c",
+  "ci": {
+    "run_id": 49360841957,
+    "status": "in_progress",
+    "conclusion": null,
+    "url": "https://github.com/UnemployedUncle/McKinseyGraphTemplates/actions/runs/49360841957",
+    "steps": {
+      "unit_tests": "success",
+      "medallion_validate": "success",
+      "render_all": "in_progress",
+      "upload_artifact": "pending"
+    },
+    "artifacts": []
+  },
+  "package": {
+    "filename": "Consulting_Graph_Template_2026-12-15_PREPARED.zip",
+    "sha256": "d06ff1844f6597f25b2a9595e096c4d86ae3e036e408fecdbb7e7a3aab4075bc",
+    "bytes": 830772,
+    "file_count": 42,
+    "library_upload": "failed_access_denied",
+    "availability": "local conversation package; Git bundle and report durable; check CI artifact at delivery"
+  },
+  "templates": [
+    {
+      "path": "bronze/2026-12-15/bain_ma_scope_share_fig3",
+      "payload_sha256": "214313c4949b762d5d593d768e5e6a60275d50cb5c12a7babee751d793a2583c",
+      "fidelity_score": 4.57,
+      "reported_values": 25,
+      "image_sha256": {
+        "source": "33434729068c2a8cbb26eadc3322a1901837ab1a00fcf8c39502f0dbc92a1380",
+        "neutral": "6760949cb4f43ee87aa7631cb5af3d9dad16b7d21bb1c62517540461655b4eba"
+      },
+      "human_review": "pending",
+      "training_eligible": false
+    },
+    {
+      "path": "bronze/2026-12-15/bcg_ai_shopping_category_conversion_ex3",
+      "payload_sha256": "d80e2d27ddbc081c321f005444d139e88ab72666c6649f5161edea1db77755f3",
+      "fidelity_score": 4.57,
+      "reported_values": 12,
+      "image_sha256": {
+        "source": "3d60c319ea8450f7391128e1b33b6f96c760a60a0f061fc282393055ec840893",
+        "neutral": "0740573a98839a46e11b08bc3d8365e12f8f755cb321a3b4b5d468563ef48f45"
+      },
+      "human_review": "pending",
+      "training_eligible": false
+    },
+    {
+      "path": "bronze/2026-12-15/mckinsey_fashion_investor_priority_p120",
+      "payload_sha256": "d61a5a13410cb6c8cd3d6e72f8a31e179d1a9d2a68c8064c7ee8b61d5dd80069",
+      "fidelity_score": 4.57,
+      "reported_values": 5,
+      "image_sha256": {
+        "source": "62ea1d8ef8a28aa55429b2b7eda8ead002d3e3fbd09b1fadcf7afe01310c0a6b",
+        "neutral": "ed12e9761932e0fc66ce9f73a80ac252fa035b279f3bce515f868bb1d6b50bc5"
+      },
+      "human_review": "pending",
+      "training_eligible": false
+    }
+  ],
+  "image_sha256_contact": "442c33194eb27ad6dd3c3278d983f2f7e6064364d59bd5533f0f1a603e846bd9",
+  "validation": {
+    "reported_values": 42,
+    "digitized_estimates": 0,
+    "synthetic_values": 0,
+    "rendered_pngs": 6,
+    "dpi": 200,
+    "local_unit_tests": "3/3",
+    "package_replay_tests": "5/5",
+    "medallion_exact_remote_blob": "ff0e1bc76f3b29732134f4e82cea29adb30fc788",
+    "medallion_ingest_validate": "passed",
+    "duplicate_revision_tamper_gate": "passed",
+    "remote_catalog_duplicates": 0,
+    "prior_local_candidates_checked": 15,
+    "remote_blob_matches": 24,
+    "previous_catalog_rows_preserved": 122,
+    "previous_nonindex_files_preserved": 1067,
+    "component_sha256_matches": 21,
+    "manifest_payload_matches": 3,
+    "image_sha256_matches": 6,
+    "full_local_repo_validation": false,
+    "full_ci_confirmed": false
+  },
+  "limitations": [
+    "McKinsey recent seven-day candidate SVG/PDF inaccessible; 30-day fallback. p120 panel only, n=112 not fashion-specific, 99% rounded sum retained.",
+    "BCG low-resolution official chart; subgroup sizes unpublished and stage denominators differ; group headings simplified.",
+    "Bain 2026 Q1-Q3 vs full years; historical average reported, not recomputed.",
+    "Full local clone DNS failure; exact medallion snapshot used for isolated validation; old remote index records retained; full CI validation step passed, render pending.",
+    "Library ZIP upload AccessDeny; local package verified; artifact not yet available.",
+    "No backfill of 15 candidates from Dec 9–13; Dec 9 local candidates not checked this run. McKinsey split_group follows existing remote PDF convention, no old records changed.",
+    "No promotion, approval, model training or rights confirmation; typography and spacing approximate."
+  ],
+  "report_path": "runs/2026-12-15/RUN_REPORT.md"
+}
