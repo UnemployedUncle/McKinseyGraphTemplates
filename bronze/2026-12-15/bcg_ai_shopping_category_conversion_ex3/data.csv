@@ -1,0 +1,13 @@
+category,metric,value,unit,period,denominator,provenance
+Luxury fashion and accessories,used_ai,34,percent,2026 survey; prior year purchase journeys,Category shoppers,reported
+Leisure travel,used_ai,23,percent,2026 survey; prior year purchase journeys,Category shoppers,reported
+Skincare,used_ai,19,percent,2026 survey; prior year purchase journeys,Category shoppers,reported
+Fresh foods and staples,used_ai,8,percent,2026 survey; prior year purchase journeys,Category shoppers,reported
+Luxury fashion and accessories,regular_use,67,percent,2026 survey; prior year purchase journeys,Category AI users,reported
+Leisure travel,regular_use,65,percent,2026 survey; prior year purchase journeys,Category AI users,reported
+Skincare,regular_use,61,percent,2026 survey; prior year purchase journeys,Category AI users,reported
+Fresh foods and staples,regular_use,67,percent,2026 survey; prior year purchase journeys,Category AI users,reported
+Luxury fashion and accessories,bought_recommendation,60,percent,2026 survey; prior year purchase journeys,Regular category AI users,reported
+Leisure travel,bought_recommendation,57,percent,2026 survey; prior year purchase journeys,Regular category AI users,reported
+Skincare,bought_recommendation,70,percent,2026 survey; prior year purchase journeys,Regular category AI users,reported
+Fresh foods and staples,bought_recommendation,60,percent,2026 survey; prior year purchase journeys,Regular category AI users,reported

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "counts": {
-    "bronze": 122,
+    "bronze": 125,
     "silver": 0,
     "gold": 0
   },
@@ -1710,6 +1710,48 @@
       "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
       "figure_ref": "PDF printed page 108 (zero-based page 107), right clothing-type purchase panel",
       "key_message": "중국 응답자는 표시된 6개 의류 유형 모두에서 구매 증가 응답 비율이 미국·영국보다 높다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261215_bain_ma_scope_share_fig3",
+      "tier": "bronze",
+      "path": "bronze/2026-12-15/bain_ma_scope_share_fig3",
+      "contract": "render-v1",
+      "payload_sha256": "214313c4949b762d5d593d768e5e6a60275d50cb5c12a7babee751d793a2583c",
+      "human_review": "pending",
+      "source_url": "https://www.bain.com/insights/looking-back-m-and-a-report-2027/",
+      "figure_ref": "Figure 3",
+      "key_message": "대형 전략적 M&A 중 범위·역량 확대 거래 비중은 2025년 64%, 2026년 1~3분기 67%로 높아졌다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261215_bcg_ai_shopping_category_conversion_ex3",
+      "tier": "bronze",
+      "path": "bronze/2026-12-15/bcg_ai_shopping_category_conversion_ex3",
+      "contract": "render-v1",
+      "payload_sha256": "d80e2d27ddbc081c321f005444d139e88ab72666c6649f5161edea1db77755f3",
+      "human_review": "pending",
+      "source_url": "https://www.bcg.com/publications/2026/how-consumers-use-ai-to-shop-and-buy",
+      "figure_ref": "Exhibit 3",
+      "key_message": "AI 이용 경험은 8~34%로 크게 다르지만 반복 이용자 중 추천 구매는 57~70%로 상대적으로 범위가 좁다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261215_mckinsey_fashion_investor_priority_p120",
+      "tier": "bronze",
+      "path": "bronze/2026-12-15/mckinsey_fashion_investor_priority_p120",
+      "contract": "render-v1",
+      "payload_sha256": "d61a5a13410cb6c8cd3d6e72f8a31e179d1a9d2a68c8064c7ee8b61d5dd80069",
+      "human_review": "pending",
+      "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+      "figure_ref": "PDF printed page 120 (zero-based page 119), right investor priorities panel",
+      "key_message": "투자자 최우선 응답은 가치제안 54%, 기업전략 21%로 차이가 크다.",
       "historical_agent_status": "verified",
       "historical_agent_score": 4.57,
       "training_eligible": false
