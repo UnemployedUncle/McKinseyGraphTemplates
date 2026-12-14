@@ -6,9 +6,9 @@
   "package_replay_verified_at": "2026-12-15T03:31:07+09:00",
   "prepared_at": "2026-12-15T03:31:52+09:00",
   "prepared_complete": true,
-  "delivery_ready": false,
-  "delivery_readiness_reason": "Code/data/report durable; local previews verified, but remote CI artifact not yet available and Library ZIP upload failed. Recheck artifact or conversation package at delivery; no new research or rendering.",
-  "delivered": false,
+  "delivery_ready": true,
+  "delivery_readiness_reason": "Prepared conversation ZIP and six PNGs recovered; ZIP SHA256, 21 component hashes, three payload hashes, three remote manifests, six image hashes and contact image verified. Remote CI job and all steps completed successfully; artifact available.",
+  "delivered": true,
   "completed": 3,
   "target": 3,
   "counts": {
@@ -21,16 +21,25 @@
   "bronze_commit": "c2c02cfeffc8efad642bfb21a5c6c9d15624a94c",
   "ci": {
     "run_id": 49360841957,
-    "status": "in_progress",
-    "conclusion": null,
+    "status": "completed",
+    "conclusion": "success",
     "url": "https://github.com/UnemployedUncle/McKinseyGraphTemplates/actions/runs/49360841957",
     "steps": {
       "unit_tests": "success",
       "medallion_validate": "success",
-      "render_all": "in_progress",
-      "upload_artifact": "pending"
+      "render_all": "success",
+      "upload_artifact": "success"
     },
-    "artifacts": []
+    "artifacts": [
+      {
+        "id": 16794333577,
+        "name": "chart-previews-and-smoke-tests",
+        "size_in_bytes": 30572690,
+        "expires_at": "2027-01-13T18:33:16Z",
+        "url": "https://github.com/UnemployedUncle/McKinseyGraphTemplates/actions/runs/49360841957/artifacts/16794333577",
+        "digest": "sha256:9ba62aa5ebe3037397fab77aaf8a328b3442ff1145afa88ba2084214ae63fed3"
+      }
+    ]
   },
   "package": {
     "filename": "Consulting_Graph_Template_2026-12-15_PREPARED.zip",
@@ -99,7 +108,7 @@
     "manifest_payload_matches": 3,
     "image_sha256_matches": 6,
     "full_local_repo_validation": false,
-    "full_ci_confirmed": false
+    "full_ci_confirmed": true
   },
   "limitations": [
     "McKinsey recent seven-day candidate SVG/PDF inaccessible; 30-day fallback. p120 panel only, n=112 not fashion-specific, 99% rounded sum retained.",
@@ -108,7 +117,22 @@
     "Full local clone DNS failure; exact medallion snapshot used for isolated validation; old remote index records retained; full CI validation step passed, render pending.",
     "Library ZIP upload AccessDeny; local package verified; artifact not yet available.",
     "No backfill of 15 candidates from Dec 9–13; Dec 9 local candidates not checked this run. McKinsey split_group follows existing remote PDF convention, no old records changed.",
-    "No promotion, approval, model training or rights confirmation; typography and spacing approximate."
+    "No promotion, approval, model training or rights confirmation; typography and spacing approximate.",
+    "Delivery verification: CI render and artifact upload now succeeded; original comparison not repeated. Library upload failure remains; conversation ZIP recovered."
   ],
-  "report_path": "runs/2026-12-15/RUN_REPORT.md"
+  "report_path": "runs/2026-12-15/RUN_REPORT.md",
+  "delivery_status": "report_issued_in_current_delivery_run; notification receipt not independently confirmed",
+  "delivery_verification": {
+    "zip_sha256_match": true,
+    "zip_file_count": 42,
+    "component_sha256_matches": 21,
+    "payload_sha256_matches": 3,
+    "remote_manifest_payload_matches": 3,
+    "image_sha256_matches": 6,
+    "contact_sha256_match": true,
+    "visual_contact_review": true,
+    "remote_ci_success": true,
+    "rerendered": false,
+    "original_comparison_repeated": false
+  }
 }
