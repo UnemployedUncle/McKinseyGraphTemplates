@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-16",
+  "started_at": "2026-12-16T03:13:27+09:00",
+  "local_validated_at": "2026-12-16T03:18:04+09:00",
+  "recorded_at": "2026-12-16T03:25:41+09:00",
+  "prepared_complete": true,
+  "delivery_ready": false,
+  "delivered": false,
+  "counts": {
+    "bronze": 128,
+    "silver": 0,
+    "gold": 0,
+    "original_verified": 61
+  },
+  "new_count": 3,
+  "target_count": 3,
+  "bronze_commit": "97bfe6d684a4752ce5d5d52f739742527d10efd3",
+  "previous_head": "05d7ad9a5202108288846fcd5a6b47cb013cf470",
+  "ci": {
+    "run_id": 49614473905,
+    "status": "in_progress",
+    "conclusion": null,
+    "last_confirmed_step": "unit tests and full medallion validation succeeded; render_all in progress"
+  },
+  "library_archive_status": "upload failed: AccessDeny",
+  "source_render_status": "3/3 verified by agent; human review pending",
+  "bundle_paths": [
+    "bronze/2026-12-16/bain_ai_ma_composition_fig5",
+    "bronze/2026-12-16/bcg_dram_consumption_mix_ex1",
+    "bronze/2026-12-16/mckinsey_fashion_ep_recovery_p126"
+  ],
+  "payload_sha256": {
+    "bronze/2026-12-16/bain_ai_ma_composition_fig5": "c1bf2a24f59eca767b7b1cd5f277e61d7d2756dc1b560bebbc7ccea34658e6f0",
+    "bronze/2026-12-16/bcg_dram_consumption_mix_ex1": "a9c2ca884f8793b1d0ec4b5b66f0066d2541858820b53b93e0ea874d5ab2859f",
+    "bronze/2026-12-16/mckinsey_fashion_ep_recovery_p126": "8aaf75378d78a85301ca57ac72247e6f736247b9382a066f8bdded77bd948134"
+  },
+  "image_sha256": {
+    "artifacts/bain_ai_ma_composition_fig5/neutral.png": "9b3f4752db9c6bce1163e2cf34e65629ae929bdb4363ce17683878c0ea198db3",
+    "artifacts/bain_ai_ma_composition_fig5/source.png": "b7a18e4eeaeeeadd6239e5e320df70a86e65072502f9632284f79c4c78fbfb1a",
+    "artifacts/bcg_dram_consumption_mix_ex1/neutral.png": "93a9787df3894513c162fa7302cee82a3a004cc8307d26b79623eb9d0d91ce8e",
+    "artifacts/bcg_dram_consumption_mix_ex1/source.png": "4e92bb1e1c93c7c8cc38b1a4eb61e82285a5cdbff29e64815ceafd48716342c3",
+    "artifacts/mckinsey_fashion_ep_recovery_p126/neutral.png": "b3102131e680f5a92f4ec2728ed6c7d5b17afe04709be984bd31fdba368daf8c",
+    "artifacts/mckinsey_fashion_ep_recovery_p126/source.png": "0e7554ac6a8e7fa87c6c16965e56eda94e6b3eb8eb742c2387705406434c9661"
+  },
+  "archive": {
+    "name": "Consulting_Graph_Template_2026-12-16_PREPARED.zip",
+    "size_bytes": 829809,
+    "files": 40,
+    "sha256": "deffdd1dfa44bd569f9dedd2ec56f8bcbb5a64d83d292efa2bded92a47bc093b",
+    "persistent_library": false
+  },
+  "limitations": [
+    "Full repository clone unavailable due to DNS; verified exact current script in isolated local workspace and merged script-generated new catalog entries into unchanged remote entries. Full repository CI pending.",
+    "BCG high-resolution exhibit unavailable; official 499x298 image inspected.",
+    "Bain four unlabelled values estimated ±1pp.",
+    "Source titles in records are chart-specific shorthand, not article titles.",
+    "McKinsey chart has metric-specific text in renderer; changing the metric itself requires editing code as well as configuration.",
+    "Prior 15 unposted candidates not included."
+  ]
+}
