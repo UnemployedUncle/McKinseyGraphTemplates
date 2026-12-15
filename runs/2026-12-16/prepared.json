@@ -4,8 +4,8 @@
   "local_validated_at": "2026-12-16T03:18:04+09:00",
   "recorded_at": "2026-12-16T03:25:41+09:00",
   "prepared_complete": true,
-  "delivery_ready": false,
-  "delivered": false,
+  "delivery_ready": true,
+  "delivered": true,
   "counts": {
     "bronze": 128,
     "silver": 0,
@@ -18,9 +18,11 @@
   "previous_head": "05d7ad9a5202108288846fcd5a6b47cb013cf470",
   "ci": {
     "run_id": 49614473905,
-    "status": "in_progress",
-    "conclusion": null,
-    "last_confirmed_step": "unit tests and full medallion validation succeeded; render_all in progress"
+    "status": "completed",
+    "conclusion": "success",
+    "last_confirmed_step": "all validation steps, render_all and artifact upload succeeded",
+    "artifact_id": 16914824860,
+    "artifact_expires_at": "2027-01-14T18:27:33Z"
   },
   "library_archive_status": "upload failed: AccessDeny",
   "source_render_status": "3/3 verified by agent; human review pending",
@@ -56,5 +58,17 @@
     "Source titles in records are chart-specific shorthand, not article titles.",
     "McKinsey chart has metric-specific text in renderer; changing the metric itself requires editing code as well as configuration.",
     "Prior 15 unposted candidates not included."
-  ]
+  ],
+  "delivery_verified_at": "2026-12-16T07:15:11+09:00",
+  "delivery_checks": {
+    "archive_sha256_match": true,
+    "archive_files": 40,
+    "component_sha256_matches": 21,
+    "payload_sha256_matches": 3,
+    "remote_manifest_payload_matches": 3,
+    "image_sha256_matches": 6,
+    "visual_preview_inspected": true,
+    "new_chart_generation": false,
+    "human_review": "pending"
+  }
 }
