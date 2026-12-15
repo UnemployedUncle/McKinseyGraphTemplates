@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "counts": {
-    "bronze": 125,
+    "bronze": 128,
     "silver": 0,
     "gold": 0
   },
@@ -1752,6 +1752,48 @@
       "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
       "figure_ref": "PDF printed page 120 (zero-based page 119), right investor priorities panel",
       "key_message": "투자자 최우선 응답은 가치제안 54%, 기업전략 21%로 차이가 크다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261216_bain_ai_ma_composition_fig5",
+      "tier": "bronze",
+      "path": "bronze/2026-12-16/bain_ai_ma_composition_fig5",
+      "contract": "render-v1",
+      "payload_sha256": "c1bf2a24f59eca767b7b1cd5f277e61d7d2756dc1b560bebbc7ccea34658e6f0",
+      "human_review": "pending",
+      "source_url": "https://www.bain.com/insights/looking-back-m-and-a-report-2027/",
+      "figure_ref": "Figure 5",
+      "key_message": "AI 인프라 거래가 AI 관련 M&A 건수의 57%, 거래액의 70%를 차지했다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261216_bcg_dram_consumption_mix_ex1",
+      "tier": "bronze",
+      "path": "bronze/2026-12-16/bcg_dram_consumption_mix_ex1",
+      "contract": "render-v1",
+      "payload_sha256": "a9c2ca884f8793b1d0ec4b5b66f0066d2541858820b53b93e0ea874d5ab2859f",
+      "human_review": "pending",
+      "source_url": "https://www.bcg.com/publications/2026/dram-memory-chip-shortage-response",
+      "figure_ref": "Exhibit 1",
+      "key_message": "데이터 처리용 DRAM 비중은 2024년 44%에서 2030년 59%로 증가할 전망이다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261216_mckinsey_fashion_ep_recovery_p126",
+      "tier": "bronze",
+      "path": "bronze/2026-12-16/mckinsey_fashion_ep_recovery_p126",
+      "contract": "render-v1",
+      "payload_sha256": "8aaf75378d78a85301ca57ac72247e6f736247b9382a066f8bdded77bd948134",
+      "human_review": "pending",
+      "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+      "figure_ref": "PDF printed page 126 (zero-based page 125), right economic profit panel",
+      "key_message": "2025년 경제적 이익 지수가 91에서 97로 반등했지만 2021년 기준 100에는 못 미쳤다.",
       "historical_agent_status": "verified",
       "historical_agent_score": 4.57,
       "training_eligible": false

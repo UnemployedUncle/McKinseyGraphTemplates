@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261216_bain_ai_ma_composition_fig5",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-15T18:18:02.615213+00:00",
+  "source_url": "https://www.bain.com/insights/looking-back-m-and-a-report-2027/",
+  "figure_ref": "Figure 5",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "validation.json": "bcff7a0e0169c51b7dc2dc7f28c89e471e0b00e67c3378121dbb039bbd57d846",
+    "requirements.txt": "977885e13b189ea9e7a1b185f9eb7bfa710f54368ce819dbda1dc7f2472922fb",
+    "card.md": "2c433a6a6493718831efdf921c72319c19b1fce3fa07d5c31beaeda7e7245f9e",
+    "data.csv": "ba11e8ca604c3875639cb535a126453d1591f8bb9ab27e26f35a8a6493bed5c5",
+    "chart.py": "06a9fe5ddcca37f69b410257894fb29c6a166e1f03a34204d8dfd0f6a97202c9",
+    "config.json": "ea73a0fb3e7b9e306bfa00510d970af3a56dbc93084186981556fd14895e9e9d",
+    "record.json": "6cb628ba890807bee72c891aa8e153f3e4e5dcab352e6f13ee09f9f71dba682e"
+  },
+  "payload_sha256": "c1bf2a24f59eca767b7b1cd5f277e61d7d2756dc1b560bebbc7ccea34658e6f0"
+}

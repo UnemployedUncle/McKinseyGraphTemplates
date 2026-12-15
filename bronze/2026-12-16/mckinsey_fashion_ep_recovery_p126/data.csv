@@ -1,0 +1,7 @@
+period,low,high,index_label,index_provenance,yoy_label,yoy_low,yoy_high,yoy_provenance,margin_label,margin_low,margin_high,margin_provenance,forecast,unit,denominator
+2021,100,100,100,reported,,,,missing,12.9,12.9,12.9,reported,0,index_2021_100; percent,368 listed companies
+2022,95,95,95,reported,-5,-5.0,-5.0,reported,12.5,12.5,12.5,reported,0,index_2021_100; percent,368 listed companies
+2023,100,100,100,reported,+6,6.0,6.0,reported,12.8,12.8,12.8,reported,0,index_2021_100; percent,368 listed companies
+2024,91,91,91,reported,-9,-9.0,-9.0,reported,12.5,12.5,12.5,reported,0,index_2021_100; percent,368 listed companies
+2025,97,97,97,reported,+6,6.0,6.0,reported,12.6,12.6,12.6,reported,0,index_2021_100; percent,368 listed companies
+2026E,100,104,100-104,reported,+3 to +7,3.0,7.0,reported,12.7 to 12.9,12.7,12.9,reported,1,index_2021_100; percent,368 listed companies

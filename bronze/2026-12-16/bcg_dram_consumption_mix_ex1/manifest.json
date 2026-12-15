@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261216_bcg_dram_consumption_mix_ex1",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-15T18:18:02.625059+00:00",
+  "source_url": "https://www.bcg.com/publications/2026/dram-memory-chip-shortage-response",
+  "figure_ref": "Exhibit 1",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "validation.json": "95145680a378d9729ff784600187dd47f95b41be9a94dbfed79bcdaf7d184bdd",
+    "requirements.txt": "977885e13b189ea9e7a1b185f9eb7bfa710f54368ce819dbda1dc7f2472922fb",
+    "card.md": "d5a42e02a2b5ef2ccf7d3d5559610e30abae85dc81c7fd789187597dc7fffc72",
+    "data.csv": "0a76417054ead6c831fdf0dd7cf17baacbc3bdb082088a8b3a6105bc91134739",
+    "chart.py": "06a9fe5ddcca37f69b410257894fb29c6a166e1f03a34204d8dfd0f6a97202c9",
+    "config.json": "c5ff054cf099e5b398e36c8222f06310fd62b0565465f19582b83e53de18a158",
+    "record.json": "4479e0eb36503efde5de02832f9149a424e0afcbd5a4c431fd9a608b4ee0926c"
+  },
+  "payload_sha256": "a9c2ca884f8793b1d0ec4b5b66f0066d2541858820b53b93e0ea874d5ab2859f"
+}
