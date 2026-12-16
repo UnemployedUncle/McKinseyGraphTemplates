@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-17",
+  "started_at": "2026-12-17T03:15:16+09:00",
+  "local_validated_at": "2026-12-17T03:20:19+09:00",
+  "recorded_at": "2026-12-17T03:26:31+09:00",
+  "prepared_complete": true,
+  "delivery_ready": false,
+  "delivered": false,
+  "counts": {
+    "bronze": 131,
+    "silver": 0,
+    "gold": 0,
+    "original_verified": 64
+  },
+  "new_count": 3,
+  "target_count": 3,
+  "bronze_commit": "e16962321382cd5c6c35f04061f741846dcbff7e",
+  "previous_head": "a44469d274310a1039f9d7596926363a78e32dfd",
+  "ci": {
+    "run_id": 49871547608,
+    "status": "in_progress",
+    "conclusion": null,
+    "last_confirmed_step": "Repository unit tests and medallion validate succeeded; render_all in progress; artifact upload pending."
+  },
+  "library_archive_status": "upload failed: AccessDeny",
+  "source_render_status": "3/3 verified by agent; human review pending",
+  "bundle_paths": [
+    "bronze/2026-12-17/bain_ma_megadeal_industry_fig4",
+    "bronze/2026-12-17/bcg_ai_shopping_market_funnel_ex2",
+    "bronze/2026-12-17/mckinsey_fashion_ep_drivers_p128"
+  ],
+  "payload_sha256": {
+    "bronze/2026-12-17/bain_ma_megadeal_industry_fig4": "d78d6ed3664c2672d736707b4dab9fba872dfd6562f3e6a784163987f71b9054",
+    "bronze/2026-12-17/bcg_ai_shopping_market_funnel_ex2": "c1f22380967278d214b7ed2ce87ab818cfcb8ccccf8432239035de16af10971e",
+    "bronze/2026-12-17/mckinsey_fashion_ep_drivers_p128": "463cb9e3f72925dd39075a7538e225d81a809644cb48518743490b42be7794ed"
+  },
+  "image_sha256": {
+    "artifacts/bain_ma_megadeal_industry_fig4/neutral.png": "bcbb4ab1caa6f65785e6775c90e738ffa3bdcc18b8cabefe62bce09a8948a972",
+    "artifacts/bain_ma_megadeal_industry_fig4/source.png": "260e66e5e0211066ff656ba1ec70bf829ec2520b8a68627e391bd82bb464c00d",
+    "artifacts/bcg_ai_shopping_market_funnel_ex2/neutral.png": "ca226ab252e6c842526473ced43277ce443ee6b77b06b52f43f3ae887b714d7e",
+    "artifacts/bcg_ai_shopping_market_funnel_ex2/source.png": "5eae4d19aaa3e3984ba858302ccb1c7272a50e042be658ffb8af94fdc4b54951",
+    "artifacts/mckinsey_fashion_ep_drivers_p128/neutral.png": "b7da58e8f1b74805144fab07a095effe1923334721ad4c6412740abdd61dc706",
+    "artifacts/mckinsey_fashion_ep_drivers_p128/source.png": "6fd73c6e586597eea06b014972e49b984d00d7e06882d033103c5def7fec324f"
+  },
+  "archive": {
+    "name": "Consulting_Graph_Template_2026-12-17_PREPARED.zip",
+    "size_bytes": 1078680,
+    "files": 41,
+    "sha256": "042b8e976d58280a1eca8fb68623936299a4ea667dff624abd2fc2e407ba7af0",
+    "persistent_library": false
+  },
+  "limitations": [
+    "Full repository clone DNS failed; exact current medallion script used for isolated ingest and validation. Existing remote catalog entries preserved and new script-generated entries merged; repository CI unit tests and validate passed.",
+    "McKinsey latest SVGZ/PDF unavailable; 30-day source selected. Bubble scale and matrix shades approximate; no causal decomposition.",
+    "BCG newer Nigeria exhibit low-resolution unreadable; selected Dec 10 Exhibit 2 official 499×295 image. Conditional rates computed from rounded displayed rates.",
+    "Bain 27 component values digitized ±$10B; not exact reported values. Interactive chart not reproduced.",
+    "Initial local test import created __pycache__ in Bronze; removed and blocked bytecode writes. Isolated validation and independent archive tests passed.",
+    "Prior 15 unposted candidates not included.",
+    "Library archive upload denied; local package verified but accessibility at next run not confirmed. CI rendering and image upload not yet confirmed. ZIP catalog is isolated (3 entries), not replacement for full remote catalog."
+  ]
+}
