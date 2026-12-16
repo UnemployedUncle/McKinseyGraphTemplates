@@ -4,8 +4,8 @@
   "local_validated_at": "2026-12-17T03:20:19+09:00",
   "recorded_at": "2026-12-17T03:26:31+09:00",
   "prepared_complete": true,
-  "delivery_ready": false,
-  "delivered": false,
+  "delivery_ready": true,
+  "delivered": true,
   "counts": {
     "bronze": 131,
     "silver": 0,
@@ -18,9 +18,12 @@
   "previous_head": "a44469d274310a1039f9d7596926363a78e32dfd",
   "ci": {
     "run_id": 49871547608,
-    "status": "in_progress",
-    "conclusion": null,
-    "last_confirmed_step": "Repository unit tests and medallion validate succeeded; render_all in progress; artifact upload pending."
+    "status": "completed",
+    "conclusion": "success",
+    "last_confirmed_step": "Repository unit tests, medallion validate, render_all and artifact upload succeeded.",
+    "artifact_id": 17033868571,
+    "artifact_size_bytes": 32088454,
+    "artifact_expires_at": "2027-01-15T18:29:45Z"
   },
   "library_archive_status": "upload failed: AccessDeny",
   "source_render_status": "3/3 verified by agent; human review pending",
@@ -57,5 +60,25 @@
     "Initial local test import created __pycache__ in Bronze; removed and blocked bytecode writes. Isolated validation and independent archive tests passed.",
     "Prior 15 unposted candidates not included.",
     "Library archive upload denied; local package verified but accessibility at next run not confirmed. CI rendering and image upload not yet confirmed. ZIP catalog is isolated (3 entries), not replacement for full remote catalog."
-  ]
+  ],
+  "delivery_checked_at": "2026-12-17T07:18:32+09:00",
+  "delivery_verification": {
+    "archive_sha256_match": true,
+    "archive_zip_integrity_passed": true,
+    "archive_files": 41,
+    "component_sha256_matched": 21,
+    "payload_sha256_matched": 3,
+    "remote_manifest_matched": 3,
+    "image_sha256_matched": 6,
+    "images_visually_checked": true,
+    "archive_accessible_at_delivery": true,
+    "catalog_counts_verified": true,
+    "source_figure_exact_matches": [
+      1,
+      1,
+      1
+    ],
+    "new_chart_experiments": false,
+    "human_review": "pending"
+  }
 }
