@@ -1,0 +1,40 @@
+{
+  "execution_commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200"
+  ],
+  "python": "3.13.5",
+  "matplotlib": "3.10.8",
+  "pandas": "2.2.3",
+  "render_passed": true,
+  "original_comparison_passed": true,
+  "fidelity_score": 4.57,
+  "validation_status": "verified",
+  "iterations": 2,
+  "human_review": "pending",
+  "diff_notes": "원본 499×295 이미지 확인; 상세 설문 각주·아이콘·타이포그래피 근사. 패널별 조건부 비율은 공개값에서 계산.",
+  "failed_initial_attempts": 0,
+  "score_by_criterion": {
+    "type": 5,
+    "data_order": 5,
+    "axes": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 4,
+    "title_legend": 4,
+    "proportion_margins": 4
+  },
+  "score_reasons": [
+    "Two aligned horizontal bar panels",
+    "6 published shares and 4 displayed ratios match",
+    "Same linear scale and stage order",
+    "Green bars and light divider match",
+    "Arrow icon and annotations simplified",
+    "Title shortened; panel headings match",
+    "Source raster small; notes and margins approximate"
+  ],
+  "data_checks_passed": true,
+  "reuse_test_passed": true,
+  "image_checks_passed": true,
+  "notes": "Two successful renders; title positioning adjusted; both final PNGs visually inspected.",
+  "source_image_reference": "Exhibit 2, official 499×295 image, https://www.bcg.com/publications/2026/how-consumers-use-ai-to-shop-and-buy"
+}

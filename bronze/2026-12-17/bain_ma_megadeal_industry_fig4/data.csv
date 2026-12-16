@@ -1,0 +1,79 @@
+category,metric,value,unit,period,denominator,provenance,calculation
+"Energy and
+natural resources",total,487,USD billion,2024,announced strategic deal value,reported,
+"Energy and
+natural resources",megadeal,123,USD billion,2024,announced strategic deal value,digitized_estimate,"1000px thumbnail y: top=237, boundary=292, baseline=455; total*(boundary-top)/(455-top); ±10 USD billion (bounded by [0,total])"
+"Energy and
+natural resources",total,561,USD billion,2025,announced strategic deal value,reported,
+"Energy and
+natural resources",megadeal,146,USD billion,2025,announced strategic deal value,digitized_estimate,"1000px thumbnail y: top=205, boundary=270, baseline=455; total*(boundary-top)/(455-top); ±10 USD billion (bounded by [0,total])"
+"Energy and
+natural resources",total,719,USD billion,2026,announced strategic deal value,reported,
+"Energy and
+natural resources",megadeal,302,USD billion,2026,announced strategic deal value,digitized_estimate,"1000px thumbnail y: top=134, boundary=269, baseline=455; total*(boundary-top)/(455-top); ±10 USD billion (bounded by [0,total])"
+Technology,total,266,USD billion,2024,announced strategic deal value,reported,
+Technology,megadeal,59,USD billion,2024,announced strategic deal value,digitized_estimate,"1000px thumbnail y: top=337, boundary=363, baseline=455; total*(boundary-top)/(455-top); ±10 USD billion (bounded by [0,total])"
+Technology,total,486,USD billion,2025,announced strategic deal value,reported,
+Technology,megadeal,132,USD billion,2025,announced strategic deal value,digitized_estimate,"1000px thumbnail y: top=237, boundary=296, baseline=455; total*(boundary-top)/(455-top); ±10 USD billion (bounded by [0,total])"
+Technology,total,610,USD billion,2026,announced strategic deal value,reported,
+Technology,megadeal,197,USD billion,2026,announced strategic deal value,digitized_estimate,"1000px thumbnail y: top=183, boundary=271, baseline=455; total*(boundary-top)/(455-top); ±10 USD billion (bounded by [0,total])"
+Industrials,total,379,USD billion,2024,announced strategic deal value,reported,
+Industrials,megadeal,108,USD billion,2024,announced strategic deal value,digitized_estimate,"1000px thumbnail y: top=286, boundary=334, baseline=455; total*(boundary-top)/(455-top); ±10 USD billion (bounded by [0,total])"
+Industrials,total,616,USD billion,2025,announced strategic deal value,reported,
+Industrials,megadeal,231,USD billion,2025,announced strategic deal value,digitized_estimate,"1000px thumbnail y: top=180, boundary=283, baseline=455; total*(boundary-top)/(455-top); ±10 USD billion (bounded by [0,total])"
+Industrials,total,538,USD billion,2026,announced strategic deal value,reported,
+Industrials,megadeal,204,USD billion,2026,announced strategic deal value,digitized_estimate,"1000px thumbnail y: top=215, boundary=306, baseline=455; total*(boundary-top)/(455-top); ±10 USD billion (bounded by [0,total])"
+"Healthcare and
+life sciences",total,230,USD billion,2024,announced strategic deal value,reported,
+"Healthcare and
+life sciences",megadeal,43,USD billion,2024,announced strategic deal value,digitized_estimate,"1000px thumbnail y: top=353, boundary=372, baseline=455; total*(boundary-top)/(455-top); ±10 USD billion (bounded by [0,total])"
+"Healthcare and
+life sciences",total,306,USD billion,2025,announced strategic deal value,reported,
+"Healthcare and
+life sciences",megadeal,79,USD billion,2025,announced strategic deal value,digitized_estimate,"1000px thumbnail y: top=319, boundary=354, baseline=455; total*(boundary-top)/(455-top); ±10 USD billion (bounded by [0,total])"
+"Healthcare and
+life sciences",total,423,USD billion,2026,announced strategic deal value,reported,
+"Healthcare and
+life sciences",megadeal,83,USD billion,2026,announced strategic deal value,digitized_estimate,"1000px thumbnail y: top=267, boundary=304, baseline=455; total*(boundary-top)/(455-top); ±10 USD billion (bounded by [0,total])"
+"Financial
+services",total,225,USD billion,2024,announced strategic deal value,reported,
+"Financial
+services",megadeal,54,USD billion,2024,announced strategic deal value,digitized_estimate,"1000px thumbnail y: top=355, boundary=379, baseline=455; total*(boundary-top)/(455-top); ±10 USD billion (bounded by [0,total])"
+"Financial
+services",total,348,USD billion,2025,announced strategic deal value,reported,
+"Financial
+services",megadeal,99,USD billion,2025,announced strategic deal value,digitized_estimate,"1000px thumbnail y: top=300, boundary=344, baseline=455; total*(boundary-top)/(455-top); ±10 USD billion (bounded by [0,total])"
+"Financial
+services",total,327,USD billion,2026,announced strategic deal value,reported,
+"Financial
+services",megadeal,101,USD billion,2026,announced strategic deal value,digitized_estimate,"1000px thumbnail y: top=310, boundary=355, baseline=455; total*(boundary-top)/(455-top); ±10 USD billion (bounded by [0,total])"
+Retail,total,82,USD billion,2024,announced strategic deal value,reported,
+Retail,megadeal,0,USD billion,2024,announced strategic deal value,digitized_estimate,"1000px thumbnail y: top=419, boundary=419, baseline=455; total*(boundary-top)/(455-top); ±10 USD billion (bounded by [0,total])"
+Retail,total,90,USD billion,2025,announced strategic deal value,reported,
+Retail,megadeal,0,USD billion,2025,announced strategic deal value,digitized_estimate,"1000px thumbnail y: top=415, boundary=415, baseline=455; total*(boundary-top)/(455-top); ±10 USD billion (bounded by [0,total])"
+Retail,total,180,USD billion,2026,announced strategic deal value,reported,
+Retail,megadeal,90,USD billion,2026,announced strategic deal value,digitized_estimate,"1000px thumbnail y: top=375, boundary=415, baseline=455; total*(boundary-top)/(455-top); ±10 USD billion (bounded by [0,total])"
+Telecom,total,114,USD billion,2024,announced strategic deal value,reported,
+Telecom,megadeal,21,USD billion,2024,announced strategic deal value,digitized_estimate,"1000px thumbnail y: top=405, boundary=414, baseline=455; total*(boundary-top)/(455-top); ±10 USD billion (bounded by [0,total])"
+Telecom,total,150,USD billion,2025,announced strategic deal value,reported,
+Telecom,megadeal,102,USD billion,2025,announced strategic deal value,digitized_estimate,"1000px thumbnail y: top=389, boundary=434, baseline=455; total*(boundary-top)/(455-top); ±10 USD billion (bounded by [0,total])"
+Telecom,total,120,USD billion,2026,announced strategic deal value,reported,
+Telecom,megadeal,76,USD billion,2026,announced strategic deal value,digitized_estimate,"1000px thumbnail y: top=401, boundary=435, baseline=455; total*(boundary-top)/(455-top); ±10 USD billion (bounded by [0,total])"
+"Consumer
+products",total,103,USD billion,2024,announced strategic deal value,reported,
+"Consumer
+products",megadeal,34,USD billion,2024,announced strategic deal value,digitized_estimate,"1000px thumbnail y: top=409, boundary=424, baseline=455; total*(boundary-top)/(455-top); ±10 USD billion (bounded by [0,total])"
+"Consumer
+products",total,159,USD billion,2025,announced strategic deal value,reported,
+"Consumer
+products",megadeal,69,USD billion,2025,announced strategic deal value,digitized_estimate,"1000px thumbnail y: top=384, boundary=415, baseline=455; total*(boundary-top)/(455-top); ±10 USD billion (bounded by [0,total])"
+"Consumer
+products",total,108,USD billion,2026,announced strategic deal value,reported,
+"Consumer
+products",megadeal,45,USD billion,2026,announced strategic deal value,digitized_estimate,"1000px thumbnail y: top=407, boundary=427, baseline=455; total*(boundary-top)/(455-top); ±10 USD billion (bounded by [0,total])"
+Media,total,46,USD billion,2024,announced strategic deal value,reported,
+Media,megadeal,0,USD billion,2024,announced strategic deal value,digitized_estimate,"1000px thumbnail y: top=435, boundary=435, baseline=455; total*(boundary-top)/(455-top); ±10 USD billion (bounded by [0,total])"
+Media,total,45,USD billion,2025,announced strategic deal value,reported,
+Media,megadeal,0,USD billion,2025,announced strategic deal value,digitized_estimate,"1000px thumbnail y: top=435, boundary=435, baseline=455; total*(boundary-top)/(455-top); ±10 USD billion (bounded by [0,total])"
+Media,total,102,USD billion,2026,announced strategic deal value,reported,
+Media,megadeal,27,USD billion,2026,announced strategic deal value,digitized_estimate,"1000px thumbnail y: top=409, boundary=421, baseline=455; total*(boundary-top)/(455-top); ±10 USD billion (bounded by [0,total])"

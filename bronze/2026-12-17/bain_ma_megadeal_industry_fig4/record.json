@@ -1,0 +1,33 @@
+{
+  "source_url": "https://www.bain.com/insights/looking-back-m-and-a-report-2027/",
+  "source_title": "Look Back at M&A in 2026: What the Year Taught Us about the State of M&A",
+  "publication_date": "2026-12-14",
+  "collection_date": "2026-12-17",
+  "figure_ref": "Figure 4",
+  "chart_key": "bain_ma_megadeal_industry_fig4",
+  "business_context": "산업별 거래액 및 대형 거래 기여 분석",
+  "key_message": "2026년 11월 15일까지 에너지·자원과 기술 분야의 전략적 거래액은 전년보다 늘었으며 대형 거래의 기여가 두드러진다.",
+  "chart_type": "grouped_stack",
+  "insight_type": "Grouped composition and time comparison",
+  "encoding": "x=산업, 그룹 내 연도 순서, y=USD billions, 회색 명암=연도, 적색=대형 거래 부분, 총액 직접 레이블, 공통 영점.",
+  "data_spec": {
+    "source": "Dealogic, Bain analysis",
+    "period": "2024, 2025, 2026 through November 15",
+    "denominator": "strategic deal value by industry and year",
+    "unit": "USD billion",
+    "provenance": "data.csv, value-level"
+  },
+  "data_recipe": "동일 날짜까지 발표된 전략 거래를 산업별 분류 → 연도별 총액 합산 → 거래액 >10B 조건으로 대형 거래액 집계 → 나머지=총액−대형 거래액 → 그룹 누적 막대.",
+  "message_conditions": "2024–2026 모두 11월 15일까지; 명목 USD, 발표 거래, 기업 M&A와 PE add-on 포함, 부동산·서비스 제외. 대형 거래 세부액은 도형 추정이며 정밀 비교 불가. 원시 거래 미공개.",
+  "design_moves": "x=산업, 그룹 내 연도 순서, y=USD billions, 회색 명암=연도, 적색=대형 거래 부분, 총액 직접 레이블, 공통 영점.",
+  "diff_notes": "총액 27개 공개값; 대형 거래액 27개 판독 추정 ±10B, 나머지 계산. 1000×513 썸네일 기준; 인터랙티브 기능, 정확한 색·글꼴 미복제.",
+  "split_group": "https://www.bain.com/insights/looking-back-m-and-a-report-2027/",
+  "human_review": "pending",
+  "training_eligible": false,
+  "training_pair": {
+    "instruction": "Recreate the identified quantitative figure with the accompanying exact input and configurable matplotlib renderer.",
+    "response": "Use the accompanying chart.py, data.csv, and config.json verbatim; pip install -r requirements.txt; python chart.py --theme source --output source.png --dpi 200; repeat with neutral. Read data.csv provenance for estimates and limitations."
+  },
+  "validation_status": "verified",
+  "fidelity_score": 4.57
+}

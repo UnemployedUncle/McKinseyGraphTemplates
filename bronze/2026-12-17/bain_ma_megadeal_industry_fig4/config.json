@@ -1,0 +1,63 @@
+{
+  "THEME": {
+    "source": {
+      "palette": [
+        "#D0D0CE",
+        "#A2A2A1",
+        "#777777",
+        "#CC0000"
+      ],
+      "background": "#FFFFFF",
+      "text": "#202B2B",
+      "muted": "#666666",
+      "line": "#C7CCCA"
+    },
+    "neutral": {
+      "palette": [
+        "#D5DFDA",
+        "#A6BBB1",
+        "#78928A",
+        "#387E67"
+      ],
+      "background": "#FFFFFF",
+      "text": "#202B2B",
+      "muted": "#666666",
+      "line": "#C7CCCA"
+    }
+  },
+  "CONTEXT": {
+    "kind": "grouped_stack",
+    "categories": [
+      "Energy and\nnatural resources",
+      "Technology",
+      "Industrials",
+      "Healthcare and\nlife sciences",
+      "Financial\nservices",
+      "Retail",
+      "Telecom",
+      "Consumer\nproducts",
+      "Media"
+    ],
+    "years": [
+      2024,
+      2025,
+      2026
+    ],
+    "bar_width": 0.29,
+    "group_spacing": 1.2,
+    "legend": "Value from deals > $10B (estimated)",
+    "figsize": [
+      15,
+      7.3
+    ],
+    "margins": {
+      "left": 0.035,
+      "right": 0.985,
+      "top": 0.78,
+      "bottom": 0.19
+    },
+    "title_size": 16,
+    "title": "Strategic deal value by industry, all years through November 15",
+    "footnote": "Source: Dealogic; Bain analysis. USD billions; excludes real estate and services. Red segments are digitized estimates (±$10B), not exact published values."
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "THEME": {
+    "source": {
+      "palette": [
+        "#0B496F",
+        "#F0F0F0",
+        "#D6ECF9",
+        "#71BDEC",
+        "#E6EFF7",
+        "#B1DBF3"
+      ],
+      "background": "#FFFFFF",
+      "text": "#202B2B",
+      "muted": "#666666",
+      "line": "#C7CCCA"
+    },
+    "neutral": {
+      "palette": [
+        "#356C66",
+        "#E5E5E5",
+        "#DDEDE7",
+        "#89B8A9",
+        "#F0F4F1",
+        "#B6D6C9"
+      ],
+      "background": "#FFFFFF",
+      "text": "#202B2B",
+      "muted": "#666666",
+      "line": "#C7CCCA"
+    }
+  },
+  "CONTEXT": {
+    "kind": "matrix",
+    "categories": [
+      "Luxury",
+      "Affordable\nluxury",
+      "Premium/\nbridge",
+      "Mid-market",
+      "Value"
+    ],
+    "metrics": [
+      "revenue_growth",
+      "profitability_growth",
+      "capital_intensity_change",
+      "ep_change"
+    ],
+    "metric_labels": [
+      "Revenue\nshare (%)",
+      "Revenue\ngrowth (%)",
+      "Profitability\nchange (pp)",
+      "Capital intensity\nchange (pp)",
+      "EP change\n(2021=100)"
+    ],
+    "impact_sign": [
+      1,
+      1,
+      1
+    ],
+    "strong_threshold": [
+      10,
+      1,
+      1
+    ],
+    "suffixes": [
+      "%",
+      "pp",
+      "pp",
+      ""
+    ],
+    "bubble_scale": 40,
+    "small_bubble_threshold": 4,
+    "groups": [
+      {
+        "start": 0,
+        "end": 1,
+        "label": "Luxury"
+      },
+      {
+        "start": 2,
+        "end": 4,
+        "label": "Fashion"
+      }
+    ],
+    "legend": [
+      "Positive impact on EP",
+      "Negative impact on EP"
+    ],
+    "figsize": [
+      10.5,
+      7.2
+    ],
+    "margins": {
+      "left": 0.035,
+      "right": 0.985,
+      "top": 0.78,
+      "bottom": 0.12
+    },
+    "title_size": 14,
+    "title": "Economic profit by value segment, 2024–2025",
+    "footnote": "Source: McKinsey Global Fashion Index. Profitability: NOPAT; capital intensity: average invested capital × WACC.\nRevenue shares for 2025; EP change shown on 2021=100 index basis. Colors follow the published impact convention."
+  }
+}

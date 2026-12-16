@@ -1,0 +1,40 @@
+{
+  "execution_commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200"
+  ],
+  "python": "3.13.5",
+  "matplotlib": "3.10.8",
+  "pandas": "2.2.3",
+  "render_passed": true,
+  "original_comparison_passed": true,
+  "fidelity_score": 4.57,
+  "validation_status": "verified",
+  "iterations": 2,
+  "human_review": "pending",
+  "diff_notes": "우측 정량 패널만 재현; 원의 정확한 면적 스케일, 글꼴, 제목과 각주 근사. 원본 셀 명암의 연속 강도는 단순화.",
+  "failed_initial_attempts": 1,
+  "score_by_criterion": {
+    "type": 5,
+    "data_order": 5,
+    "axes": 5,
+    "color_emphasis": 4,
+    "labels_annotations": 5,
+    "title_legend": 4,
+    "proportion_margins": 4
+  },
+  "score_reasons": [
+    "Bubble matrix and grouped bands preserved",
+    "25 published cells match",
+    "No quantitative axes, correct columns and signs",
+    "Source direction retained; shades and bubble sizing approximate",
+    "Direct labels and signs match",
+    "Panel title and legend shortened",
+    "Spacing, typography and area scale approximate"
+  ],
+  "data_checks_passed": true,
+  "reuse_test_passed": true,
+  "image_checks_passed": true,
+  "notes": "Source and neutral PNG inspected visually; title/legend overlap corrected in second successful render. Initial matrix IndexError fixed before successful rendering.",
+  "source_image_reference": "PDF printed p128, screenshot zero-based p127"
+}

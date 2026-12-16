@@ -1,0 +1,40 @@
+{
+  "execution_commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200"
+  ],
+  "python": "3.13.5",
+  "matplotlib": "3.10.8",
+  "pandas": "2.2.3",
+  "render_passed": true,
+  "original_comparison_passed": true,
+  "fidelity_score": 4.57,
+  "validation_status": "verified",
+  "iterations": 2,
+  "human_review": "pending",
+  "diff_notes": "총액 27개 공개값; 대형 거래액 27개 판독 추정 ±10B, 나머지 계산. 1000×513 썸네일 기준; 인터랙티브 기능, 정확한 색·글꼴 미복제.",
+  "failed_initial_attempts": 0,
+  "score_by_criterion": {
+    "type": 5,
+    "data_order": 4,
+    "axes": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 5,
+    "title_legend": 4,
+    "proportion_margins": 4
+  },
+  "score_reasons": [
+    "Grouped stacked columns preserved",
+    "27 totals match; 27 component values digitized, not exact",
+    "Common zero and hidden numeric axis match",
+    "Three gray shades and red megadeal accent",
+    "Total labels and industry order match",
+    "Legend marks estimates; title shortened",
+    "Group widths and margins approximate"
+  ],
+  "data_checks_passed": true,
+  "reuse_test_passed": true,
+  "image_checks_passed": true,
+  "notes": "Two successful renders; title positioning adjusted; both final PNGs visually inspected.",
+  "source_image_reference": "Figure 4, https://public.flourish.studio/story/3874589/thumbnail"
+}

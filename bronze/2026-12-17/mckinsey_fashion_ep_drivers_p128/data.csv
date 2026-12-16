@@ -1,0 +1,36 @@
+category,metric,value,unit,period,denominator,provenance,calculation
+Luxury,revenue_share,16,percent,2024–2025,industry revenue 2025,reported,
+Luxury,revenue_growth,-0.3,percent,2024–2025,segment revenue 2024,reported,
+Luxury,profitability_growth,-0.3,percentage points,2024–2025,segment profitability,reported,
+Luxury,capital_intensity_change,0.2,percentage points,2024–2025,segment capital intensity,reported,
+Luxury,ep_change,-2,index points,2024–2025,EP index 2021=100,reported,
+"Affordable
+luxury",revenue_share,1,percent,2024–2025,industry revenue 2025,reported,
+"Affordable
+luxury",revenue_growth,15,percent,2024–2025,segment revenue 2024,reported,
+"Affordable
+luxury",profitability_growth,-0.2,percentage points,2024–2025,segment profitability,reported,
+"Affordable
+luxury",capital_intensity_change,-0.9,percentage points,2024–2025,segment capital intensity,reported,
+"Affordable
+luxury",ep_change,1,index points,2024–2025,EP index 2021=100,reported,
+"Premium/
+bridge",revenue_share,26,percent,2024–2025,industry revenue 2025,reported,
+"Premium/
+bridge",revenue_growth,3.7,percent,2024–2025,segment revenue 2024,reported,
+"Premium/
+bridge",profitability_growth,0.4,percentage points,2024–2025,segment profitability,reported,
+"Premium/
+bridge",capital_intensity_change,0.1,percentage points,2024–2025,segment capital intensity,reported,
+"Premium/
+bridge",ep_change,2,index points,2024–2025,EP index 2021=100,reported,
+Mid-market,revenue_share,45,percent,2024–2025,industry revenue 2025,reported,
+Mid-market,revenue_growth,4.8,percent,2024–2025,segment revenue 2024,reported,
+Mid-market,profitability_growth,0.1,percentage points,2024–2025,segment profitability,reported,
+Mid-market,capital_intensity_change,0,percentage points,2024–2025,segment capital intensity,reported,
+Mid-market,ep_change,3,index points,2024–2025,EP index 2021=100,reported,
+Value,revenue_share,12,percent,2024–2025,industry revenue 2025,reported,
+Value,revenue_growth,6.8,percent,2024–2025,segment revenue 2024,reported,
+Value,profitability_growth,0.4,percentage points,2024–2025,segment profitability,reported,
+Value,capital_intensity_change,0.1,percentage points,2024–2025,segment capital intensity,reported,
+Value,ep_change,2,index points,2024–2025,EP index 2021=100,reported,

@@ -1,0 +1,61 @@
+{
+  "THEME": {
+    "source": {
+      "palette": [
+        "#1BBE61"
+      ],
+      "background": "#FFFFFF",
+      "text": "#202B2B",
+      "muted": "#666666",
+      "line": "#C7CCCA"
+    },
+    "neutral": {
+      "palette": [
+        "#357D68"
+      ],
+      "background": "#FFFFFF",
+      "text": "#202B2B",
+      "muted": "#666666",
+      "line": "#C7CCCA"
+    }
+  },
+  "CONTEXT": {
+    "kind": "paired_funnel",
+    "categories": [
+      "Used AI in a purchase\njourney in the past year",
+      "Use AI for at least half\nof their purchases",
+      "Bought what AI\nrecommended"
+    ],
+    "markets": [
+      "Developed markets",
+      "Developing markets"
+    ],
+    "market_notes": [
+      "France, Germany, Italy, Japan,\nSouth Korea, Sweden, UK, US",
+      "Brazil, China, India, Turkey"
+    ],
+    "panel_x": [
+      33,
+      66
+    ],
+    "bar_scale": 0.54,
+    "divider_x": 62,
+    "ratio_labels": [
+      "of AI users",
+      "of regular users"
+    ],
+    "figsize": [
+      10,
+      6
+    ],
+    "margins": {
+      "left": 0.045,
+      "right": 0.97,
+      "top": 0.78,
+      "bottom": 0.18
+    },
+    "title_size": 15,
+    "title": "Developing markets lead across the AI purchase journey",
+    "footnote": "Share of all consumers surveyed (%). BCG Center for Customer Insight survey, 2026 (n=13,189;\ndeveloped n=8,862; developing n=4,327). Conditional rates use rounded displayed shares."
+  }
+}
