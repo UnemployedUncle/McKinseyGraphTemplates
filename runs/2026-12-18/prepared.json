@@ -4,8 +4,8 @@
   "local_validated_at": "2026-12-18T03:20:24+09:00",
   "recorded_at": "2026-12-18T03:33:03+09:00",
   "prepared_complete": true,
-  "delivery_ready": false,
-  "delivered": false,
+  "delivery_ready": true,
+  "delivered": true,
   "counts": {
     "bronze": 134,
     "silver": 0,
@@ -18,9 +18,12 @@
   "previous_head": "fac741aff7c1f81e92b5e7aa2aa640f156a93020",
   "ci": {
     "run_id": 50126932009,
-    "status": "in_progress",
-    "conclusion": null,
-    "last_confirmed_step": "Repository unit tests and medallion validate succeeded; render_all in progress; artifact upload pending."
+    "status": "completed",
+    "conclusion": "success",
+    "last_confirmed_step": "All workflow job steps completed successfully, including render_all and artifact upload.",
+    "artifact_id": 17151200947,
+    "artifact_size_bytes": 32776275,
+    "artifact_expires_at": "2027-01-16T18:34:12Z"
   },
   "library_archive_status": "upload failed: AccessDeny",
   "source_render_status": "3/3 verified by agent at 4.57/5; human review pending",
@@ -70,5 +73,25 @@
     "original_images_stored": false,
     "human_review": "pending",
     "training_eligible": false
+  },
+  "delivery_checked_at": "2026-12-18T07:17:08+09:00",
+  "delivery_verification": {
+    "archive_sha256_match": true,
+    "archive_entries": 40,
+    "archive_test_passed": true,
+    "file_sha256_matches": 21,
+    "payload_sha256_matches": 3,
+    "remote_manifest_blob_matches": 3,
+    "image_sha256_matches": 6,
+    "png_200dpi_count": 6,
+    "contact_sheet_visually_checked": true,
+    "remote_catalog_counts": {
+      "bronze": 134,
+      "silver": 0,
+      "gold": 0,
+      "original_verified": 67
+    },
+    "remote_source_figure_unique": true,
+    "new_research_or_render": false
   }
 }
