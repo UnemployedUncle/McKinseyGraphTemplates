@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-18",
+  "started_at": "2026-12-18T03:13:38+09:00",
+  "local_validated_at": "2026-12-18T03:20:24+09:00",
+  "recorded_at": "2026-12-18T03:33:03+09:00",
+  "prepared_complete": true,
+  "delivery_ready": false,
+  "delivered": false,
+  "counts": {
+    "bronze": 134,
+    "silver": 0,
+    "gold": 0,
+    "original_verified": 67
+  },
+  "new_count": 3,
+  "target_count": 3,
+  "bronze_commit": "000a904a655865e8e885d827f060cb8081684352",
+  "previous_head": "fac741aff7c1f81e92b5e7aa2aa640f156a93020",
+  "ci": {
+    "run_id": 50126932009,
+    "status": "in_progress",
+    "conclusion": null,
+    "last_confirmed_step": "Repository unit tests and medallion validate succeeded; render_all in progress; artifact upload pending."
+  },
+  "library_archive_status": "upload failed: AccessDeny",
+  "source_render_status": "3/3 verified by agent at 4.57/5; human review pending",
+  "bundle_paths": [
+    "bronze/2026-12-18/bain_ma_target_region_fig2",
+    "bronze/2026-12-18/bcg_dram_supply_gap_ex2",
+    "bronze/2026-12-18/mckinsey_fashion_margin_p130"
+  ],
+  "payload_sha256": {
+    "bronze/2026-12-18/bain_ma_target_region_fig2": "47211f7fb7f67e5eb1d8c2bf61c63c672efbd31f6bad61c7837d4c0886920460",
+    "bronze/2026-12-18/bcg_dram_supply_gap_ex2": "1f789b66d7ea159897607049349af844eb440cd684db698c0d57a3dbf85cda4a",
+    "bronze/2026-12-18/mckinsey_fashion_margin_p130": "cfb802038d1ef0447cfe9c75e3ff2e377fb29142d2a883cfeb21e34949badf24"
+  },
+  "image_sha256": {
+    "artifacts/bcg_dram_supply_gap_ex2/source.png": "f66b62fad9832bcfa06daa9d5159fd912f084c7c3b92ac5981dbd260ddd0753d",
+    "artifacts/bcg_dram_supply_gap_ex2/neutral.png": "d96bd17eea091f4213d6b1350ec074a0cf893f794fbdc4417039ed02ee55a8dd",
+    "artifacts/bain_ma_target_region_fig2/source.png": "308fe86d322ea228658f7a421d6dd83c3cd18c5aaa02b973d874f360174f8594",
+    "artifacts/bain_ma_target_region_fig2/neutral.png": "18e0add63b102561dd0a46dd7b61b9afbc9c15592d6c4faae6598c56049112ee",
+    "artifacts/mckinsey_fashion_margin_p130/source.png": "af1cb6e00d953ae18e38a5d575f1cac6c5a7941642890ee1217b23fb2152c410",
+    "artifacts/mckinsey_fashion_margin_p130/neutral.png": "26515d0fe9aa06a793ef8d4bf15a3229a3e71caaa22ba59c2a6256ef4e128146"
+  },
+  "archive": {
+    "name": "Consulting_Graph_Template_2026-12-18_PREPARED.zip",
+    "size_bytes": 911233,
+    "files": 40,
+    "sha256": "ea82281bf1529824866b5858fa6802d0c1bd6f868be457e8a8bcdec94340e785",
+    "persistent_library": false
+  },
+  "limitations": [
+    "Full repository clone DNS failed; exact current medallion script used in isolated ingest and validate; existing remote catalog preserved and new script-generated entries merged; repository CI unit tests and validate succeeded.",
+    "McKinsey recent MGI SVGZ and PDF link unavailable; 30-day source selected. Bubble scale, font and layout approximated.",
+    "BCG official 499x323 image; gap 20 reported values; supply and demand 40 digitized-based values ±300 million GB, not exact or confidence intervals.",
+    "Bain 12 reported totals and 60 digitized segment values ±20 USD billion; tiny segments approximated as zero; no interactivity.",
+    "Initial Bain semantic test failed due to two -0.1 rounding residuals; corrected, rerendered and all 5 local and independent package tests passed; unpublished draft excluded.",
+    "Prior 15 unposted candidates not included; 15 accessible historical records checked with no exact duplicate.",
+    "Library ZIP upload denied; archive locally verified but next-run access not confirmed. CI rendering and upload not yet confirmed. ZIP catalog is isolated, not a replacement for full remote catalog."
+  ],
+  "validation": {
+    "reported_csv_values": 58,
+    "digitized_csv_values": 100,
+    "synthetic_csv_values": 0,
+    "local_tests": "5/5",
+    "independent_package_tests": "5/5",
+    "remote_blob_matches": 24,
+    "unchanged_existing_nonindex_blobs": 1145,
+    "remote_manifest_matches": 3,
+    "original_images_stored": false,
+    "human_review": "pending",
+    "training_eligible": false
+  }
+}
