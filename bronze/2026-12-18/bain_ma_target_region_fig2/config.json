@@ -1,0 +1,57 @@
+{
+  "THEME": {
+    "source": {
+      "colors": [
+        "#ff666b",
+        "#d50000",
+        "#8d0000",
+        "#d4d1fa",
+        "#9a8df0"
+      ],
+      "ink": "#222222"
+    },
+    "neutral": {
+      "colors": [
+        "#bfcac7",
+        "#87a9a0",
+        "#285d51",
+        "#d8b8ac",
+        "#9cacc4"
+      ],
+      "ink": "#243c35"
+    }
+  },
+  "CONTEXT": {
+    "type": "stack",
+    "title": "Strategic deal value by target region (USD billion)",
+    "note": "Dealogic; Bain analysis. All years through Nov 15. Segment values are estimates.",
+    "size": [
+      12,
+      7
+    ],
+    "layout": {
+      "left": 0.035,
+      "right": 0.98,
+      "top": 0.76,
+      "bottom": 0.24
+    },
+    "categories": [
+      "US",
+      "Europe, Middle East and Africa",
+      "Asia-Pacific",
+      "Americas ex US"
+    ],
+    "periods": [
+      2024,
+      2025,
+      2026
+    ],
+    "series": [
+      "Domestic",
+      "Intra-regional",
+      "Inbound Americas",
+      "Inbound EMEA",
+      "Inbound Asia-Pacific"
+    ]
+  }
+}

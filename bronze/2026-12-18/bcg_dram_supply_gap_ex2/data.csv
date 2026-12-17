@@ -1,0 +1,61 @@
+category,period,metric,value,unit,provenance,error_bound,calculation
+1Q23,1Q23,gap,1130,million GB,reported,,
+1Q23,1Q23,Demand,5300,million GB,digitized_estimate,300,y=220; round((264-y)*15000/124 to nearest 100)
+1Q23,1Q23,Supply,6430,million GB,digitized_estimate,300,estimated Demand + reported gap
+2Q23,2Q23,gap,890,million GB,reported,,
+2Q23,2Q23,Demand,6300,million GB,digitized_estimate,300,y=212; round((264-y)*15000/124 to nearest 100)
+2Q23,2Q23,Supply,7190,million GB,digitized_estimate,300,estimated Demand + reported gap
+3Q23,3Q23,gap,550,million GB,reported,,
+3Q23,3Q23,Demand,7300,million GB,digitized_estimate,300,y=204; round((264-y)*15000/124 to nearest 100)
+3Q23,3Q23,Supply,7850,million GB,digitized_estimate,300,estimated Demand + reported gap
+4Q23,4Q23,gap,-90,million GB,reported,,
+4Q23,4Q23,Demand,8200,million GB,digitized_estimate,300,y=196; round((264-y)*15000/124 to nearest 100)
+4Q23,4Q23,Supply,8110,million GB,digitized_estimate,300,estimated Demand + reported gap
+1Q24,1Q24,gap,0,million GB,reported,,
+1Q24,1Q24,Demand,7300,million GB,digitized_estimate,300,y=204; round((264-y)*15000/124 to nearest 100)
+1Q24,1Q24,Supply,7300,million GB,digitized_estimate,300,estimated Demand + reported gap
+2Q24,2Q24,gap,-110,million GB,reported,,
+2Q24,2Q24,Demand,8100,million GB,digitized_estimate,300,y=197; round((264-y)*15000/124 to nearest 100)
+2Q24,2Q24,Supply,7990,million GB,digitized_estimate,300,estimated Demand + reported gap
+3Q24,3Q24,gap,-470,million GB,reported,,
+3Q24,3Q24,Demand,8600,million GB,digitized_estimate,300,y=193; round((264-y)*15000/124 to nearest 100)
+3Q24,3Q24,Supply,8130,million GB,digitized_estimate,300,estimated Demand + reported gap
+4Q24,4Q24,gap,-280,million GB,reported,,
+4Q24,4Q24,Demand,8600,million GB,digitized_estimate,300,y=193; round((264-y)*15000/124 to nearest 100)
+4Q24,4Q24,Supply,8320,million GB,digitized_estimate,300,estimated Demand + reported gap
+1Q25,1Q25,gap,-230,million GB,reported,,
+1Q25,1Q25,Demand,8200,million GB,digitized_estimate,300,y=196; round((264-y)*15000/124 to nearest 100)
+1Q25,1Q25,Supply,7970,million GB,digitized_estimate,300,estimated Demand + reported gap
+2Q25,2Q25,gap,-250,million GB,reported,,
+2Q25,2Q25,Demand,9800,million GB,digitized_estimate,300,y=183; round((264-y)*15000/124 to nearest 100)
+2Q25,2Q25,Supply,9550,million GB,digitized_estimate,300,estimated Demand + reported gap
+3Q25,3Q25,gap,-310,million GB,reported,,
+3Q25,3Q25,Demand,11000,million GB,digitized_estimate,300,y=173; round((264-y)*15000/124 to nearest 100)
+3Q25,3Q25,Supply,10690,million GB,digitized_estimate,300,estimated Demand + reported gap
+4Q25,4Q25,gap,-500,million GB,reported,,
+4Q25,4Q25,Demand,11200,million GB,digitized_estimate,300,y=171; round((264-y)*15000/124 to nearest 100)
+4Q25,4Q25,Supply,10700,million GB,digitized_estimate,300,estimated Demand + reported gap
+1Q26,1Q26,gap,-690,million GB,reported,,
+1Q26,1Q26,Demand,11700,million GB,digitized_estimate,300,y=167; round((264-y)*15000/124 to nearest 100)
+1Q26,1Q26,Supply,11010,million GB,digitized_estimate,300,estimated Demand + reported gap
+2Q26,2Q26,gap,-800,million GB,reported,,
+2Q26,2Q26,Demand,12100,million GB,digitized_estimate,300,y=164; round((264-y)*15000/124 to nearest 100)
+2Q26,2Q26,Supply,11300,million GB,digitized_estimate,300,estimated Demand + reported gap
+3Q26,3Q26,gap,-940,million GB,reported,,
+3Q26,3Q26,Demand,12200,million GB,digitized_estimate,300,y=163; round((264-y)*15000/124 to nearest 100)
+3Q26,3Q26,Supply,11260,million GB,digitized_estimate,300,estimated Demand + reported gap
+4Q26,4Q26,gap,-930,million GB,reported,,
+4Q26,4Q26,Demand,12200,million GB,digitized_estimate,300,y=163; round((264-y)*15000/124 to nearest 100)
+4Q26,4Q26,Supply,11270,million GB,digitized_estimate,300,estimated Demand + reported gap
+1Q27,1Q27,gap,-840,million GB,reported,,
+1Q27,1Q27,Demand,12700,million GB,digitized_estimate,300,y=159; round((264-y)*15000/124 to nearest 100)
+1Q27,1Q27,Supply,11860,million GB,digitized_estimate,300,estimated Demand + reported gap
+2Q27,2Q27,gap,-750,million GB,reported,,
+2Q27,2Q27,Demand,13400,million GB,digitized_estimate,300,y=153; round((264-y)*15000/124 to nearest 100)
+2Q27,2Q27,Supply,12650,million GB,digitized_estimate,300,estimated Demand + reported gap
+3Q27,3Q27,gap,-290,million GB,reported,,
+3Q27,3Q27,Demand,13900,million GB,digitized_estimate,300,y=149; round((264-y)*15000/124 to nearest 100)
+3Q27,3Q27,Supply,13610,million GB,digitized_estimate,300,estimated Demand + reported gap
+4Q27,4Q27,gap,-80,million GB,reported,,
+4Q27,4Q27,Demand,14300,million GB,digitized_estimate,300,y=146; round((264-y)*15000/124 to nearest 100)
+4Q27,4Q27,Supply,14220,million GB,digitized_estimate,300,estimated Demand + reported gap

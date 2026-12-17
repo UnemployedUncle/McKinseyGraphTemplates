@@ -1,0 +1,31 @@
+{
+  "executed_at": "2026-12-18T03:20:24.146943+09:00",
+  "python": "3.13.5",
+  "matplotlib": "3.10.8",
+  "pandas": "2.2.3",
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200",
+    "PYTHONDONTWRITEBYTECODE=1 python -m unittest discover -s tests -v"
+  ],
+  "iterations": 2,
+  "render_passed": true,
+  "data_checks_passed": true,
+  "reuse_test_passed": true,
+  "original_comparison_passed": true,
+  "fidelity_score": 4.57,
+  "scores": {
+    "type": 5,
+    "values_order": 4,
+    "axes": 5,
+    "colors_emphasis": 5,
+    "labels_annotations": 5,
+    "title_legend": 4,
+    "aspect_margins": 4
+  },
+  "score_basis": "직접 확인한 원본 PDF screenshot 또는 공식 이미지와 두 테마 생성 PNG의 육안 비교. 원본과 같은 구조·순서·공통 척도를 유지했다. 도형 판독 추정치이며 정량 오차가 있다; 직접 표시된 공개값은 보존했다.",
+  "diff_notes": "제목 문구·글꼴·여백 근사. 수요와 공급의 기준 단위가 같아야 한다. 수요선은 499x323 이미지에서 y=264(0), y=140(15000) 기준으로 판독하고 100 단위 반올림했다. 공급선은 추정 수요에 공개 갭을 더했다. ±300 million GB는 약 2px 및 반올림을 포함한 보수적 판독 범위이며 예측 신뢰구간이 아니다. 원시 값·모형 미공개; 전망을 실적으로 해석하지 않는다.",
+  "human_review": "pending",
+  "training_eligible": false,
+  "test_result": "5/5 passed after correction"
+}

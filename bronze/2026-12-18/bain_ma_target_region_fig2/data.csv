@@ -1,0 +1,73 @@
+category,period,metric,value,unit,provenance,error_bound,calculation
+US,2024,total,944.0,USD billion,reported,,
+US,2024,Domestic,746.9,USD billion,digitized_estimate,20,boundaries=479:297; segment=479:335; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+US,2024,Intra-regional,36.3,USD billion,digitized_estimate,20,boundaries=479:297; segment=335:328; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+US,2024,Inbound Americas,0.0,USD billion,digitized_estimate,20,boundaries=479:297; segment=328:328; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+US,2024,Inbound EMEA,108.9,USD billion,digitized_estimate,20,boundaries=479:297; segment=328:307; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+US,2024,Inbound Asia-Pacific,51.9,USD billion,digitized_estimate,20,boundaries=479:297; segment=307:297; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+US,2025,total,1369.0,USD billion,reported,,
+US,2025,Domestic,1172.7,USD billion,digitized_estimate,20,boundaries=479:214; segment=479:252; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+US,2025,Intra-regional,36.2,USD billion,digitized_estimate,20,boundaries=479:214; segment=252:245; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+US,2025,Inbound Americas,0.0,USD billion,digitized_estimate,20,boundaries=479:214; segment=245:245; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+US,2025,Inbound EMEA,108.5,USD billion,digitized_estimate,20,boundaries=479:214; segment=245:224; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+US,2025,Inbound Asia-Pacific,51.6,USD billion,digitized_estimate,20,boundaries=479:214; segment=224:214; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+US,2026,total,1704.0,USD billion,reported,,
+US,2026,Domestic,1424.3,USD billion,digitized_estimate,20,boundaries=479:150; segment=479:204; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+US,2026,Intra-regional,36.3,USD billion,digitized_estimate,20,boundaries=479:150; segment=204:197; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+US,2026,Inbound Americas,0.0,USD billion,digitized_estimate,20,boundaries=479:150; segment=197:197; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+US,2026,Inbound EMEA,191.6,USD billion,digitized_estimate,20,boundaries=479:150; segment=197:160; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+US,2026,Inbound Asia-Pacific,51.8,USD billion,digitized_estimate,20,boundaries=479:150; segment=160:150; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+"Europe, Middle East and Africa",2024,total,509.0,USD billion,reported,,
+"Europe, Middle East and Africa",2024,Domestic,215.9,USD billion,digitized_estimate,20,boundaries=479:380; segment=479:437; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+"Europe, Middle East and Africa",2024,Intra-regional,169.7,USD billion,digitized_estimate,20,boundaries=479:380; segment=437:404; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+"Europe, Middle East and Africa",2024,Inbound Americas,82.3,USD billion,digitized_estimate,20,boundaries=479:380; segment=404:388; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+"Europe, Middle East and Africa",2024,Inbound EMEA,0.0,USD billion,digitized_estimate,20,boundaries=479:380; segment=388:388; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+"Europe, Middle East and Africa",2024,Inbound Asia-Pacific,41.1,USD billion,digitized_estimate,20,boundaries=479:380; segment=388:380; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+"Europe, Middle East and Africa",2025,total,649.0,USD billion,reported,,
+"Europe, Middle East and Africa",2025,Domestic,254.4,USD billion,digitized_estimate,20,boundaries=479:354; segment=479:430; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+"Europe, Middle East and Africa",2025,Intra-regional,192.1,USD billion,digitized_estimate,20,boundaries=479:354; segment=430:393; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+"Europe, Middle East and Africa",2025,Inbound Americas,155.8,USD billion,digitized_estimate,20,boundaries=479:354; segment=393:363; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+"Europe, Middle East and Africa",2025,Inbound EMEA,0.0,USD billion,digitized_estimate,20,boundaries=479:354; segment=363:363; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+"Europe, Middle East and Africa",2025,Inbound Asia-Pacific,46.7,USD billion,digitized_estimate,20,boundaries=479:354; segment=363:354; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+"Europe, Middle East and Africa",2026,total,857.0,USD billion,reported,,
+"Europe, Middle East and Africa",2026,Domestic,283.9,USD billion,digitized_estimate,20,boundaries=479:313; segment=479:424; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+"Europe, Middle East and Africa",2026,Intra-regional,273.6,USD billion,digitized_estimate,20,boundaries=479:313; segment=424:371; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+"Europe, Middle East and Africa",2026,Inbound Americas,237.5,USD billion,digitized_estimate,20,boundaries=479:313; segment=371:325; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+"Europe, Middle East and Africa",2026,Inbound EMEA,0.0,USD billion,digitized_estimate,20,boundaries=479:313; segment=325:325; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+"Europe, Middle East and Africa",2026,Inbound Asia-Pacific,62.0,USD billion,digitized_estimate,20,boundaries=479:313; segment=325:313; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+Asia-Pacific,2024,total,492.0,USD billion,reported,,
+Asia-Pacific,2024,Domestic,419.4,USD billion,digitized_estimate,20,boundaries=479:384; segment=479:398; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+Asia-Pacific,2024,Intra-regional,36.3,USD billion,digitized_estimate,20,boundaries=479:384; segment=398:391; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+Asia-Pacific,2024,Inbound Americas,10.4,USD billion,digitized_estimate,20,boundaries=479:384; segment=391:389; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+Asia-Pacific,2024,Inbound EMEA,25.9,USD billion,digitized_estimate,20,boundaries=479:384; segment=389:384; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+Asia-Pacific,2024,Inbound Asia-Pacific,0.0,USD billion,digitized_estimate,20,boundaries=479:384; segment=384:384; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+Asia-Pacific,2025,total,744.0,USD billion,reported,,
+Asia-Pacific,2025,Domestic,625.1,USD billion,digitized_estimate,20,boundaries=479:335; segment=479:358; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+Asia-Pacific,2025,Intra-regional,36.2,USD billion,digitized_estimate,20,boundaries=479:335; segment=358:351; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+Asia-Pacific,2025,Inbound Americas,20.7,USD billion,digitized_estimate,20,boundaries=479:335; segment=351:347; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+Asia-Pacific,2025,Inbound EMEA,62.0,USD billion,digitized_estimate,20,boundaries=479:335; segment=347:335; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+Asia-Pacific,2025,Inbound Asia-Pacific,0.0,USD billion,digitized_estimate,20,boundaries=479:335; segment=335:335; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+Asia-Pacific,2026,total,628.0,USD billion,reported,,
+Asia-Pacific,2026,Domestic,456.7,USD billion,digitized_estimate,20,boundaries=479:358; segment=479:391; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+Asia-Pacific,2026,Intra-regional,46.7,USD billion,digitized_estimate,20,boundaries=479:358; segment=391:382; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+Asia-Pacific,2026,Inbound Americas,51.9,USD billion,digitized_estimate,20,boundaries=479:358; segment=382:372; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+Asia-Pacific,2026,Inbound EMEA,72.7,USD billion,digitized_estimate,20,boundaries=479:358; segment=372:358; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+Asia-Pacific,2026,Inbound Asia-Pacific,0.0,USD billion,digitized_estimate,20,boundaries=479:358; segment=358:358; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+Americas ex US,2024,total,143.0,USD billion,reported,,
+Americas ex US,2024,Domestic,81.7,USD billion,digitized_estimate,20,boundaries=479:451; segment=479:463; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+Americas ex US,2024,Intra-regional,25.5,USD billion,digitized_estimate,20,boundaries=479:451; segment=463:458; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+Americas ex US,2024,Inbound Americas,0.0,USD billion,digitized_estimate,20,boundaries=479:451; segment=458:458; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+Americas ex US,2024,Inbound EMEA,20.4,USD billion,digitized_estimate,20,boundaries=479:451; segment=458:454; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+Americas ex US,2024,Inbound Asia-Pacific,15.4,USD billion,digitized_estimate,20,boundaries=479:451; segment=454:451; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+Americas ex US,2025,total,219.0,USD billion,reported,,
+Americas ex US,2025,Domestic,81.5,USD billion,digitized_estimate,20,boundaries=479:436; segment=479:463; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+Americas ex US,2025,Intra-regional,61.1,USD billion,digitized_estimate,20,boundaries=479:436; segment=463:451; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+Americas ex US,2025,Inbound Americas,0.0,USD billion,digitized_estimate,20,boundaries=479:436; segment=451:451; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+Americas ex US,2025,Inbound EMEA,61.1,USD billion,digitized_estimate,20,boundaries=479:436; segment=451:439; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+Americas ex US,2025,Inbound Asia-Pacific,15.3,USD billion,digitized_estimate,20,boundaries=479:436; segment=439:436; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+Americas ex US,2026,total,224.0,USD billion,reported,,
+Americas ex US,2026,Domestic,112.0,USD billion,digitized_estimate,20,boundaries=479:435; segment=479:457; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+Americas ex US,2026,Intra-regional,50.9,USD billion,digitized_estimate,20,boundaries=479:435; segment=457:447; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+Americas ex US,2026,Inbound Americas,0.0,USD billion,digitized_estimate,20,boundaries=479:435; segment=447:447; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+Americas ex US,2026,Inbound EMEA,45.8,USD billion,digitized_estimate,20,boundaries=479:435; segment=447:438; total*segment_height/full_height; nonnegative; rounding residual to largest segment
+Americas ex US,2026,Inbound Asia-Pacific,15.3,USD billion,digitized_estimate,20,boundaries=479:435; segment=438:435; total*segment_height/full_height; nonnegative; rounding residual to largest segment

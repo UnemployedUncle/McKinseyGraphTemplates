@@ -1,0 +1,68 @@
+{
+  "THEME": {
+    "source": {
+      "colors": [
+        "#55bd87",
+        "#e78f44",
+        "#d4efd9",
+        "#f9ddc9"
+      ],
+      "ink": "#222222"
+    },
+    "neutral": {
+      "colors": [
+        "#327d68",
+        "#d48b48",
+        "#d5e9e1",
+        "#f4dbd1"
+      ],
+      "ink": "#243c35"
+    }
+  },
+  "CONTEXT": {
+    "type": "gap",
+    "title": "DRAM supply remains below demand through 2027",
+    "note": "Gartner; BCG analysis. Lines are digitized estimates; gap labels are reported.",
+    "size": [
+      12,
+      7
+    ],
+    "layout": {
+      "left": 0.1,
+      "right": 0.97,
+      "top": 0.69,
+      "bottom": 0.23
+    },
+    "categories": [
+      "1Q23",
+      "2Q23",
+      "3Q23",
+      "4Q23",
+      "1Q24",
+      "2Q24",
+      "3Q24",
+      "4Q24",
+      "1Q25",
+      "2Q25",
+      "3Q25",
+      "4Q25",
+      "1Q26",
+      "2Q26",
+      "3Q26",
+      "4Q26",
+      "1Q27",
+      "2Q27",
+      "3Q27",
+      "4Q27"
+    ],
+    "series": [
+      "Supply",
+      "Demand"
+    ],
+    "ymax": 15000,
+    "unit": "Million GB",
+    "gap_header": "ABSOLUTE DRAM OVER- AND UNDERSUPPLY (million GB)",
+    "forecast_start": 12,
+    "forecast_label": "Forecast"
+  }
+}

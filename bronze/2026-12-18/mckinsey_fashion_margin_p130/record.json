@@ -1,0 +1,37 @@
+{
+  "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+  "source_title": "The State of Fashion 2027",
+  "published_date": "2026-11-30",
+  "collected_date": "2026-12-18",
+  "figure_ref": "PDF printed page 130 (zero-based page 129), right EBITA margin panel",
+  "chart_key": "mckinsey_fashion_margin_p130",
+  "business_context": "패션 산업의 EBITA 마진은 세그먼트별로 다르게 움직였다. 고가 두 세그먼트는 2025년 전년 대비 악화했다. 중가 및 가치 세그먼트는 개선했다.",
+  "key_message": "2025년 매출 비중이 45%인 중가 시장의 마진은 11.1%로 산업 평균 12.6%보다 낮으며, 2023년 대비 0.7%p 개선됐다.",
+  "chart_type": "margin",
+  "encoding": "Grouped horizontal bar + revenue bubbles + change callouts. 공통 영점; 막대 길이=마진, 원 면적=비중, 회색 원=변화량, 연도 색상, 행 구분선 및 산업 평균 기준선.",
+  "data_spec": {
+    "columns": [
+      "category",
+      "period",
+      "metric",
+      "value",
+      "unit",
+      "provenance",
+      "error_bound",
+      "calculation"
+    ],
+    "source_and_denominator": "McKinsey Global Fashion Index; 2023–25 EBITA 마진(%), 2025년 전체 매출 대비 비중(%), 2023–25 변화(%p). 2025년 산업 평균 12.6%."
+  },
+  "data_recipe": "1. 사업별 연도별 EBITA/매출을 계산한다. 2. 최신 매출 비중과 기준연도 대비 마진 차이를 계산한다. 3. 산업 전체 EBITA/매출을 별도 기준선으로 입력한다.",
+  "message_conditions": "같은 회계 정의와 기간이어야 한다. 매출 비중은 2025년 기준이라 과거 가중치로 사용하지 않는다. 개별 기업 표본 및 가중치 미공개; 산업 평균은 공개값을 사용했다. 원본 중가 시장 Inditex 제외 주석(+0.6pp)은 설정에 별도 공개 주석으로 보존했다.",
+  "design_moves": "Grouped horizontal bar + revenue bubbles + change callouts. 공통 영점; 막대 길이=마진, 원 면적=비중, 회색 원=변화량, 연도 색상, 행 구분선 및 산업 평균 기준선.",
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "diff_notes": "같은 회계 정의와 기간이어야 한다. 매출 비중은 2025년 기준이라 과거 가중치로 사용하지 않는다. 개별 기업 표본 및 가중치 미공개; 산업 평균은 공개값을 사용했다. 원본 중가 시장 Inditex 제외 주석(+0.6pp)은 설정에 별도 공개 주석으로 보존했다.",
+  "training_pair": {
+    "instruction": "Recreate the chart using the supplied observations, with provenance and editable style.",
+    "response": "Run chart.py with the exact data.csv and config.json in this bundle: python chart.py --theme source --output source.png --dpi 200. For neutral style replace source with neutral."
+  },
+  "split_group": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+  "training_eligible": false
+}

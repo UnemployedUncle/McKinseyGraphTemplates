@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261218_mckinsey_fashion_margin_p130",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-17T18:20:27.093903+00:00",
+  "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+  "figure_ref": "PDF printed page 130 (zero-based page 129), right EBITA margin panel",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "card.md": "135c8ed39350a15e77eccb389d8a079d62506986f872f9d4b807a89337cb85b7",
+    "config.json": "8bf13dc508d25801feecb612bb1de002d2bcaac24f4d99475a19b2b7d5bebecc",
+    "data.csv": "de817cd4bc6ef3aa9a4bc485fe67f89297bb0a2a014711b8700d5d56285f98dc",
+    "record.json": "662493124a8aded78954399ffce94df6d30788d78c4bb6932e4abafea9f70a19",
+    "chart.py": "5de94b20115938725481fa9d325e186bb0e1ed0ca21443aa7266b3f11a9fec68",
+    "requirements.txt": "86d3df68baaea9f72c0d1ea0898252b0aef6a9b44b9ef34834ae12edd949d912",
+    "validation.json": "e3e1bd1c0dfe1305025b4b5e828ec3b1566745ca2a1c88b1f226271b93ce86c9"
+  },
+  "payload_sha256": "cfb802038d1ef0447cfe9c75e3ff2e377fb29142d2a883cfeb21e34949badf24"
+}

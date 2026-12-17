@@ -1,0 +1,31 @@
+{
+  "executed_at": "2026-12-18T03:20:24.147926+09:00",
+  "python": "3.13.5",
+  "matplotlib": "3.10.8",
+  "pandas": "2.2.3",
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200",
+    "PYTHONDONTWRITEBYTECODE=1 python -m unittest discover -s tests -v"
+  ],
+  "iterations": 2,
+  "render_passed": true,
+  "data_checks_passed": true,
+  "reuse_test_passed": true,
+  "original_comparison_passed": true,
+  "fidelity_score": 4.57,
+  "scores": {
+    "type": 5,
+    "values_order": 5,
+    "axes": 5,
+    "colors_emphasis": 4,
+    "labels_annotations": 5,
+    "title_legend": 4,
+    "aspect_margins": 4
+  },
+  "score_basis": "직접 확인한 원본 PDF screenshot 또는 공식 이미지와 두 테마 생성 PNG의 육안 비교. 원본과 같은 구조·순서·공통 척도를 유지했다. 공개값 보존; 원 크기 및 색·서체 근사.",
+  "diff_notes": "제목 문구·글꼴·여백 근사. 같은 회계 정의와 기간이어야 한다. 매출 비중은 2025년 기준이라 과거 가중치로 사용하지 않는다. 개별 기업 표본 및 가중치 미공개; 산업 평균은 공개값을 사용했다. 원본 중가 시장 Inditex 제외 주석(+0.6pp)은 설정에 별도 공개 주석으로 보존했다.",
+  "human_review": "pending",
+  "training_eligible": false,
+  "test_result": "5/5 passed after correction"
+}

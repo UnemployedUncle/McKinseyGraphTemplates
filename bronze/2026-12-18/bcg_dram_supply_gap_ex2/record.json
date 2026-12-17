@@ -1,0 +1,37 @@
+{
+  "source_url": "https://www.bcg.com/publications/2026/dram-memory-chip-shortage-response",
+  "source_title": "Managing the Memory Shortage in the Age of AI",
+  "published_date": "2026-12-14",
+  "collected_date": "2026-12-18",
+  "figure_ref": "Exhibit 2",
+  "chart_key": "bcg_dram_supply_gap_ex2",
+  "business_context": "AI 인프라의 고대역폭 메모리 수요가 기존 DRAM 공급 여력을 압박한다. 공급 증설에도 공급 부족 전망이 이어진다. 구매 협상과 제품 설계 대응이 중요해졌다.",
+  "key_message": "공개 전망에서 2026년 3분기 공급 부족은 9.4억 GB로 가장 크며 2027년 말에는 0.8억 GB로 축소된다.",
+  "chart_type": "gap",
+  "encoding": "Two-line time series + signed gap labels. X=quarter, Y=volume, 공급 녹색·수요 주황, 상단 양/음 갭 색 구분, 동일 축과 전망 주석.",
+  "data_spec": {
+    "columns": [
+      "category",
+      "period",
+      "metric",
+      "value",
+      "unit",
+      "provenance",
+      "error_bound",
+      "calculation"
+    ],
+    "source_and_denominator": "Gartner 및 BCG 분석; 1Q23–4Q27 분기별 총 DRAM 용량(million GB), 공급-수요 절대 갭. 2026–27 전망 구간."
+  },
+  "data_recipe": "1. 분기별 수요·공급의 동일 단위 시계열을 수집한다. 2. supply minus demand를 계산한다. 3. 관측과 전망 구간을 구분하고 상단에 갭을 표기한다.",
+  "message_conditions": "수요와 공급의 기준 단위가 같아야 한다. 수요선은 499x323 이미지에서 y=264(0), y=140(15000) 기준으로 판독하고 100 단위 반올림했다. 공급선은 추정 수요에 공개 갭을 더했다. ±300 million GB는 약 2px 및 반올림을 포함한 보수적 판독 범위이며 예측 신뢰구간이 아니다. 원시 값·모형 미공개; 전망을 실적으로 해석하지 않는다.",
+  "design_moves": "Two-line time series + signed gap labels. X=quarter, Y=volume, 공급 녹색·수요 주황, 상단 양/음 갭 색 구분, 동일 축과 전망 주석.",
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "diff_notes": "수요와 공급의 기준 단위가 같아야 한다. 수요선은 499x323 이미지에서 y=264(0), y=140(15000) 기준으로 판독하고 100 단위 반올림했다. 공급선은 추정 수요에 공개 갭을 더했다. ±300 million GB는 약 2px 및 반올림을 포함한 보수적 판독 범위이며 예측 신뢰구간이 아니다. 원시 값·모형 미공개; 전망을 실적으로 해석하지 않는다.",
+  "training_pair": {
+    "instruction": "Recreate the chart using the supplied observations, with provenance and editable style.",
+    "response": "Run chart.py with the exact data.csv and config.json in this bundle: python chart.py --theme source --output source.png --dpi 200. For neutral style replace source with neutral."
+  },
+  "split_group": "https://www.bcg.com/publications/2026/dram-memory-chip-shortage-response",
+  "training_eligible": false
+}

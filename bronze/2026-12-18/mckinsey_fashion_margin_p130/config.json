@@ -1,0 +1,56 @@
+{
+  "THEME": {
+    "source": {
+      "colors": [
+        "#cccccc",
+        "#c1cddd",
+        "#10395d"
+      ],
+      "ink": "#222222"
+    },
+    "neutral": {
+      "colors": [
+        "#bfcac7",
+        "#87a9a0",
+        "#285d51",
+        "#d8b8ac",
+        "#9cacc4"
+      ],
+      "ink": "#243c35"
+    }
+  },
+  "CONTEXT": {
+    "type": "margin",
+    "title": "EBITA margins by value segment, 2023–2025 (%)",
+    "note": "Source: McKinsey Global Fashion Index. Revenue share: 2025.",
+    "size": [
+      10,
+      8
+    ],
+    "layout": {
+      "left": 0.2,
+      "right": 0.97,
+      "top": 0.78,
+      "bottom": 0.12
+    },
+    "categories": [
+      "Luxury",
+      "Affordable luxury",
+      "Premium/bridge",
+      "Mid-market",
+      "Value"
+    ],
+    "series": [
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "left_header": "Revenue share\n2025 (%)",
+    "right_header": "Margin change\n2023–25 (pp)",
+    "annotation": {
+      "category": "Mid-market",
+      "x": 17,
+      "text": "Excluding Inditex, +0.6 pp\nversus 2023"
+    }
+  }
+}
