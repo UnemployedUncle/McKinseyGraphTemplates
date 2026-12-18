@@ -1,0 +1,52 @@
+{
+  "source_url": "https://www.bain.com/insights/rethinking-work-holistically-is-key-to-unlocking-results-from-AI/",
+  "source_title": "Rethinking Work Holistically Is the Key to Unlocking Results from AI",
+  "published_date": "2026-12-16",
+  "collected_date": "2026-12-19",
+  "figure_ref": "Figure 1",
+  "chart_key": "bain_ai_work_mix_fig1",
+  "original_asset": "https://public.flourish.studio/visualisation/30949758/thumbnail",
+  "business_context": "Agent 도입 전후 업무 수행 주체별 업무량 변화와 자동화 목표 비교",
+  "key_message": "독립적으로 사람이 수행하는 업무 비중은 56%에서 3년 뒤 29%로 낮아지고 AI 보조 및 완전 자동화 비중이 늘어날 것으로 응답했다.",
+  "chart_type": "stacked_share",
+  "insight_type": "Expected work mix shift",
+  "encoding": "x=구성비 0–100, y=현재/3년 후; 회색/연적색/적색=수행 방식; 각 구간 오른쪽 수치, 범례 상단.",
+  "data_spec": {
+    "fields": [
+      "category",
+      "metric",
+      "value",
+      "unit",
+      "period",
+      "denominator",
+      "panel",
+      "provenance"
+    ],
+    "reported_count": 6,
+    "units": [
+      "%"
+    ],
+    "periods": [
+      "2026-08",
+      "2029 expectation"
+    ],
+    "source": "Source: Bain People & Organization Survey on AI and the Workforce, Aug 2026 (n=610). Totals may differ due to rounding."
+  },
+  "data_recipe": [
+    "업무량 측정 단위를 고정하고 인간 단독·AI 보조·완전 자동화를 상호 배타적으로 분류한다.",
+    "현재와 계획 시점의 구성비를 동일 분모로 계산한다.",
+    "100% 누적 가로 막대를 만들고 반올림 원값을 레이블에 유지한다."
+  ],
+  "message_conditions": "2026년 8월 설문 610명. 3년 뒤 수치는 응답자의 기대이며 실제 실적이 아니다. 미래 합계 101%는 원문 반올림; 막대 폭만 정규화한다. 업무량은 인원수와 동일하지 않다.",
+  "design_moves": "x=구성비 0–100, y=현재/3년 후; 회색/연적색/적색=수행 방식; 각 구간 오른쪽 수치, 범례 상단.",
+  "validation_status": "verified",
+  "fidelity_score": 4.71,
+  "diff_notes": "원본 1000×152 썸네일을 확인. 101% 반올림의 폭만 정규화. 범례 명칭 축약, 글꼴 및 세로 여백 근사. 인터랙션 제외.",
+  "training_pair": {
+    "instruction": "주어진 정량 입력을 원본 유형과 의미를 유지하는 재사용 Python 차트로 렌더링한다.",
+    "response": "정확한 입력은 같은 묶음의 data.csv와 config.json. chart.py의 render(data, theme, context) 실행: python chart.py --theme source --output source.png --dpi 200. requirements.txt 의존성 사용."
+  },
+  "split_group": "https://www.bain.com/insights/rethinking-work-holistically-is-key-to-unlocking-results-from-AI/",
+  "human_review": "pending",
+  "training_eligible": false
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "counts": {
-    "bronze": 134,
+    "bronze": 137,
     "silver": 0,
     "gold": 0
   },
@@ -1878,6 +1878,48 @@
       "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
       "figure_ref": "PDF printed page 130 (zero-based page 129), right EBITA margin panel",
       "key_message": "2025년 매출 비중이 45%인 중가 시장의 마진은 11.1%로 산업 평균 12.6%보다 낮으며, 2023년 대비 0.7%p 개선됐다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261219_bain_ai_work_mix_fig1",
+      "tier": "bronze",
+      "path": "bronze/2026-12-19/bain_ai_work_mix_fig1",
+      "contract": "render-v1",
+      "payload_sha256": "532c9903572dae6e346f76c197d28b9a07f4213e72434e60d13f5a739adfc2f3",
+      "human_review": "pending",
+      "source_url": "https://www.bain.com/insights/rethinking-work-holistically-is-key-to-unlocking-results-from-AI/",
+      "figure_ref": "Figure 1",
+      "key_message": "독립적으로 사람이 수행하는 업무 비중은 56%에서 3년 뒤 29%로 낮아지고 AI 보조 및 완전 자동화 비중이 늘어날 것으로 응답했다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.71,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261219_bcg_ai_shopping_adoption_ex1",
+      "tier": "bronze",
+      "path": "bronze/2026-12-19/bcg_ai_shopping_adoption_ex1",
+      "contract": "render-v1",
+      "payload_sha256": "bc39f4086fa13c2378e10025fd29d03e35002d7bb1ca57144587b1dbd7aeba2c",
+      "human_review": "pending",
+      "source_url": "https://www.bcg.com/publications/2026/how-consumers-use-ai-to-shop-and-buy",
+      "figure_ref": "Exhibit 1",
+      "key_message": "AI 쇼핑 이용률이 2025년 10%에서 2026년 31%로 증가했고 고소득층(43%)과 젊은 세대(42%)에서 높다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261219_mckinsey_fashion_value_chain_p132",
+      "tier": "bronze",
+      "path": "bronze/2026-12-19/mckinsey_fashion_value_chain_p132",
+      "contract": "render-v1",
+      "payload_sha256": "b94a5773185812a05b974ec6252e6de8fedcfa30ce801caadd0ef38b22d909cb",
+      "human_review": "pending",
+      "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+      "figure_ref": "PDF printed page 132 (zero-based page 131), value chain quantitative panel",
+      "key_message": "브랜드·단일 브랜드 유통의 평균 EP 지수는 156으로 제조와 온라인 유통(각 13)보다 높다.",
       "historical_agent_status": "verified",
       "historical_agent_score": 4.57,
       "training_eligible": false

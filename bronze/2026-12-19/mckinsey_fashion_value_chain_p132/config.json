@@ -1,0 +1,53 @@
+{
+  "THEME": {
+    "source": {
+      "ink": "#222222",
+      "colors": [
+        "#143958",
+        "#8aa2b4"
+      ],
+      "label_colors": [
+        "black",
+        "white",
+        "white"
+      ]
+    },
+    "neutral": {
+      "ink": "#222222",
+      "colors": [
+        "#276b5c",
+        "#91aa9f"
+      ],
+      "label_colors": [
+        "black",
+        "black",
+        "white"
+      ]
+    }
+  },
+  "CONTEXT": {
+    "type": "value_chain",
+    "figsize": [
+      12,
+      5.5
+    ],
+    "title": "Economic profit across the fashion value chain",
+    "subtitle": "2025 average EP per player, development and EBITA margin",
+    "metric_labels": [
+      "Avg. EP per player\n2025 index",
+      "EP development\n2021–2025",
+      "Avg. EBITA margin\n2025"
+    ],
+    "group_labels": [
+      "Manufacturing",
+      "Retail"
+    ],
+    "examples": {
+      "Manufacturing, production\nand raw materials": "Gildan, Huali, Shenzhou",
+      "Brands and\nmono-brand retail": "Inditex, Nike, Gap",
+      "Multi-brand and\nspecialty retail": "JD Sports, Ross Stores, TJX",
+      "Online retail": "Asos, Boohoo, Zalando"
+    },
+    "footnote": "Source: McKinsey Global Fashion Index. Resale/rental excluded; n=362 across shown groups."
+  }
+}

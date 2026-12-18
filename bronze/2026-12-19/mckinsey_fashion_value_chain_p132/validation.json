@@ -1,0 +1,48 @@
+{
+  "status": "verified",
+  "render_status": "passed",
+  "original_comparison": "passed",
+  "human_review": "pending",
+  "fidelity_score": 4.57,
+  "scores": {
+    "chart_type": 5,
+    "data_order": 5,
+    "axes": 5,
+    "color_emphasis": 4,
+    "labels_annotations": 5,
+    "title_legend": 4,
+    "aspect_whitespace": 4
+  },
+  "score_basis": {
+    "chart_type": "원본 유형과 패널 구성 유지",
+    "data_order": "공개 정량값과 원본 순서 보존",
+    "axes": "영점 및 단위 유지",
+    "color_emphasis": "원본 계열 색상 근사",
+    "labels_annotations": "공개 레이블 및 계산 주석 유지",
+    "title_legend": "표현 축약 및 글꼴 근사",
+    "aspect_whitespace": "정량 패널에 맞춰 여백 근사"
+  },
+  "render_iterations": 2,
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3"
+  },
+  "checks": {
+    "data": true,
+    "reuse": true,
+    "images": true,
+    "prior_local_duplicates": false
+  },
+  "notes": "정량 패널만 재현. 원본 페이지의 서술문과 로고 제외, 헤더 화살표·색·글꼴·막대 상대 여백 근사. 예시 기업명 일부 축약.",
+  "source_observation": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf#page=132",
+  "images": {
+    "source": "cbf6da7cc5f2b8a80e6764e594217bce1c3cf71f74de0f2d1659ba23b59537b5",
+    "neutral": "dab5443e31b8275a597bb02683a98bab82a49a9436b481ed0c152cf00523bb32"
+  },
+  "observed_at": "2026-12-19T04:06:27.512662+09:00"
+}

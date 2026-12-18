@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261219_mckinsey_fashion_value_chain_p132",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-18T19:06:28.246482+00:00",
+  "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+  "figure_ref": "PDF printed page 132 (zero-based page 131), value chain quantitative panel",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "chart.py": "187acb2d79431610a090f81cf910167681d9f37f72774f9501a459a9d4ae3d29",
+    "config.json": "bf3b09abf80c802ccb92e17eca35a2985594b2942b3b9c2161816c56dd0fb3f5",
+    "record.json": "1798751efb7df026121ca9481a27550f78b721c9c8c96afedbe2ac136fc8a426",
+    "validation.json": "71e6cb6fa35e37fb7dc430654d870f51c4280e7bacd20ff26ac7335991c29dbd",
+    "data.csv": "ada86cd55557b8b638d373200f9854cee7daae348a881bb84b5d3e8cf9ab5b5f",
+    "requirements.txt": "f6b8f6d7a84b6d2019acc12cc2ea22028fd5636bac2675aa774d1c9c304ed537",
+    "card.md": "cfa937eb4323854cc5e81dbb3e54b1c9a5d76dd565ed9425d65f6c1cbe7e94eb"
+  },
+  "payload_sha256": "b94a5773185812a05b974ec6252e6de8fedcfa30ce801caadd0ef38b22d909cb"
+}

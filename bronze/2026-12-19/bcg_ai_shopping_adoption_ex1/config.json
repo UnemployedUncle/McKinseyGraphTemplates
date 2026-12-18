@@ -1,0 +1,43 @@
+{
+  "THEME": {
+    "source": {
+      "ink": "#222222",
+      "colors": [
+        "#9cf875",
+        "#103b21",
+        "#19b760"
+      ],
+      "label_colors": [
+        "black",
+        "white",
+        "white"
+      ]
+    },
+    "neutral": {
+      "ink": "#222222",
+      "colors": [
+        "#a9c8bb",
+        "#235b4b",
+        "#438d78"
+      ],
+      "label_colors": [
+        "black",
+        "black",
+        "white"
+      ]
+    }
+  },
+  "CONTEXT": {
+    "type": "adoption_panels",
+    "figsize": [
+      10,
+      6.4
+    ],
+    "title": "AI use in shopping has increased across consumer groups",
+    "subtitle": "Consumers using AI during a purchase journey in the past year (%)",
+    "panel_labels": [
+      "ALL CONSUMERS"
+    ],
+    "footnote": "Source: BCG Center for Customer Insight survey 2026; Global Consumer Radar 2025. 2026 n=13,189, 12 markets."
+  }
+}

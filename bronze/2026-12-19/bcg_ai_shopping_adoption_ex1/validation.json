@@ -1,0 +1,48 @@
+{
+  "status": "verified",
+  "render_status": "passed",
+  "original_comparison": "passed",
+  "human_review": "pending",
+  "fidelity_score": 4.57,
+  "scores": {
+    "chart_type": 5,
+    "data_order": 5,
+    "axes": 5,
+    "color_emphasis": 4,
+    "labels_annotations": 5,
+    "title_legend": 4,
+    "aspect_whitespace": 4
+  },
+  "score_basis": {
+    "chart_type": "원본 유형과 패널 구성 유지",
+    "data_order": "공개 정량값과 원본 순서 보존",
+    "axes": "영점 및 단위 유지",
+    "color_emphasis": "원본 계열 색상 근사",
+    "labels_annotations": "공개 레이블 및 계산 주석 유지",
+    "title_legend": "표현 축약 및 글꼴 근사",
+    "aspect_whitespace": "정량 패널에 맞춰 여백 근사"
+  },
+  "render_iterations": 2,
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3"
+  },
+  "checks": {
+    "data": true,
+    "reuse": true,
+    "images": true,
+    "prior_local_duplicates": false
+  },
+  "notes": "원본 499×319 이미지로 확인. 제목 표현, 그룹 헤더 배경, 점선, 색과 여백 근사. 고해상도 원본 직접 확인하지 못함.",
+  "source_observation": "https://boston-consulting-group-brightspot.s3.amazonaws.com/f9/86/78a72d8b4b5db673500685ec5391/how-ai-is-reshaping-the-consumer-purchase-journey-ex01.png",
+  "images": {
+    "source": "e1ad80df72fb5f2e745a4b7ec6068be27f0ef280b3fd561e5fc04d716293fd99",
+    "neutral": "99d24a7326189ff459c3bed6812d968c37e011dd15c6758ce0fd80c41d324099"
+  },
+  "observed_at": "2026-12-19T04:06:26.595837+09:00"
+}

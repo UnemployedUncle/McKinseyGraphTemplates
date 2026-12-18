@@ -1,0 +1,29 @@
+category,metric,value,unit,period,denominator,panel,provenance
+"Manufacturing, production
+and raw materials",sample,62,companies,2025,included companies,,reported
+"Manufacturing, production
+and raw materials",ep_index,13,index,2025,2021=100 (source index),,reported
+"Manufacturing, production
+and raw materials",ep_change,17,%,2021–2025,source EP development,,reported
+"Manufacturing, production
+and raw materials",ebita_margin,11.8,%,2025,revenue (source average),,reported
+"Brands and
+mono-brand retail",sample,171,companies,2025,included companies,,reported
+"Brands and
+mono-brand retail",ep_index,156,index,2025,2021=100 (source index),,reported
+"Brands and
+mono-brand retail",ep_change,1,%,2021–2025,source EP development,,reported
+"Brands and
+mono-brand retail",ebita_margin,15.2,%,2025,revenue (source average),,reported
+"Multi-brand and
+specialty retail",sample,108,companies,2025,included companies,,reported
+"Multi-brand and
+specialty retail",ep_index,66,index,2025,2021=100 (source index),,reported
+"Multi-brand and
+specialty retail",ep_change,-19,%,2021–2025,source EP development,,reported
+"Multi-brand and
+specialty retail",ebita_margin,9.4,%,2025,revenue (source average),,reported
+Online retail,sample,21,companies,2025,included companies,,reported
+Online retail,ep_index,13,index,2025,2021=100 (source index),,reported
+Online retail,ep_change,5,%,2021–2025,source EP development,,reported
+Online retail,ebita_margin,4.9,%,2025,revenue (source average),,reported

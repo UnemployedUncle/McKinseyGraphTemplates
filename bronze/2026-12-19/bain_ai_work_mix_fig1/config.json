@@ -1,0 +1,40 @@
+{
+  "THEME": {
+    "source": {
+      "ink": "#222222",
+      "colors": [
+        "#cfcfcd",
+        "#ff6265",
+        "#cc0000"
+      ],
+      "label_colors": [
+        "black",
+        "white",
+        "white"
+      ]
+    },
+    "neutral": {
+      "ink": "#222222",
+      "colors": [
+        "#d1d7d4",
+        "#77aa95",
+        "#276b5c"
+      ],
+      "label_colors": [
+        "black",
+        "black",
+        "white"
+      ]
+    }
+  },
+  "CONTEXT": {
+    "type": "stacked_share",
+    "figsize": [
+      10,
+      2.25
+    ],
+    "title": "Share of productive work performed",
+    "subtitle": "",
+    "footnote": "Source: Bain People & Organization Survey on AI and the Workforce, Aug 2026 (n=610). Totals may differ due to rounding."
+  }
+}

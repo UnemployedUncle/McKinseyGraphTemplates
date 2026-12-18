@@ -1,0 +1,48 @@
+{
+  "status": "verified",
+  "render_status": "passed",
+  "original_comparison": "passed",
+  "human_review": "pending",
+  "fidelity_score": 4.71,
+  "scores": {
+    "chart_type": 5,
+    "data_order": 5,
+    "axes": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 5,
+    "title_legend": 4,
+    "aspect_whitespace": 4
+  },
+  "score_basis": {
+    "chart_type": "원본 유형과 패널 구성 유지",
+    "data_order": "공개 정량값과 원본 순서 보존",
+    "axes": "영점 및 단위 유지",
+    "color_emphasis": "원본 계열 색상 근사",
+    "labels_annotations": "공개 레이블 및 계산 주석 유지",
+    "title_legend": "표현 축약 및 글꼴 근사",
+    "aspect_whitespace": "정량 패널에 맞춰 여백 근사"
+  },
+  "render_iterations": 2,
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3"
+  },
+  "checks": {
+    "data": true,
+    "reuse": true,
+    "images": true,
+    "prior_local_duplicates": false
+  },
+  "notes": "원본 1000×152 썸네일을 확인. 101% 반올림의 폭만 정규화. 범례 명칭 축약, 글꼴 및 세로 여백 근사. 인터랙션 제외.",
+  "source_observation": "https://public.flourish.studio/visualisation/30949758/thumbnail",
+  "images": {
+    "source": "75c510441657ae27fb483eb267ca49b9716ae5646cb439514fd60f419fc774be",
+    "neutral": "b9c649262a552dc32b21870e7fc90012c4b6b539d75ee3c285ad3977eaa59cae"
+  },
+  "observed_at": "2026-12-19T04:06:25.346063+09:00"
+}

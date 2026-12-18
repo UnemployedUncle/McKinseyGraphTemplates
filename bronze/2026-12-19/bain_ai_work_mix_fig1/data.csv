@@ -1,0 +1,7 @@
+category,metric,value,unit,period,denominator,panel,provenance
+Today,Human alone,56,%,2026-08,productive work,,reported
+Today,Human with AI,34,%,2026-08,productive work,,reported
+Today,Fully automated,10,%,2026-08,productive work,,reported
+In 3 years,Human alone,29,%,2029 expectation,productive work,,reported
+In 3 years,Human with AI,47,%,2029 expectation,productive work,,reported
+In 3 years,Fully automated,25,%,2029 expectation,productive work,,reported

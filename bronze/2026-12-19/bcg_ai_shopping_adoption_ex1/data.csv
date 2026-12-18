@@ -1,0 +1,10 @@
+category,metric,value,unit,period,denominator,panel,provenance
+2025,ai_purchase_use,10,%,2025,survey respondents in group,year,reported
+2026,ai_purchase_use,31,%,2026,survey respondents in group,year,reported
+High income,ai_purchase_use,43,%,2026,survey respondents in group,By income,reported
+Middle income,ai_purchase_use,31,%,2026,survey respondents in group,By income,reported
+Low income,ai_purchase_use,21,%,2026,survey respondents in group,By income,reported
+Gen Z,ai_purchase_use,42,%,2026,survey respondents in group,By generation,reported
+Millennials,ai_purchase_use,42,%,2026,survey respondents in group,By generation,reported
+Gen X,ai_purchase_use,30,%,2026,survey respondents in group,By generation,reported
+Baby Boomers,ai_purchase_use,17,%,2026,survey respondents in group,By generation,reported

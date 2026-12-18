@@ -1,0 +1,52 @@
+{
+  "source_url": "https://www.bcg.com/publications/2026/how-consumers-use-ai-to-shop-and-buy",
+  "source_title": "How AI Is Reshaping the Consumer Purchase Journey",
+  "published_date": "2026-12-10",
+  "collected_date": "2026-12-19",
+  "figure_ref": "Exhibit 1",
+  "chart_key": "bcg_ai_shopping_adoption_ex1",
+  "original_asset": "https://boston-consulting-group-brightspot.s3.amazonaws.com/f9/86/78a72d8b4b5db673500685ec5391/how-ai-is-reshaping-the-consumer-purchase-journey-ex01.png",
+  "business_context": "Agent 최초 이용률의 기간별 증가와 조직별 편차 비교",
+  "key_message": "AI 쇼핑 이용률이 2025년 10%에서 2026년 31%로 증가했고 고소득층(43%)과 젊은 세대(42%)에서 높다.",
+  "chart_type": "adoption_panels",
+  "insight_type": "Adoption growth and segment heterogeneity",
+  "encoding": "왼쪽 x=연도, y=응답률, 밝은/어두운 녹색; 오른쪽 x=응답률, y=소득·세대; 점선=전체 31%; 3x는 반올림 파생 주석.",
+  "data_spec": {
+    "fields": [
+      "category",
+      "metric",
+      "value",
+      "unit",
+      "period",
+      "denominator",
+      "panel",
+      "provenance"
+    ],
+    "reported_count": 9,
+    "units": [
+      "%"
+    ],
+    "periods": [
+      "2025",
+      "2026"
+    ],
+    "source": "Source: BCG Center for Customer Insight survey 2026; Global Consumer Radar 2025. 2026 n=13,189, 12 markets."
+  },
+  "data_recipe": [
+    "동일 문항으로 연도별 응답률을 산출한다.",
+    "소득·세대별 유효 응답자를 분모로 그룹별 비율을 산출한다.",
+    "전체 추세는 세로 막대, 세그먼트는 가로 막대로 배치하고 최신 전체 비율을 기준선으로 표시한다."
+  ],
+  "message_conditions": "2026년 12개 시장 13,189명; 2025년과 세부 그룹의 유효 표본 및 가중치는 미공개. 횡단면 비교로 동일인 변화나 소득의 인과 효과를 추정하지 않는다.",
+  "design_moves": "왼쪽 x=연도, y=응답률, 밝은/어두운 녹색; 오른쪽 x=응답률, y=소득·세대; 점선=전체 31%; 3x는 반올림 파생 주석.",
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "diff_notes": "원본 499×319 이미지로 확인. 제목 표현, 그룹 헤더 배경, 점선, 색과 여백 근사. 고해상도 원본 직접 확인하지 못함.",
+  "training_pair": {
+    "instruction": "주어진 정량 입력을 원본 유형과 의미를 유지하는 재사용 Python 차트로 렌더링한다.",
+    "response": "정확한 입력은 같은 묶음의 data.csv와 config.json. chart.py의 render(data, theme, context) 실행: python chart.py --theme source --output source.png --dpi 200. requirements.txt 의존성 사용."
+  },
+  "split_group": "https://www.bcg.com/publications/2026/how-consumers-use-ai-to-shop-and-buy",
+  "human_review": "pending",
+  "training_eligible": false
+}
