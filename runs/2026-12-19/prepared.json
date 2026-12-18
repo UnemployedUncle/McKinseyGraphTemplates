@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-19",
+  "started_at": "2026-12-19T04:00:20+09:00",
+  "local_validated_at": "2026-12-19T04:06:29+09:00",
+  "recorded_at": "2026-12-18T19:16:50.337Z",
+  "prepared_complete": true,
+  "delivery_ready": false,
+  "delivered": false,
+  "counts": {
+    "bronze": 137,
+    "silver": 0,
+    "gold": 0,
+    "original_verified": 70
+  },
+  "new_count": 3,
+  "target_count": 3,
+  "bronze_commit": "68f432dbb64e048a8604289dd47f3603f7bbb62b",
+  "previous_head": "40e83255b9d8df1792a5c407a2c13f221355b28d",
+  "ci": {
+    "run_id": 50369034354,
+    "status": "in_progress",
+    "conclusion": null,
+    "last_confirmed_step": "Run python scripts/medallion.py validate"
+  },
+  "library_archive_status": "upload failed: AccessDeny",
+  "source_render_status": "3/3 verified by agent: McKinsey 4.57, BCG 4.57, Bain 4.71; human review pending",
+  "bundle_paths": [
+    "bronze/2026-12-19/bain_ai_work_mix_fig1",
+    "bronze/2026-12-19/bcg_ai_shopping_adoption_ex1",
+    "bronze/2026-12-19/mckinsey_fashion_value_chain_p132"
+  ],
+  "payload_sha256": {
+    "bronze/2026-12-19/bain_ai_work_mix_fig1": "532c9903572dae6e346f76c197d28b9a07f4213e72434e60d13f5a739adfc2f3",
+    "bronze/2026-12-19/bcg_ai_shopping_adoption_ex1": "bc39f4086fa13c2378e10025fd29d03e35002d7bb1ca57144587b1dbd7aeba2c",
+    "bronze/2026-12-19/mckinsey_fashion_value_chain_p132": "b94a5773185812a05b974ec6252e6de8fedcfa30ce801caadd0ef38b22d909cb"
+  },
+  "image_sha256": {
+    "artifacts/bain_ai_work_mix_fig1/source.png": "75c510441657ae27fb483eb267ca49b9716ae5646cb439514fd60f419fc774be",
+    "artifacts/bain_ai_work_mix_fig1/neutral.png": "b9c649262a552dc32b21870e7fc90012c4b6b539d75ee3c285ad3977eaa59cae",
+    "artifacts/bcg_ai_shopping_adoption_ex1/source.png": "e1ad80df72fb5f2e745a4b7ec6068be27f0ef280b3fd561e5fc04d716293fd99",
+    "artifacts/bcg_ai_shopping_adoption_ex1/neutral.png": "99d24a7326189ff459c3bed6812d968c37e011dd15c6758ce0fd80c41d324099",
+    "artifacts/mckinsey_fashion_value_chain_p132/source.png": "cbf6da7cc5f2b8a80e6764e594217bce1c3cf71f74de0f2d1659ba23b59537b5",
+    "artifacts/mckinsey_fashion_value_chain_p132/neutral.png": "dab5443e31b8275a597bb02683a98bab82a49a9436b481ed0c152cf00523bb32"
+  },
+  "archive": {
+    "name": "Consulting_Graph_Template_2026-12-19_PREPARED.zip",
+    "size_bytes": 793417,
+    "files": 40,
+    "sha256": "a1461fcc90ad3f1331c5c46f66ad90d333da510c26d19b303c95b6f3bb4c2c71",
+    "persistent_library": false
+  },
+  "limitations": [
+    "Full repository clone DNS failed; exact current medallion script used in isolated ingest and validate; existing remote catalog preserved and new script-generated entries merged; remote CI unit tests and validate succeeded.",
+    "McKinsey recent graphic access failed; 30-day PDF p132 selected, original screenshot checked; quantitative panel only, typography and header approximated; exact EP calculation not disclosed.",
+    "BCG recent eligible graphics duplicated or not legible; 30-day Exhibit 1 selected, official 499x319 image, not high resolution; labels, colors, layout approximated.",
+    "Bain 2026-12-16 Figure 1; published future shares sum to 101% due to rounding; only bar widths normalized. Forecast expectations not realized outcomes. Static thumbnail comparison.",
+    "Prior 15 unposted candidates not included; 15 accessible previous records checked. Library ZIP upload denied; next-run local archive access unconfirmed. ZIP catalog contains only today's 3 entries."
+  ],
+  "validation": {
+    "reported_csv_values": 31,
+    "digitized_csv_values": 0,
+    "synthetic_csv_values": 0,
+    "local_tests": "4/4",
+    "independent_package_tests": "5/5",
+    "remote_blob_matches": 24,
+    "unchanged_existing_nonindex_blobs": 1171,
+    "remote_manifest_matches": 3,
+    "original_images_stored": false,
+    "human_review": "pending",
+    "training_eligible": false
+  }
+}
