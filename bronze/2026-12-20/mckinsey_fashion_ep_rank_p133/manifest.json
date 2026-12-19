@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261220_mckinsey_fashion_ep_rank_p133",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-19T18:18:24.754812+00:00",
+  "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+  "figure_ref": "PDF printed page 133 (zero-based page 132), right top-20 EP ranking panel",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "validation.json": "5d19c253487062779c83e0d45f8fa7b093f6529f405ad5d11dc2bd5910e71ed2",
+    "requirements.txt": "977885e13b189ea9e7a1b185f9eb7bfa710f54368ce819dbda1dc7f2472922fb",
+    "record.json": "b2ab00533a1ab99de0f0698c582a77c2b16cf894bb80ed75dc2c522fa84d07ff",
+    "config.json": "d52f40ba19eeb009f5db65389e0e6f009e31b0ca20fdd5b0ff07304c828cd2c0",
+    "data.csv": "305bd29f787e32dcc3bba2b3b389729f57effad69ba50623292b1e2f6935a842",
+    "chart.py": "e3f71b83ce61fafb48127fb44361d0babe4cffd0e5cb795328548c73dfa6b8a5",
+    "card.md": "41886755521b5b5eca873a36a0e799f08f868dd96dbf16435ebde301b8245dc4"
+  },
+  "payload_sha256": "2fcd1adbd15be55f997c8fdc06e81cc3d183570629e8435fdf4759e8ac682fa9"
+}

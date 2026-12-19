@@ -1,0 +1,45 @@
+{
+  "source_url": "https://www.bcg.com/publications/2026/how-consumers-use-ai-to-shop-and-buy",
+  "source_title": "How AI Is Reshaping the Consumer Purchase Journey",
+  "publication_date": "2026-12-10",
+  "collected_date": "2026-12-20",
+  "figure_ref": "Exhibit 5",
+  "chart_key": "bcg_ai_shopping_trust_ex5",
+  "source_image_url": null,
+  "business_context": "AI 활용 소비자는 추천을 신뢰하는 비율이 구매 위임을 신뢰하는 비율보다 높다. 세대와 소득별 격차도 관찰된다. 구매 위임에는 추가적인 안전장치가 필요할 수 있다.",
+  "key_message": "AI 이용자의 추천 신뢰(52%)와 직접 구매 위임 신뢰(39%) 사이에는 13%p 차이가 있다.",
+  "chart_type": "dumbbell",
+  "encoding": "원본 관찰: y=세대·소득별 집단, x=응답률, 밝고 진한 녹색 두 점, 연결선, 직접 레이블, 공통 0~100% 축과 그룹 구분. 재사용: Agent 추천 수용과 실제 실행 승인 의향 비교.",
+  "data_spec": {
+    "fields": [
+      "group",
+      "category",
+      "delegate",
+      "recommend",
+      "group_offset",
+      "unit",
+      "period",
+      "denominator",
+      "provenance"
+    ],
+    "period": "Share of AI users in a purchase journey (%) | 2026",
+    "source": "Source: BCG Center for Customer Insight survey, 2026 (13,189 consumers in 12 markets). Top two response boxes."
+  },
+  "data_recipe": [
+    "동일 응답자 기준으로 추천 신뢰와 실행 위임 신뢰 두 문항 측정",
+    "상위 두 응답 범주를 집단별 비율로 산출",
+    "동일한 0~100 척도에 두 점을 연결",
+    "차이는 percentage points로 읽는다"
+  ],
+  "message_conditions": "전체 소비자 표본 13,189명이나 AI 사용자 및 각 세그먼트 유효 n과 가중치는 미공개. 신뢰 응답은 실제 위임 행동이나 인과효과가 아니다. 저해상도 원본으로 글꼴·간격 근사.",
+  "design_moves": "원본 관찰: y=세대·소득별 집단, x=응답률, 밝고 진한 녹색 두 점, 연결선, 직접 레이블, 공통 0~100% 축과 그룹 구분. 재사용: Agent 추천 수용과 실제 실행 승인 의향 비교.",
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "diff_notes": "전체 소비자 표본 13,189명이나 AI 사용자 및 각 세그먼트 유효 n과 가중치는 미공개. 신뢰 응답은 실제 위임 행동이나 인과효과가 아니다. 저해상도 원본으로 글꼴·간격 근사.",
+  "training_pair": {
+    "instruction": "Reproduce the stated quantitative panel using the accompanying CSV and configuration.",
+    "response": "Run chart.py with --theme source --output source.png --dpi 200. Input is the exact sibling data.csv and config.json; render(data, theme, context) is the function in chart.py."
+  },
+  "split_group": "https://www.bcg.com/publications/2026/how-consumers-use-ai-to-shop-and-buy",
+  "training_eligible": false
+}

@@ -1,0 +1,9 @@
+group,category,delegate,recommend,group_offset,unit,period,denominator,provenance
+All,All AI users,39,52,0,percent,2026,"AI users in purchase journey in past year, segment",reported
+By generation,Gen Z,41,55,1,percent,2026,"AI users in purchase journey in past year, segment",reported
+By generation,Millennials,45,56,1,percent,2026,"AI users in purchase journey in past year, segment",reported
+By generation,Gen X,37,51,1,percent,2026,"AI users in purchase journey in past year, segment",reported
+By generation,Baby Boomers,27,40,1,percent,2026,"AI users in purchase journey in past year, segment",reported
+By income,High income,42,54,2,percent,2026,"AI users in purchase journey in past year, segment",reported
+By income,Middle income,40,52,2,percent,2026,"AI users in purchase journey in past year, segment",reported
+By income,Low income,36,51,2,percent,2026,"AI users in purchase journey in past year, segment",reported

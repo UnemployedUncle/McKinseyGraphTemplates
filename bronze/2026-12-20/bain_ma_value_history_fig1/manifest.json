@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261220_bain_ma_value_history_fig1",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-19T18:18:22.762465+00:00",
+  "source_url": "https://www.bain.com/insights/looking-back-m-and-a-report-2027/",
+  "figure_ref": "Figure 1, deal value view",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "validation.json": "7f7ad495e358ce7d55e5928d1269335c5dd37b55d166fb07ce3cdda1c6d4059b",
+    "requirements.txt": "977885e13b189ea9e7a1b185f9eb7bfa710f54368ce819dbda1dc7f2472922fb",
+    "record.json": "013b715a3d63dac84b46b077ffbd3239cbc3534f2bdd39933090ab0493c59d9b",
+    "config.json": "8ed9cf8f67c694cc6f28377a2e1f5a24353a1ddef8bd7cab1e05694c0594aaf4",
+    "data.csv": "9293593671d142fa60917415a3d7e586c9f5b9cc671a0975faf4234d5775886b",
+    "chart.py": "e3f71b83ce61fafb48127fb44361d0babe4cffd0e5cb795328548c73dfa6b8a5",
+    "card.md": "1c9c0ab7087ba96c71bf2f39c7cb2ecb38617fb000050db2315d5427ee89f5e6"
+  },
+  "payload_sha256": "92053ef918d4fe4af9f7d8fd38d2681af55f6907fa85a832b3d75a5b7d20f991"
+}

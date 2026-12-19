@@ -1,0 +1,42 @@
+{
+  "render_status": "passed",
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "scores": {
+    "type": 5,
+    "values_order": 4,
+    "axis": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 5,
+    "title_legend": 4,
+    "aspect_spacing": 4
+  },
+  "score_basis": {
+    "type": "Same stacked annual deal value panel with side callouts",
+    "values_order": "Totals exact; segment boundaries manually estimated",
+    "axis": "Zero baseline and selected year ticks",
+    "color_emphasis": "Red/lavender/purple/gray palette approximated",
+    "labels_annotations": "Totals and four YTD callouts retained",
+    "title_legend": "Legend rearranged; no interactive tabs",
+    "aspect_spacing": "Panel aspect similar; whitespace and font differ"
+  },
+  "original_inspected": true,
+  "original_reference": "Figure 1, deal value view",
+  "render_iterations": 2,
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200",
+    "PYTHONDONTWRITEBYTECODE=1 python -m unittest -v test_templates"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3"
+  },
+  "data_checks_passed": true,
+  "reuse_smoke_test_passed": true,
+  "images_visually_checked": true,
+  "human_review": "pending",
+  "training_eligible": false,
+  "diff_notes": "세부 구간은 1000x551 썸네일의 경계를 육안 판독해 공개 총액에 비례 배분한 추정값이다. ±0.12조 USD는 보수적 판독 범위이지 신뢰구간 아님. 2026E 총액과 YTD 성장률의 기간은 다르다. 거래 건수 탭은 재현하지 않음."
+}

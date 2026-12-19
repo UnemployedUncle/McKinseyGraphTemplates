@@ -1,0 +1,42 @@
+{
+  "render_status": "passed",
+  "validation_status": "verified",
+  "fidelity_score": 4.71,
+  "scores": {
+    "type": 5,
+    "values_order": 5,
+    "axis": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 5,
+    "title_legend": 4,
+    "aspect_spacing": 4
+  },
+  "score_basis": {
+    "type": "Same horizontal bars and independent rank column",
+    "values_order": "20 exact EP amounts and 20 rank changes; 2 new entrants",
+    "axis": "Common zero and no numeric ticks",
+    "color_emphasis": "Navy and light blue with green/red rank changes",
+    "labels_annotations": "Direct labels and rank changes preserved",
+    "title_legend": "Paraphrased title; no original typography",
+    "aspect_spacing": "Panel only; wider whitespace around bars"
+  },
+  "original_inspected": true,
+  "original_reference": "PDF printed page 133 (zero-based page 132), right top-20 EP ranking panel",
+  "render_iterations": 2,
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200",
+    "PYTHONDONTWRITEBYTECODE=1 python -m unittest -v test_templates"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3"
+  },
+  "data_checks_passed": true,
+  "reuse_smoke_test_passed": true,
+  "images_visually_checked": true,
+  "human_review": "pending",
+  "training_eligible": false,
+  "diff_notes": "전체 모집단의 이익 분포 및 자본비용 계산법은 이 패널에 미공개. 전년 순위가 없는 기업에는 별도 표시 필요. FY 기준이 일부 다르며 인과 분석 불가."
+}

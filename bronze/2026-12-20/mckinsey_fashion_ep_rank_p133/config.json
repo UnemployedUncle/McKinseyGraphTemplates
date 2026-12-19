@@ -1,0 +1,36 @@
+{
+  "THEME": {
+    "source": {
+      "colors": [
+        "#14395B",
+        "#C0CDDF"
+      ],
+      "positive": "#00AD54",
+      "negative": "#F04444"
+    },
+    "neutral": {
+      "colors": [
+        "#327D68",
+        "#A7C6BB",
+        "#7599AD",
+        "#D7DEDA"
+      ],
+      "positive": "#327D68",
+      "negative": "#A05245"
+    }
+  },
+  "CONTEXT": {
+    "kind": "rank",
+    "figsize": [
+      9,
+      8
+    ],
+    "title": "Top 20 companies by economic profit, 2025",
+    "subtitle": "USD millions | FY2025; rank change relative to 2024",
+    "rank_header": "Change in rank\nvs. 2024",
+    "legend": [
+      "New entrants vs. 2024"
+    ],
+    "note": "Source: McKinsey Global Fashion Index. FY-1 used when fiscal year ends before June."
+  }
+}

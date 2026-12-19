@@ -1,0 +1,42 @@
+{
+  "render_status": "passed",
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "scores": {
+    "type": 5,
+    "values_order": 5,
+    "axis": 5,
+    "color_emphasis": 4,
+    "labels_annotations": 5,
+    "title_legend": 4,
+    "aspect_spacing": 4
+  },
+  "score_basis": {
+    "type": "Same grouped horizontal dumbbells",
+    "values_order": "All 16 displayed percentages and order retained",
+    "axis": "Common 0 to 100 top axis",
+    "color_emphasis": "Approximate two greens; first row bold not boxed",
+    "labels_annotations": "Direct values, group labels and lines retained",
+    "title_legend": "Title paraphrased and legend shortened",
+    "aspect_spacing": "Approximate margins and group spacing"
+  },
+  "original_inspected": true,
+  "original_reference": "Exhibit 5",
+  "render_iterations": 2,
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200",
+    "PYTHONDONTWRITEBYTECODE=1 python -m unittest -v test_templates"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3"
+  },
+  "data_checks_passed": true,
+  "reuse_smoke_test_passed": true,
+  "images_visually_checked": true,
+  "human_review": "pending",
+  "training_eligible": false,
+  "diff_notes": "전체 소비자 표본 13,189명이나 AI 사용자 및 각 세그먼트 유효 n과 가중치는 미공개. 신뢰 응답은 실제 위임 행동이나 인과효과가 아니다. 저해상도 원본으로 글꼴·간격 근사."
+}

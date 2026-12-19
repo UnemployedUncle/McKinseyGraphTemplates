@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "counts": {
-    "bronze": 137,
+    "bronze": 140,
     "silver": 0,
     "gold": 0
   },
@@ -1922,6 +1922,48 @@
       "key_message": "브랜드·단일 브랜드 유통의 평균 EP 지수는 156으로 제조와 온라인 유통(각 13)보다 높다.",
       "historical_agent_status": "verified",
       "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261220_bain_ma_value_history_fig1",
+      "tier": "bronze",
+      "path": "bronze/2026-12-20/bain_ma_value_history_fig1",
+      "contract": "render-v1",
+      "payload_sha256": "92053ef918d4fe4af9f7d8fd38d2681af55f6907fa85a832b3d75a5b7d20f991",
+      "human_review": "pending",
+      "source_url": "https://www.bain.com/insights/looking-back-m-and-a-report-2027/",
+      "figure_ref": "Figure 1, deal value view",
+      "key_message": "2026년 전체 M&A 발표액 전망은 5.6조 달러이며 11월 15일까지 전년 동기보다 16% 증가했다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261220_bcg_ai_shopping_trust_ex5",
+      "tier": "bronze",
+      "path": "bronze/2026-12-20/bcg_ai_shopping_trust_ex5",
+      "contract": "render-v1",
+      "payload_sha256": "17f822cd62f46ec5c48a73512b31144a95872e6018560b6c165a301234e79622",
+      "human_review": "pending",
+      "source_url": "https://www.bcg.com/publications/2026/how-consumers-use-ai-to-shop-and-buy",
+      "figure_ref": "Exhibit 5",
+      "key_message": "AI 이용자의 추천 신뢰(52%)와 직접 구매 위임 신뢰(39%) 사이에는 13%p 차이가 있다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261220_mckinsey_fashion_ep_rank_p133",
+      "tier": "bronze",
+      "path": "bronze/2026-12-20/mckinsey_fashion_ep_rank_p133",
+      "contract": "render-v1",
+      "payload_sha256": "2fcd1adbd15be55f997c8fdc06e81cc3d183570629e8435fdf4759e8ac682fa9",
+      "human_review": "pending",
+      "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+      "figure_ref": "PDF printed page 133 (zero-based page 132), right top-20 EP ranking panel",
+      "key_message": "경제적 이익의 규모와 순위 변화는 별개의 정보이며 신규 진입 기업을 함께 표시하면 경쟁구도 변화를 파악할 수 있다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.71,
       "training_eligible": false
     }
   ]

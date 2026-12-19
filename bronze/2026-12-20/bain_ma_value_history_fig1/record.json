@@ -1,0 +1,52 @@
+{
+  "source_url": "https://www.bain.com/insights/looking-back-m-and-a-report-2027/",
+  "source_title": "Look Back at M&A in 2026: What the Year Taught Us about the State of M&A",
+  "publication_date": "2026-12-14",
+  "collected_date": "2026-12-20",
+  "figure_ref": "Figure 1, deal value view",
+  "chart_key": "bain_ma_value_history_fig1",
+  "source_image_url": "https://public.flourish.studio/visualisation/30932623/thumbnail",
+  "business_context": "전략적 거래, 금융 투자자 거래와 벤처 자본 거래를 장기 시계열로 비교한다. 2026년에는 벤처 자본 거래액 증가율이 크게 나타났다. 연말 전체 전망은 별도 회색 구간이다.",
+  "key_message": "2026년 전체 M&A 발표액 전망은 5.6조 달러이며 11월 15일까지 전년 동기보다 16% 증가했다.",
+  "chart_type": "stacked",
+  "encoding": "원본 관찰: x=연도, y=거래액, 세 종류 누적 막대와 2026 회색 전망, 총액 직접 표기, 오른쪽 YTD 변화 콜아웃. 재사용: 거래 유형별 장기 추세 및 전망.",
+  "data_spec": {
+    "fields": [
+      "category",
+      "total",
+      "strategic",
+      "financial",
+      "venture",
+      "estimate",
+      "unit",
+      "period",
+      "denominator",
+      "total_provenance",
+      "strategic_provenance",
+      "financial_provenance",
+      "venture_provenance",
+      "estimate_provenance",
+      "error_bound",
+      "calculation"
+    ],
+    "period": "USD trillions | 2007–2026E",
+    "source": "Source: Dealogic / Bain. Segment values estimated from thumbnail; 2026E includes year-end estimate."
+  },
+  "data_recipe": [
+    "연도별 동일 범주의 발표 거래액 집계",
+    "거래 유형별 금액을 분해하고 전체 합계와 대조",
+    "현재 연도 관측값과 전망 잔여분을 분리",
+    "별도 YTD 성장률은 같은 날짜 범위에서 산출"
+  ],
+  "message_conditions": "세부 구간은 1000x551 썸네일의 경계를 육안 판독해 공개 총액에 비례 배분한 추정값이다. ±0.12조 USD는 보수적 판독 범위이지 신뢰구간 아님. 2026E 총액과 YTD 성장률의 기간은 다르다. 거래 건수 탭은 재현하지 않음.",
+  "design_moves": "원본 관찰: x=연도, y=거래액, 세 종류 누적 막대와 2026 회색 전망, 총액 직접 표기, 오른쪽 YTD 변화 콜아웃. 재사용: 거래 유형별 장기 추세 및 전망.",
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "diff_notes": "세부 구간은 1000x551 썸네일의 경계를 육안 판독해 공개 총액에 비례 배분한 추정값이다. ±0.12조 USD는 보수적 판독 범위이지 신뢰구간 아님. 2026E 총액과 YTD 성장률의 기간은 다르다. 거래 건수 탭은 재현하지 않음.",
+  "training_pair": {
+    "instruction": "Reproduce the stated quantitative panel using the accompanying CSV and configuration.",
+    "response": "Run chart.py with --theme source --output source.png --dpi 200. Input is the exact sibling data.csv and config.json; render(data, theme, context) is the function in chart.py."
+  },
+  "split_group": "https://www.bain.com/insights/looking-back-m-and-a-report-2027/",
+  "training_eligible": false
+}

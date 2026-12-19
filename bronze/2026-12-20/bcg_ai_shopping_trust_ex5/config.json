@@ -1,0 +1,36 @@
+{
+  "THEME": {
+    "source": {
+      "colors": [
+        "#83D9B1",
+        "#008B49"
+      ],
+      "positive": "#008B49",
+      "negative": "#A05245"
+    },
+    "neutral": {
+      "colors": [
+        "#327D68",
+        "#A7C6BB",
+        "#7599AD",
+        "#D7DEDA"
+      ],
+      "positive": "#327D68",
+      "negative": "#A05245"
+    }
+  },
+  "CONTEXT": {
+    "kind": "dumbbell",
+    "figsize": [
+      10,
+      7.1
+    ],
+    "title": "AI users trust advice more than autonomous purchases",
+    "subtitle": "Share of AI users in a purchase journey (%) | 2026",
+    "legend": [
+      "Trust AI recommendations",
+      "Trust AI to make the purchase or decision"
+    ],
+    "note": "Source: BCG Center for Customer Insight survey, 2026 (13,189 consumers in 12 markets). Top two response boxes."
+  }
+}

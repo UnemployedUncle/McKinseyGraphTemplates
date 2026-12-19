@@ -1,0 +1,68 @@
+{
+  "THEME": {
+    "source": {
+      "colors": [
+        "#CC0000",
+        "#D2D0FA",
+        "#9D8DE8",
+        "#D0D0D0"
+      ],
+      "positive": "#008B49",
+      "negative": "#A05245"
+    },
+    "neutral": {
+      "colors": [
+        "#327D68",
+        "#A7C6BB",
+        "#7599AD",
+        "#D7DEDA"
+      ],
+      "positive": "#327D68",
+      "negative": "#A05245"
+    }
+  },
+  "CONTEXT": {
+    "kind": "stacked",
+    "figsize": [
+      12,
+      6.6
+    ],
+    "title": "Announced M&A market value by deal type",
+    "subtitle": "USD trillions | 2007–2026E",
+    "series": [
+      "strategic",
+      "financial",
+      "venture",
+      "estimate"
+    ],
+    "legend": [
+      "Strategic",
+      "Financial investors",
+      "Venture capital / corporate VC",
+      "2026 estimate"
+    ],
+    "side_provenance": "reported",
+    "side_unit": "percent",
+    "side_period": "2026 vs 2025 through November 15",
+    "side_title": "2025–2026 YTD change\n(through November 15)",
+    "side": [
+      [
+        "All M&A",
+        "16%"
+      ],
+      [
+        "Venture capital / corporate VC",
+        "143%"
+      ],
+      [
+        "Financial investors",
+        "−20%"
+      ],
+      [
+        "Strategic",
+        "14%"
+      ]
+    ],
+    "note": "Source: Dealogic / Bain. Segment values estimated from thumbnail; 2026E includes year-end estimate."
+  }
+}
