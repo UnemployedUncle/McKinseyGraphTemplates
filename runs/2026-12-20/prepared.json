@@ -5,7 +5,7 @@
   "independent_package_validated_at": "2026-12-20T03:27:06+09:00",
   "recorded_at": "2026-12-19T18:28:20.514Z",
   "prepared_complete": true,
-  "delivery_ready": false,
+  "delivery_ready": true,
   "delivered": false,
   "counts": {
     "bronze": 140,
@@ -19,9 +19,12 @@
   "previous_head": "e581a8f842e82d0206d0601462414e31c6a9e304",
   "ci": {
     "run_id": 50523431971,
-    "status": "in_progress",
-    "conclusion": null,
-    "last_confirmed_step": "Run python scripts/medallion.py validate"
+    "status": "completed",
+    "conclusion": "success",
+    "last_confirmed_step": "Complete job",
+    "artifact_id": 17323918441,
+    "artifact_size_bytes": 34117333,
+    "artifact_expires_at": "2027-01-18T18:29:16Z"
   },
   "library_archive_status": "upload failed: file retrieval attachment error",
   "source_render_status": "3/3 verified by agent: McKinsey 4.71, BCG 4.57, Bain 4.57; human review pending",
@@ -73,5 +76,22 @@
     "original_images_stored": false,
     "human_review": "pending",
     "training_eligible": false
+  },
+  "delivery_verification": {
+    "checked_at": "2026-12-20T07:14:55+09:00",
+    "archive_sha256_match": true,
+    "archive_crc_ok": true,
+    "image_sha256_matches": 6,
+    "manifest_file_sha256_matches": 21,
+    "payload_sha256_matches": 3,
+    "remote_manifest_blob_matches": 3,
+    "preview_inspected": true,
+    "source_figure_counts": [
+      1,
+      1,
+      1
+    ],
+    "status": "ready_for_dispatch",
+    "receipt_confirmed": false
   }
 }
