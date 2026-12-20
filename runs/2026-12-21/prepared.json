@@ -5,7 +5,7 @@
   "independent_package_validated_at": "2026-12-21T03:27:45+09:00",
   "recorded_at": "2026-12-20T18:28:53.067Z",
   "prepared_complete": true,
-  "delivery_ready": false,
+  "delivery_ready": true,
   "delivered": false,
   "counts": {
     "bronze": 143,
@@ -19,9 +19,12 @@
   "previous_head": "686b68935d39925a3b871eff661f34462976a63f",
   "ci": {
     "run_id": 50663094665,
-    "status": "in_progress",
-    "conclusion": null,
-    "last_confirmed_step": "Run python scripts/medallion.py validate"
+    "status": "completed",
+    "conclusion": "success",
+    "last_confirmed_step": "Complete job",
+    "artifact_id": 17381106575,
+    "artifact_size_bytes": 34741796,
+    "artifact_expires_at": "2027-01-19T18:30:51Z"
   },
   "library_archive_status": "upload failed: AccessDeny on file retrieval attachment",
   "source_render_status": "3/3 verified by agent: McKinsey 4.57, BCG 4.57, Bain 4.71; human review pending",
@@ -72,5 +75,28 @@
     "original_images_stored": false,
     "human_review": "pending",
     "training_eligible": false
+  },
+  "delivery_verification": {
+    "date": "2026-12-21",
+    "archive_sha256_match": true,
+    "archive_crc_pass": true,
+    "archive_file_count": 40,
+    "individual_payload_files_sha256_matches": 21,
+    "payload_sha256_matches": 3,
+    "remote_manifest_blob_matches": 3,
+    "remote_medallion_script_blob_match": true,
+    "image_sha256_matches": 6,
+    "image_dpi_200_matches": 6,
+    "contact_sheet_inspected": true,
+    "remote_catalog_counts": {
+      "bronze": 143,
+      "silver": 0,
+      "gold": 0,
+      "original_verified": 76
+    },
+    "duplicate_source_figure_pairs": 0,
+    "ci_success_confirmed": true,
+    "actual_recipient_receipt_confirmed": false,
+    "note": "Existing prepared package verified for delivery; no new renders or Bronze changes. Forecast callout +5 to +10 versus simple subtraction of rounded published fashion levels 72–78 minus 68 gives +4 to +10; underlying aggregation not disclosed, retain reported labels and flag for human review."
   }
 }
