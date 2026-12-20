@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-21",
+  "started_at": "2026-12-21T03:16:45+09:00",
+  "local_validated_at": "2026-12-21T03:22:09+09:00",
+  "independent_package_validated_at": "2026-12-21T03:27:45+09:00",
+  "recorded_at": "2026-12-20T18:28:53.067Z",
+  "prepared_complete": true,
+  "delivery_ready": false,
+  "delivered": false,
+  "counts": {
+    "bronze": 143,
+    "silver": 0,
+    "gold": 0,
+    "original_verified": 76
+  },
+  "new_count": 3,
+  "target_count": 3,
+  "bronze_commit": "1b2b9cc02ee20db444169f634b293c13bf1ec5d3",
+  "previous_head": "686b68935d39925a3b871eff661f34462976a63f",
+  "ci": {
+    "run_id": 50663094665,
+    "status": "in_progress",
+    "conclusion": null,
+    "last_confirmed_step": "Run python scripts/medallion.py validate"
+  },
+  "library_archive_status": "upload failed: AccessDeny on file retrieval attachment",
+  "source_render_status": "3/3 verified by agent: McKinsey 4.57, BCG 4.57, Bain 4.71; human review pending",
+  "bundle_paths": [
+    "bronze/2026-12-21/bain_holiday_grocery_shift",
+    "bronze/2026-12-21/bcg_ai_shopping_shortlist_ex4",
+    "bronze/2026-12-21/mckinsey_fashion_ep_mix_p127"
+  ],
+  "payload_sha256": {
+    "bronze/2026-12-21/bain_holiday_grocery_shift": "8a284e0f582b970b22f3fe0198e2431e3195bb36b8f4517a9dc8ac6d65d1cc2c",
+    "bronze/2026-12-21/bcg_ai_shopping_shortlist_ex4": "4ce76fa101a2c6d4e4c18802b25b06ca26bdf842fc48ef29d9af9c88afb7b05b",
+    "bronze/2026-12-21/mckinsey_fashion_ep_mix_p127": "c585b686a5c1c1a4bf572310a71ed0922a16c6298262497672b0df999c0436dc"
+  },
+  "image_sha256": {
+    "artifacts/bain_holiday_grocery_shift/neutral.png": "f3e1ed1cba30c401684af5bb788c91a121e2c80e7359ef5159910c377cc2395d",
+    "artifacts/bain_holiday_grocery_shift/source.png": "b415e576a234b1fc557328ba412b6ecd60f091e2bd7287a500eac25e979227f8",
+    "artifacts/bcg_ai_shopping_shortlist_ex4/neutral.png": "d33b1884fbf7260ae0644b7690521e8eb3d88281595c2de4995015b2a446e311",
+    "artifacts/bcg_ai_shopping_shortlist_ex4/source.png": "c3a528555707721bfca26bebf0c81cf7297db445eba9e6e4ecf4e22476081491",
+    "artifacts/mckinsey_fashion_ep_mix_p127/neutral.png": "1b53df1e67feae739eab61da380aac5e43e59df561373569fe8af26cbbd78e28",
+    "artifacts/mckinsey_fashion_ep_mix_p127/source.png": "2d877cfb1785a2ec9f440a8e98432dd2e7798616032e622a6f4983bb2f990712"
+  },
+  "archive": {
+    "name": "Consulting_Graph_Template_2026-12-21_PREPARED.zip",
+    "size_bytes": 747697,
+    "files": 40,
+    "sha256": "0155ee9f7da3e6c68037c87267df9fcea6b437c2505961c1a4025203c1264d3d",
+    "persistent_library": false
+  },
+  "limitations": [
+    "Full clone DNS failure; remote medallion.py matched by blob SHA, isolated ingest/validate and script-generated entries merged into existing indexes.",
+    "McKinsey recent graphic access failures, 30-day PDF p127; forecast midpoint geometry; first delta from 3-year average; exact forecast aggregation unknown.",
+    "BCG recent candidates lacked quantitative accessible charts; 30-day Exhibit 4 original 499x370; group-level weights unknown and observational comparison.",
+    "Bain recent candidates inaccessible or duplicate, 30-day grocery panel; sample and weighting not disclosed; interactive tabs omitted.",
+    "All three have approximate typography/layout; ZIP library upload denied, next-run archive access not confirmed; full CI render pending; local ZIP indexes current three only."
+  ],
+  "validation": {
+    "reported_csv_values": 87,
+    "reported_csv_values_include_repeated_range_endpoints": true,
+    "structural_na_cells": 4,
+    "digitized_csv_values": 0,
+    "synthetic_csv_values": 0,
+    "local_tests": "5/5",
+    "independent_package_tests": "5/5",
+    "remote_blob_matches": 24,
+    "unchanged_existing_nonindex_blobs": 1223,
+    "remote_manifest_matches": 3,
+    "source_figure_duplicates": 0,
+    "original_images_stored": false,
+    "human_review": "pending",
+    "training_eligible": false
+  }
+}
