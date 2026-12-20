@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261221_mckinsey_fashion_ep_mix_p127",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-20T18:22:07.595749+00:00",
+  "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+  "figure_ref": "PDF printed page 127 (zero-based page 126), right economic profit mix panel",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "data.csv": "8947fa4a6f30aef148444ac6180c9ef26fbc7fc39c49b90e2119549fb5e7e249",
+    "validation.json": "afc3918a5af954c64adf9953f9ffa6cef3d983499aa249eb87678f2c024fcdf2",
+    "requirements.txt": "decaf84e71ecdd5e3492b6be604ae24a5af3c59edbdd3bd33f988ec65563fe67",
+    "card.md": "a8b21aa7ed03beddb8fcece28f834c6aaaceaefa5c3e923fca19f3523f96878a",
+    "config.json": "9c0d1000ee62834cc4341f6b5bd832c99be47bddd42d284a7e0735998956804b",
+    "record.json": "6928622a23b3764086dca04281f625e22bf3c0044b4245a5125806b79103409c",
+    "chart.py": "177ed12101eabaccc445a77217ea72035e09fa3e2f71cefccbc1cf2b1c0876ce"
+  },
+  "payload_sha256": "c585b686a5c1c1a4bf572310a71ed0922a16c6298262497672b0df999c0436dc"
+}

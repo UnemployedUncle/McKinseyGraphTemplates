@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261221_bcg_ai_shopping_shortlist_ex4",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-20T18:22:08.458281+00:00",
+  "source_url": "https://www.bcg.com/publications/2026/how-consumers-use-ai-to-shop-and-buy",
+  "figure_ref": "Exhibit 4",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "data.csv": "ae0a832bbe9a3a93340cf97b3d790ace744bd304680e39349abfce179f535149",
+    "validation.json": "a67b2b23ed074f5b93badf4f415dd9c20c6aaa6524979c45d620a33e9d422ce8",
+    "requirements.txt": "decaf84e71ecdd5e3492b6be604ae24a5af3c59edbdd3bd33f988ec65563fe67",
+    "card.md": "964ecdef96d6cd6684d3538768a4637598829297c1cdbf094b0171aa9bbdd0fd",
+    "config.json": "30a33fde0867d266678e2f41d8cc07064087bc97cac3ad2c8de0ffa5ae222be0",
+    "record.json": "e51e78b1d4b6be5942d356ac85b2da9983b7164fab09a75eac6af76befb178e4",
+    "chart.py": "177ed12101eabaccc445a77217ea72035e09fa3e2f71cefccbc1cf2b1c0876ce"
+  },
+  "payload_sha256": "4ce76fa101a2c6d4e4c18802b25b06ca26bdf842fc48ef29d9af9c88afb7b05b"
+}

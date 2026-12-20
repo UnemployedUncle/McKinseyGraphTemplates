@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261221_bain_holiday_grocery_shift",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-20T18:22:09.208441+00:00",
+  "source_url": "https://www.bain.com/insights/value-seekers-shopping-trends-holiday-2026-infographic/",
+  "figure_ref": "Grocery tab, share shift from supermarkets to value retailers",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "data.csv": "0e0d7ead4117c4307b626e77604f6cb0be734a5f6bc507022f998b7169f3ac9c",
+    "validation.json": "4ec34f2188f647dba18269e643b330a8cf465c49c502a2b359b046fab3429501",
+    "requirements.txt": "decaf84e71ecdd5e3492b6be604ae24a5af3c59edbdd3bd33f988ec65563fe67",
+    "card.md": "8488568593d5f915bc8c4cee6a28c5dd002e3e9912c7fbdbb56a81acda2f7298",
+    "config.json": "6a66ae24136fe0d693be5a19b1cbf5355651b14eb462d7507cdb2344012a77c4",
+    "record.json": "1bcc5f938e5531d8cf5c5fb182dc177f5aecc7ed71b33b71a98621492b08142d",
+    "chart.py": "177ed12101eabaccc445a77217ea72035e09fa3e2f71cefccbc1cf2b1c0876ce"
+  },
+  "payload_sha256": "8a284e0f582b970b22f3fe0198e2431e3195bb36b8f4517a9dc8ac6d65d1cc2c"
+}
