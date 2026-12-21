@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-22",
+  "started_at": "2026-12-22T03:15:34+09:00",
+  "local_validated_at": "2026-12-22T03:21:31+09:00",
+  "independent_package_validated_at": "2026-12-22T03:26:29+09:00",
+  "prepared_complete": true,
+  "delivery_ready": false,
+  "delivered": false,
+  "counts": {
+    "bronze": 146,
+    "silver": 0,
+    "gold": 0,
+    "original_verified": 79
+  },
+  "new_count": 3,
+  "target_count": 3,
+  "bronze_commit": "a9ba4033598738db728b817a37e4da025c896932",
+  "previous_head": "ffcac7118c73a3e753015d464af4ca89cf843f30",
+  "ci": {
+    "run_id": 50868913357,
+    "status": "in_progress",
+    "conclusion": null,
+    "last_confirmed_step": "Run python scripts/medallion.py validate",
+    "render_status": "in_progress",
+    "artifact_status": "pending"
+  },
+  "library_archive_status": "upload failed: AccessDeny on file retrieval attachment",
+  "source_render_status": "3/3 verified by agent: McKinsey 4.57, BCG 4.57, Bain 4.71; human review pending",
+  "bundle_paths": [
+    "bronze/2026-12-22/bain_ai_ambition_outcomes_fig2",
+    "bronze/2026-12-22/bcg_foresight_ai_influence_ex3",
+    "bronze/2026-12-22/mckinsey_fashion_margin_initiatives_p13"
+  ],
+  "payload_sha256": {
+    "bronze/2026-12-22/bain_ai_ambition_outcomes_fig2": "d19f39d91d740a9da3e1d96cc1116a19de555a4f96454b2c7b421934b41a32fe",
+    "bronze/2026-12-22/bcg_foresight_ai_influence_ex3": "cd0352de9f6881a6805f4fb24e5f1f557a48cb53ad6513a6f798d7743301b3fb",
+    "bronze/2026-12-22/mckinsey_fashion_margin_initiatives_p13": "5b57e7ea51a979b5f1a1750574e291e946f7d88428b9fbda192b410f3fece3a9"
+  },
+  "image_sha256": {
+    "artifacts/bain_ai_ambition_outcomes_fig2/source.png": "a4caa7178218d89a5ba5b6a3e59fbfd48ec112aabcbe4e947c956b26e211f9f7",
+    "artifacts/bain_ai_ambition_outcomes_fig2/neutral.png": "02dd6ee917c39886d2f3003f16102ed58a229af40e5b46e7d214d8413566a2bf",
+    "artifacts/bcg_foresight_ai_influence_ex3/source.png": "35e1b7507fc59ddfdd113d9b242b73f5c06c7bdd3be4db2a177de3a5cc31f37d",
+    "artifacts/bcg_foresight_ai_influence_ex3/neutral.png": "608fc4762a6331b783af3629288f3764a4c5b2c03f63ce48fc012b31cc3c59fc",
+    "artifacts/mckinsey_fashion_margin_initiatives_p13/source.png": "bd3f6e0d5236512877ba92fd7e71604ce7cf5900ce23a7580b8c150ec0a980ea",
+    "artifacts/mckinsey_fashion_margin_initiatives_p13/neutral.png": "a80a3752c6665de6ed3a8878184335533b99fce310b16555982e01195520c2e5"
+  },
+  "archive": {
+    "name": "Consulting_Graph_Template_2026-12-22_PREPARED.zip",
+    "size_bytes": 846609,
+    "files": 40,
+    "sha256": "f830711e2284fde7cd52000d7f8a76ee184001df6cfb7bff238902afea21aa5a",
+    "persistent_library": false
+  },
+  "limitations": [
+    "Isolated ingest/validate using exact remote medallion.py blob; original full clone not attempted; script-derived new entries merged into existing indexes, full remote medallion step successful.",
+    "McKinsey recent SVGZ access failure; 30-day PDF p13 middle panel. Existing left panel distinct; sample size and weights unconfirmed; intent not investment.",
+    "BCG 30-day Exhibit 3; current search yielded no eligible 7-day figure; low-resolution original; 2 unshown zeroes derived; no inference of labor automation.",
+    "Bain 7-day Figure 2; multi-select objective and significant value percentages are not conditional achievement rates.",
+    "ZIP Library upload denied; next-run archive access and overall CI/artifact completion unconfirmed. Candidate-only ZIP catalog must not replace full indexes."
+  ],
+  "validation": {
+    "reported_csv_values": 37,
+    "derived_csv_values": 2,
+    "digitized_csv_values": 0,
+    "synthetic_csv_values": 0,
+    "local_tests": "6/6",
+    "independent_package_tests": "6/6",
+    "independent_rerender_image_hash_matches": 6,
+    "remote_blob_matches": 24,
+    "unchanged_existing_nonindex_blobs": 1249,
+    "remote_manifest_matches": 3,
+    "source_figure_duplicates": 0,
+    "original_images_stored": false,
+    "human_review": "pending",
+    "training_eligible": false
+  }
+}
