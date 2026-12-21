@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261222_bcg_foresight_ai_influence_ex3",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-21T18:21:31.051987+00:00",
+  "source_url": "https://www.bcg.com/publications/2026/ai-transforming-strategic-foresight",
+  "figure_ref": "Exhibit 3",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "chart.py": "8f6a88f8652ea542ac38b7ec47f644d74cc9c5220b8e1d99f882a2822371bfe4",
+    "card.md": "35981037fc9864a42c488498ebcd3dc96c915df93a4c0dbf23701f50ff5f013a",
+    "data.csv": "570f821c5a133112b2b501d43a13fd372f099552aaa74551535ccb7ddd7b957e",
+    "requirements.txt": "3eea14305cf53152f4386e621626726145c8198061d0842e99a64f860da7c6ec",
+    "config.json": "53d13292d441e434141fde0d8449631206059e3146f9145c13face1a78930795",
+    "record.json": "6c3c5af2a892e9e5c69d3f7865ff8e71b5a0cee6f484caea330ef285c7daaa57",
+    "validation.json": "a04abcb903772f82b0d06e46e6c30f55c30194899b9ba73e14feac3e48988abd"
+  },
+  "payload_sha256": "cd0352de9f6881a6805f4fb24e5f1f557a48cb53ad6513a6f798d7743301b3fb"
+}

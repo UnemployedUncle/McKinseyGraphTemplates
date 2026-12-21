@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261222_mckinsey_fashion_margin_initiatives_p13",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-21T18:21:31.040905+00:00",
+  "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+  "figure_ref": "PDF printed page 13 (zero-based page 12), middle margin initiatives panel",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "chart.py": "8f6a88f8652ea542ac38b7ec47f644d74cc9c5220b8e1d99f882a2822371bfe4",
+    "card.md": "07945465aa40a900ddf2b5650b7a01f4cbf42645fae2febb83e54f3bcb5b5d37",
+    "data.csv": "3cc55692bb55100bd4c0a9057dc38438a5f702f08683755bdfa26ec8fa3d940b",
+    "requirements.txt": "3eea14305cf53152f4386e621626726145c8198061d0842e99a64f860da7c6ec",
+    "config.json": "23b07663a16f7960e2db32ad268e1680211b55335ae0c9192294e96d88dd3d22",
+    "record.json": "27c4b2f8691bf7431ee0e791df2c28e708bca9ea84d2bc2cd11aad1a83cccdad",
+    "validation.json": "a5716f95a675c4d9c6d4fd7037929c6cea9c8e6d3c9c72ced5bbc7b2eca35140"
+  },
+  "payload_sha256": "5b57e7ea51a979b5f1a1750574e291e946f7d88428b9fbda192b410f3fece3a9"
+}

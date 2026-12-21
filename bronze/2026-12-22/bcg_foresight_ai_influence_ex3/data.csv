@@ -1,0 +1,16 @@
+category,metric,value,unit,period,denominator,provenance,calculation
+1  Real-time sensing and detection,ai_native,92,percent,2000–H1 2026 literature,Foresight methods within each element as classified by BCG Institute,reported,
+1  Real-time sensing and detection,ai_augmented,8,percent,2000–H1 2026 literature,Foresight methods within each element as classified by BCG Institute,reported,
+1  Real-time sensing and detection,ai_optional,0,percent,2000–H1 2026 literature,Foresight methods within each element as classified by BCG Institute,derived,100 - sum(other displayed shares)
+2  Participatory and collective sensemaking,ai_native,0,percent,2000–H1 2026 literature,Foresight methods within each element as classified by BCG Institute,derived,100 - sum(other displayed shares)
+2  Participatory and collective sensemaking,ai_augmented,55,percent,2000–H1 2026 literature,Foresight methods within each element as classified by BCG Institute,reported,
+2  Participatory and collective sensemaking,ai_optional,45,percent,2000–H1 2026 literature,Foresight methods within each element as classified by BCG Institute,reported,
+3  Causal and system intelligence,ai_native,15,percent,2000–H1 2026 literature,Foresight methods within each element as classified by BCG Institute,reported,
+3  Causal and system intelligence,ai_augmented,70,percent,2000–H1 2026 literature,Foresight methods within each element as classified by BCG Institute,reported,
+3  Causal and system intelligence,ai_optional,15,percent,2000–H1 2026 literature,Foresight methods within each element as classified by BCG Institute,reported,
+4  Probabilistic forecasting and simulation,ai_native,35,percent,2000–H1 2026 literature,Foresight methods within each element as classified by BCG Institute,reported,
+4  Probabilistic forecasting and simulation,ai_augmented,50,percent,2000–H1 2026 literature,Foresight methods within each element as classified by BCG Institute,reported,
+4  Probabilistic forecasting and simulation,ai_optional,15,percent,2000–H1 2026 literature,Foresight methods within each element as classified by BCG Institute,reported,
+5  Adaptive decision intelligence,ai_native,30,percent,2000–H1 2026 literature,Foresight methods within each element as classified by BCG Institute,reported,
+5  Adaptive decision intelligence,ai_augmented,45,percent,2000–H1 2026 literature,Foresight methods within each element as classified by BCG Institute,reported,
+5  Adaptive decision intelligence,ai_optional,25,percent,2000–H1 2026 literature,Foresight methods within each element as classified by BCG Institute,reported,

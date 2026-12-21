@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "counts": {
-    "bronze": 143,
+    "bronze": 146,
     "silver": 0,
     "gold": 0
   },
@@ -2004,6 +2004,48 @@
       "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
       "figure_ref": "PDF printed page 127 (zero-based page 126), right economic profit mix panel",
       "key_message": "2025년 경제적 이익 지수 순증 6점은 패션 +7점과 럭셔리 -1점의 합이다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261222_bain_ai_ambition_outcomes_fig2",
+      "tier": "bronze",
+      "path": "bronze/2026-12-22/bain_ai_ambition_outcomes_fig2",
+      "contract": "render-v1",
+      "payload_sha256": "d19f39d91d740a9da3e1d96cc1116a19de555a4f96454b2c7b421934b41a32fe",
+      "human_review": "pending",
+      "source_url": "https://www.bain.com/insights/rethinking-work-holistically-is-key-to-unlocking-results-from-AI/",
+      "figure_ref": "Figure 2",
+      "key_message": "효율·비용 절감을 주요 목표로 꼽은 응답은 60%인 반면 상당한 효과를 보고한 응답은 19%로 41%p 차이가 난다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.71,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261222_bcg_foresight_ai_influence_ex3",
+      "tier": "bronze",
+      "path": "bronze/2026-12-22/bcg_foresight_ai_influence_ex3",
+      "contract": "render-v1",
+      "payload_sha256": "cd0352de9f6881a6805f4fb24e5f1f557a48cb53ad6513a6f798d7743301b3fb",
+      "human_review": "pending",
+      "source_url": "https://www.bcg.com/publications/2026/ai-transforming-strategic-foresight",
+      "figure_ref": "Exhibit 3",
+      "key_message": "실시간 감지의 AI-native 비중은 92%인 반면 집단적 해석은 0%로, 전략 예측 단계별 AI 역할이 다르다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261222_mckinsey_fashion_margin_initiatives_p13",
+      "tier": "bronze",
+      "path": "bronze/2026-12-22/mckinsey_fashion_margin_initiatives_p13",
+      "contract": "render-v1",
+      "payload_sha256": "5b57e7ea51a979b5f1a1750574e291e946f7d88428b9fbda192b410f3fece3a9",
+      "human_review": "pending",
+      "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+      "figure_ref": "PDF printed page 13 (zero-based page 12), middle margin initiatives panel",
+      "key_message": "AI·디지털 투자 우선순위 응답률은 35%로 재고(45%)보다 낮지만 전년 조사 대비 증가폭은 +17%p로 표시된 항목 중 가장 크다.",
       "historical_agent_status": "verified",
       "historical_agent_score": 4.57,
       "training_eligible": false

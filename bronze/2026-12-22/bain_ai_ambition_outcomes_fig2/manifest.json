@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261222_bain_ai_ambition_outcomes_fig2",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-21T18:21:31.060177+00:00",
+  "source_url": "https://www.bain.com/insights/rethinking-work-holistically-is-key-to-unlocking-results-from-AI/",
+  "figure_ref": "Figure 2",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "chart.py": "8f6a88f8652ea542ac38b7ec47f644d74cc9c5220b8e1d99f882a2822371bfe4",
+    "card.md": "1b882a7aa495022169859fcfc3da6c5636c5afdeb9f134cf7efde40a792e544f",
+    "data.csv": "b8fa64b0ac732900b5ed1388c730e66cb1b4ade4a7e737ae76da9876b8ec2749",
+    "requirements.txt": "3eea14305cf53152f4386e621626726145c8198061d0842e99a64f860da7c6ec",
+    "config.json": "080531a91d7bf54d23c2734c1e30f4569c56e03c21d288138cc6f39117a9e208",
+    "record.json": "68554717cfa1bc34b14a5ec29727a7d69eec7632a73c8e6f8df2235ccbaa5abd",
+    "validation.json": "e1a36c27f0de66bb342d36d7ce1b39e923925e9d76a901524e73fc7d66d46b8f"
+  },
+  "payload_sha256": "d19f39d91d740a9da3e1d96cc1116a19de555a4f96454b2c7b421934b41a32fe"
+}
