@@ -4,7 +4,7 @@
   "local_validated_at": "2026-12-22T03:21:31+09:00",
   "independent_package_validated_at": "2026-12-22T03:26:29+09:00",
   "prepared_complete": true,
-  "delivery_ready": false,
+  "delivery_ready": true,
   "delivered": false,
   "counts": {
     "bronze": 146,
@@ -18,11 +18,12 @@
   "previous_head": "ffcac7118c73a3e753015d464af4ca89cf843f30",
   "ci": {
     "run_id": 50868913357,
-    "status": "in_progress",
-    "conclusion": null,
-    "last_confirmed_step": "Run python scripts/medallion.py validate",
-    "render_status": "in_progress",
-    "artifact_status": "pending"
+    "status": "completed",
+    "conclusion": "success",
+    "last_confirmed_step": "Complete job",
+    "render_status": "success",
+    "artifact_status": "success",
+    "artifact_id": 17468021470
   },
   "library_archive_status": "upload failed: AccessDeny on file retrieval attachment",
   "source_render_status": "3/3 verified by agent: McKinsey 4.57, BCG 4.57, Bain 4.71; human review pending",
@@ -73,5 +74,19 @@
     "original_images_stored": false,
     "human_review": "pending",
     "training_eligible": false
+  },
+  "delivery_verification": {
+    "date": "2026-12-22",
+    "verified_archive_sha256": true,
+    "archive_crc_ok": true,
+    "archive_entries": 40,
+    "verified_payload_sha256_count": 3,
+    "verified_bundle_file_hash_count": 21,
+    "verified_remote_manifest_blob_count": 3,
+    "verified_image_sha256_count": 6,
+    "verified_remote_medallion_blob": true,
+    "visual_inspection": "Six prepared PNGs inspected via contact sheet",
+    "source_figure_duplicates": 0,
+    "receipt_confirmed": false
   }
 }
