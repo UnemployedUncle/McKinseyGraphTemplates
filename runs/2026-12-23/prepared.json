@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-23",
+  "started_at": "2026-12-23T03:12:50+09:00",
+  "local_validated_at": "2026-12-23T03:22:00+09:00",
+  "independent_package_validated_at": "2026-12-23T03:24:11.071362+09:00",
+  "prepared_complete": true,
+  "delivery_ready": false,
+  "delivered": false,
+  "counts": {
+    "bronze": 149,
+    "silver": 0,
+    "gold": 0
+  },
+  "original_verified": 82,
+  "new_verified": 3,
+  "new_committed": 3,
+  "bronze_commit": "f59078f45de58d23ee3c5b24e3ff4e97efb36c77",
+  "previous_head": "bf3f8a9f5abf5d29204adad9969363a5b347799e",
+  "ci": {
+    "run_id": 51135097609,
+    "status": "in_progress",
+    "conclusion": null,
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/setup-python@v5",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run python -m pip install -r requirements.txt",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run python -m unittest discover -s tests -v",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run python scripts/medallion.py validate",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run python scripts/render_all.py",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "name": "Run actions/upload-artifact@v4",
+        "status": "pending",
+        "conclusion": null
+      },
+      {
+        "name": "Post Run actions/setup-python@v5",
+        "status": "pending",
+        "conclusion": null
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "pending",
+        "conclusion": null
+      }
+    ]
+  },
+  "archive": {
+    "filename": "Consulting_Graph_Template_2026-12-23_PREPARED.zip",
+    "sha256": "ca728f12ae75594b5345f0a6e290e64eb8a75998216ab9daef3cc40b0d54eafa",
+    "bytes": 867795,
+    "entries": 38,
+    "crc_ok": true,
+    "independent_rerender_sha_matches": 6,
+    "contact_sha256": "b9e07c20062ef48cd527c2f468b0352b3524688f94337b0f129458cf498f31f1",
+    "storage": "Library",
+    "library_roundtrip_sha256_verified": true,
+    "separate_contact_upload": "failed: 403 permission error; contact.png included in archive"
+  },
+  "templates": [
+    {
+      "path": "bronze/2026-12-23/bain_china_fmcg_category_growth_fig3",
+      "manifest_sha256": "9a94544ff20017e5abbbe711fcb9af22d1e17fb7cc77c103ab3d945e1d070da6",
+      "payload_sha256": "d23d6aec624ee50ff4af359509a79e9592f5c7ff5d932d5b2b28684b2c056212",
+      "fidelity_score": 4.71,
+      "source_url": "https://www.bain.cn/pdfs/202612090837248635.pdf",
+      "figure_ref": "Figure 3, printed page 6 (zero-based page 7)",
+      "image_sha256": {
+        "source": "77981bc8078b7d077e67adfd47a2020ade62994ed21d6849a8bee654b869c698",
+        "neutral": "046ac9404aee76dfa8de6d9bc84cd1a6339e35d119916917dc4a2dd6941e4958"
+      }
+    },
+    {
+      "path": "bronze/2026-12-23/bcg_gaming_parent_spend_ex3",
+      "manifest_sha256": "57e345d3423e7b2794164cd4c13d18bd6438f590af597c1ef28a7828e2684a4b",
+      "payload_sha256": "4a405052e2a40baaf9736ca6fbab080f9200855bf6c25f781dbef363e9a8d27c",
+      "fidelity_score": 4.57,
+      "source_url": "https://www.bcg.com/publications/2026/video-gaming-report-revenue-per-hour",
+      "figure_ref": "Exhibit 3",
+      "image_sha256": {
+        "source": "531df8962bebedc949ac7e329dc8ee8a99304fdc9d776ecb65de4b42d8790848",
+        "neutral": "758da5ebfdd1768841556e06ae85d060a1e34b0d4b4980e97889edb6f97cf86c"
+      }
+    },
+    {
+      "path": "bronze/2026-12-23/mckinsey_fashion_business_registrations_p74",
+      "manifest_sha256": "2f8837bbe5f30234a7a1fba30361ef6cb8e27e67cc9122b37eacb2de4731ac6c",
+      "payload_sha256": "63fe3c3d06ae5a5cc271b6ef39fd522a7003caf5339d746c90658ea6b004d765",
+      "fidelity_score": 4.57,
+      "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+      "figure_ref": "PDF printed page 74 (zero-based page 73), left business registrations line panel",
+      "image_sha256": {
+        "source": "87e014e287c1e5fec4d6fd07769b036a2b2f4caae03869a1b67cbd1d29ca16d7",
+        "neutral": "adc463875964846370e0567454edb2199b24fa13697cfa71cae00740740df4ac"
+      }
+    }
+  ],
+  "remote_verified_new_blobs": 24,
+  "preserved_existing_nonindex_blobs": 1275,
+  "medallion_blob_sha": "ff0e1bc76f3b29732134f4e82cea29adb30fc788",
+  "local_unit_tests": {
+    "passed": 2,
+    "total": 2
+  },
+  "human_review": "pending",
+  "training_eligible": false,
+  "limitations": [
+    "full clone DNS failure; isolated current script used and catalog new rows merged preserving existing entries",
+    "original panel only, 30 digitized values with estimated ±2 index point tolerance",
+    "CI not yet completed at last lookup; no user receipt confirmed"
+  ],
+  "provenance_counts": {
+    "reported_unique": 39,
+    "digitized_estimate": 30,
+    "synthetic": 0
+  },
+  "preparation_recorded_at": "2026-12-22T18:25:26.349Z"
+}
