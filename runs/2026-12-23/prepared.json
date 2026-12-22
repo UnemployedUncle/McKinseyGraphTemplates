@@ -4,7 +4,7 @@
   "local_validated_at": "2026-12-23T03:22:00+09:00",
   "independent_package_validated_at": "2026-12-23T03:24:11.071362+09:00",
   "prepared_complete": true,
-  "delivery_ready": false,
+  "delivery_ready": true,
   "delivered": false,
   "counts": {
     "bronze": 149,
@@ -18,8 +18,8 @@
   "previous_head": "bf3f8a9f5abf5d29204adad9969363a5b347799e",
   "ci": {
     "run_id": 51135097609,
-    "status": "in_progress",
-    "conclusion": null,
+    "status": "completed",
+    "conclusion": "success",
     "steps": [
       {
         "name": "Set up job",
@@ -53,25 +53,33 @@
       },
       {
         "name": "Run python scripts/render_all.py",
-        "status": "in_progress",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
       },
       {
         "name": "Run actions/upload-artifact@v4",
-        "status": "pending",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
       },
       {
         "name": "Post Run actions/setup-python@v5",
-        "status": "pending",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
       },
       {
         "name": "Post Run actions/checkout@v4",
-        "status": "pending",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success"
       }
-    ]
+    ],
+    "artifact_id": 17581095499,
+    "artifact_size_bytes": 36087265,
+    "artifact_expires_at": "2027-01-21T18:26:48Z"
   },
   "archive": {
     "filename": "Consulting_Graph_Template_2026-12-23_PREPARED.zip",
@@ -135,12 +143,33 @@
   "limitations": [
     "full clone DNS failure; isolated current script used and catalog new rows merged preserving existing entries",
     "original panel only, 30 digitized values with estimated ±2 index point tolerance",
-    "CI not yet completed at last lookup; no user receipt confirmed"
+    "User receipt not confirmed; delivery package and CI verified."
   ],
   "provenance_counts": {
     "reported_unique": 39,
     "digitized_estimate": 30,
     "synthetic": 0
   },
-  "preparation_recorded_at": "2026-12-22T18:25:26.349Z"
+  "preparation_recorded_at": "2026-12-22T18:25:26.349Z",
+  "delivery_verification": {
+    "verified_at": "2026-12-23T07:15:58+09:00",
+    "archive_sha256_match": true,
+    "archive_crc_ok": true,
+    "manifest_sha256_matches": 3,
+    "payload_sha256_matches": 3,
+    "component_sha256_matches": 21,
+    "remote_manifest_blob_matches": 3,
+    "image_sha256_matches": 6,
+    "contact_sha256_match": true,
+    "visual_review_contact_sheet": true,
+    "remote_catalog_counts_confirmed": true,
+    "duplicate_source_figure_counts": [
+      1,
+      1,
+      1
+    ],
+    "medallion_blob_sha_match": true,
+    "ci_success": true,
+    "user_receipt_confirmed": false
+  }
 }
