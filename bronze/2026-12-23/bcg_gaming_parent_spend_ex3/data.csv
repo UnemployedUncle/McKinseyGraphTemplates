@@ -1,0 +1,7 @@
+category,series,value,unit,period,denominator,provenance,error_bound,calculation,blended_average,blended_average_provenance
+Gen Z,No children,305,USD per gamer per year,2025 spending; July 2026 survey,Gamers in each generation and parental-status subgroup,reported,,,414,reported
+Gen Z,Parent of child under 12,523,USD per gamer per year,2025 spending; July 2026 survey,Gamers in each generation and parental-status subgroup,reported,,,414,reported
+Millennials,No children,303,USD per gamer per year,2025 spending; July 2026 survey,Gamers in each generation and parental-status subgroup,reported,,,424,reported
+Millennials,Parent of child under 12,512,USD per gamer per year,2025 spending; July 2026 survey,Gamers in each generation and parental-status subgroup,reported,,,424,reported
+Gen X,No children,201,USD per gamer per year,2025 spending; July 2026 survey,Gamers in each generation and parental-status subgroup,reported,,,268,reported
+Gen X,Parent of child under 12,377,USD per gamer per year,2025 spending; July 2026 survey,Gamers in each generation and parental-status subgroup,reported,,,268,reported

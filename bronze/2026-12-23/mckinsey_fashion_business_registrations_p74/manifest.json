@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261223_mckinsey_fashion_business_registrations_p74",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-22T18:21:52.332852+00:00",
+  "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+  "figure_ref": "PDF printed page 74 (zero-based page 73), left business registrations line panel",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "config.json": "df407202cfcec22d5446ca13befa1ba5929087069b901c74f702f626826f1eff",
+    "requirements.txt": "977885e13b189ea9e7a1b185f9eb7bfa710f54368ce819dbda1dc7f2472922fb",
+    "chart.py": "64374362b2a78c57bd14e4ed9450baf12a8869455ec9df4029cc230916d167bf",
+    "validation.json": "efc40133eeb5c23366639834b3659b3d60bc4383e14145983cdeffe35f7ac9d8",
+    "card.md": "478089c50a94be000852bf2241327fe6c5a8fc4702c0b410e58db6e4f609e89f",
+    "data.csv": "5674b2101715d879846111e4a9597b8377f8adf156e3d338dede5e7b2518ea8d",
+    "record.json": "01c00f27b556e8d4952b1a90b67cf9fb43dfab6be9da6bf03cb167bb03673393"
+  },
+  "payload_sha256": "63fe3c3d06ae5a5cc271b6ef39fd522a7003caf5339d746c90658ea6b004d765"
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261223_bain_china_fmcg_category_growth_fig3",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-22T18:21:57.928684+00:00",
+  "source_url": "https://www.bain.cn/pdfs/202612090837248635.pdf",
+  "figure_ref": "Figure 3, printed page 6 (zero-based page 7)",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "config.json": "9d43dc4385398b82964680cebb391ae1b15e2c547b6b10ffaa6370001f694b3b",
+    "requirements.txt": "977885e13b189ea9e7a1b185f9eb7bfa710f54368ce819dbda1dc7f2472922fb",
+    "chart.py": "64374362b2a78c57bd14e4ed9450baf12a8869455ec9df4029cc230916d167bf",
+    "validation.json": "3abf6a37fc7ed763ff55653d0cce1a6549cddf7385686e3d199fbb3af092fca6",
+    "card.md": "7fd154152f53ad68c42d37c3a4cc41458aac945a4a6d67bd88269421dd80de66",
+    "data.csv": "99e440756265b3228b1dd9922d2c28d84396714a67cf9f5b9bb35e37be7973c4",
+    "record.json": "46794962fb5723a3e74688f9c2da8cb74b3e3489c3def8c120660f7e1955dbaa"
+  },
+  "payload_sha256": "d23d6aec624ee50ff4af359509a79e9592f5c7ff5d932d5b2b28684b2c056212"
+}
