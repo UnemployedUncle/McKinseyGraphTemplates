@@ -1,0 +1,67 @@
+{
+  "THEME": {
+    "source": {
+      "background": "#ffffff",
+      "ink": "#202622",
+      "grid": "#c9ccca",
+      "colors": [
+        "#ffe49a",
+        "#eda900"
+      ],
+      "label_colors": [
+        "white",
+        "white",
+        "#222222",
+        "#222222",
+        "white"
+      ]
+    },
+    "neutral": {
+      "background": "#ffffff",
+      "ink": "#202622",
+      "grid": "#c9ccca",
+      "colors": [
+        "#678e84",
+        "#b3c9c1",
+        "#d6d7d4",
+        "#9aa6bd",
+        "#536d89"
+      ],
+      "label_colors": [
+        "white",
+        "#202622",
+        "#202622",
+        "#202622",
+        "white"
+      ]
+    }
+  },
+  "CONTEXT": {
+    "kind": "column",
+    "title": "AI referrals to fashion websites are rising rapidly",
+    "subtitle": "Visits from AI to top 500 fashion sites, millions",
+    "unit": "million visits",
+    "series": [
+      "AI-referred visits"
+    ],
+    "figsize": [
+      6.7,
+      5.4
+    ],
+    "margins": {
+      "left": 0.08,
+      "right": 0.96,
+      "bottom": 0.16,
+      "top": 0.8
+    },
+    "forecast_category": "2026E",
+    "arrow_categories": [
+      "2025",
+      "2026E"
+    ],
+    "arrow_label": "+88%",
+    "arrow_label_provenance": "reported (rounded source annotation; remove arrow_label to calculate from CSV)",
+    "footnote": "Source: SEMrush; McKinsey analysis. 2026E is an estimate.\nReported growth and rounded bar labels may differ.",
+    "design": "X=year, Y=millions of visits, chronological order; pale yellow actuals, darker amber estimate, black rising arrow with reported +88% annotation; zero baseline, no y ticks."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "render_passed": true,
+  "data_checks_passed": true,
+  "original_comparison_passed": true,
+  "reuse_test_passed": true,
+  "human_review": "pending",
+  "original_comparison_scope": "Exhibit 6, quantitative bar panel",
+  "source_inspected": true,
+  "iterations": 2,
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200",
+    "python test_templates.py"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5"
+  },
+  "scores": {
+    "type": 5,
+    "data_order": 5,
+    "axis": 5,
+    "color_emphasis": 4,
+    "labels_annotations": 5,
+    "title_legend": 4,
+    "proportion_margins": 4
+  },
+  "fidelity_score": 4.57,
+  "score_reason": "Target quantitative panel only; exact visible data and ordering, source axis and encodings preserved; titles paraphrased, font/layout/spacing approximate. BCG rounded bar caps approximated. Both generated images visually inspected after second run.",
+  "remaining_differences": "원본 좌측 정량 패널만 재현; 우측 설명 박스 제외. 원본 둥근 막대 끝 대신 직사각형; 색, 글꼴 근사.",
+  "image_sha256": {
+    "source": "2757568eb112c276c1b8ed4d65ff810682ee5609012933dbfbdca3a0564c21d9",
+    "neutral": "a46fd1f86c3101a3d1b27ac52e56f02a34f1a8e56634a275805cf1a8c824520a"
+  },
+  "test_result": "3/3 local tests passed: data, render/dpi, reuse; source and neutral inspected.",
+  "status": "verified"
+}

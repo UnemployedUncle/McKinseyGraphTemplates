@@ -1,0 +1,39 @@
+{
+  "render_passed": true,
+  "data_checks_passed": true,
+  "original_comparison_passed": true,
+  "reuse_test_passed": true,
+  "human_review": "pending",
+  "original_comparison_scope": "Figure 1, Combined US and UK tab",
+  "source_inspected": true,
+  "iterations": 2,
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200",
+    "python test_templates.py"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5"
+  },
+  "scores": {
+    "type": 5,
+    "data_order": 5,
+    "axis": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 5,
+    "title_legend": 4,
+    "proportion_margins": 4
+  },
+  "fidelity_score": 4.71,
+  "score_reason": "Target quantitative panel only; exact visible data and ordering, source axis and encodings preserved; titles paraphrased, font/layout/spacing approximate. BCG rounded bar caps approximated. Both generated images visually inspected after second run.",
+  "remaining_differences": "Combined 탭만 재현; 인터랙티브 hover/국가 탭 제외. 두 연도 공개값 합계 99%; 원본처럼 전체 막대 너비를 동일하게 표시하기 위해 값/99×100 사용.",
+  "image_sha256": {
+    "source": "3c7c3bf1e6b8bba724a21506864af74582b13365ff664414247b4c761fff085d",
+    "neutral": "74b5dd065a01e513b5750c458e362c9f6e8f04365631d78d76f399040a62d7c9"
+  },
+  "test_result": "3/3 local tests passed: data, render/dpi, reuse; source and neutral inspected.",
+  "status": "verified"
+}

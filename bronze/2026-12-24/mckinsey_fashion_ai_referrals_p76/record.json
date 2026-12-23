@@ -1,0 +1,41 @@
+{
+  "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+  "source_title": "The State of Fashion 2027",
+  "published_date": "2026-11-30",
+  "collected_date": "2026-12-24",
+  "figure_ref": "PDF printed page 76 (zero-based page 75), left AI-referred visits column panel",
+  "chart_key": "mckinsey_fashion_ai_referrals_p76",
+  "business_context": "AI 검색은 신규 브랜드의 발견 경로가 될 수 있다. AI 경유 방문은 증가하고 있다. 기존 브랜드의 대응으로 신규 진입 기회가 줄어들 가능성이 있다.",
+  "key_message": "AI 경유 방문은 2025년 2,900만에서 2026년 약 5,400만으로 늘어날 전망이므로 새로운 유입 채널의 성장 속도를 관찰할 필요가 있다.",
+  "chart_type": "column",
+  "encoding": "X=year, Y=millions of visits, chronological order; pale yellow actuals, darker amber estimate, black rising arrow with reported +88% annotation; zero baseline, no y ticks.",
+  "data_spec": {
+    "fields": [
+      "category",
+      "series",
+      "value",
+      "unit",
+      "provenance",
+      "data_period",
+      "source_locator",
+      "status"
+    ],
+    "unit": "million visits",
+    "period": "2024–2026E; 2026 YTD September",
+    "denominator": "전 세계 상위 500개 패션 웹사이트의 AI 경유 방문 건수; 방문자 고유수 아님; 개별 사이트 값 미공개",
+    "source_detail": "PDF p.76 스크린샷 직접 확인. SEMrush 상위 500개 패션 사이트; Rithum, Adobe Analytics via Reuters도 출처에 표기."
+  },
+  "data_recipe": "1. 동일 웹사이트 집합과 방문 정의를 고정한다. 2. 연간 AI 경유 방문을 집계한다. 3. 실제와 전망 상태를 구분한다. 4. 증가율은 반올림 전 값을 사용하며 전망의 근거를 기록한다.",
+  "message_conditions": "방문 수 증가는 매출 증가가 아니다. 표본 사이트나 유입 분류가 바뀌면 비교가 왜곡된다. 54/29-1=86.2%이며 보고서의 +88%는 공개 반올림 값으로 정확히 재계산되지 않는다.",
+  "design_moves": "X=year, Y=millions of visits, chronological order; pale yellow actuals, darker amber estimate, black rising arrow with reported +88% annotation; zero baseline, no y ticks.",
+  "diff_notes": "왼쪽 하단 정량 패널만 재현; 전체 페이지의 대형 수치 및 본문 제외. 54는 원문 약수이며 +88%는 공개 주석을 그대로 보존했다. 폰트와 여백 근사.",
+  "training_pair": {
+    "instruction": "Reproduce the quantitative panel using the supplied reported observations; keep labels, order and encodings.",
+    "response": "Use the chart.py render function, all rows in data.csv and THEME/CONTEXT in config.json. Run python chart.py --theme source --output source.png --dpi 200."
+  },
+  "split_group": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+  "validation_status": "verified",
+  "fidelity_score": 4.71,
+  "human_review": "pending",
+  "training_eligible": false
+}

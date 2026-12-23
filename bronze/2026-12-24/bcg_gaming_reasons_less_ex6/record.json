@@ -1,0 +1,41 @@
+{
+  "source_url": "https://www.bcg.com/publications/2026/video-gaming-report-revenue-per-hour",
+  "source_title": "Global Gaming Report 2027",
+  "published_date": "2026-12-09",
+  "collected_date": "2026-12-24",
+  "figure_ref": "Exhibit 6, quantitative bar panel",
+  "chart_key": "bcg_gaming_reasons_less_ex6",
+  "business_context": "게임 이용시간 확대에도 수익화가 어려워지고 있다. 이용시간 감소 예상자들은 시간 부족을 가장 많이 꼽았다. 금전 부족의 응답률은 전년보다 늘었다.",
+  "key_message": "이용시간 감소 예상자의 절반이 여가시간 부족을 지목한 만큼, 저가격뿐 아니라 짧은 이용시간에 맞춘 제품 설계를 검토해야 한다.",
+  "chart_type": "paired",
+  "encoding": "Horizontal paired bars; 2026 above 2025; dark green and light cyan; original row order; value labels; common zero baseline, row separators, no x ticks.",
+  "data_spec": {
+    "fields": [
+      "category",
+      "series",
+      "value",
+      "unit",
+      "provenance",
+      "data_period",
+      "source_locator",
+      "status"
+    ],
+    "unit": "percent",
+    "period": "2025 and 2026 surveys",
+    "denominator": "이용시간 감소 예상 응답자; 전체 표본 2025 n=1,972, 2026 n=2,850; 조건부 표본 미공개",
+    "source_detail": "BCG 공식 Exhibit 6 499×318 이미지를 직접 확인; BCG Global Gaming Survey."
+  },
+  "data_recipe": "1. 동일 대상(향후 이용 감소 예상자)을 정의한다. 2. 이유별 선택 응답자 수와 유효 분모를 집계한다. 3. 조사년도별 비율을 산출한다. 4. 원래 항목 순서를 유지하거나 정렬 규칙을 설정한다.",
+  "message_conditions": "복수 이유 선택 가능성을 고려해야 하며 합계 100%로 해석하지 않는다. 조사별 하위집단 표본 수 및 가중치는 미공개. 응답은 실제 행동이나 인과관계가 아니다.",
+  "design_moves": "Horizontal paired bars; 2026 above 2025; dark green and light cyan; original row order; value labels; common zero baseline, row separators, no x ticks.",
+  "diff_notes": "원본 좌측 정량 패널만 재현; 우측 설명 박스 제외. 원본 둥근 막대 끝 대신 직사각형; 색, 글꼴 근사.",
+  "training_pair": {
+    "instruction": "Reproduce the quantitative panel using the supplied reported observations; keep labels, order and encodings.",
+    "response": "Use the chart.py render function, all rows in data.csv and THEME/CONTEXT in config.json. Run python chart.py --theme source --output source.png --dpi 200."
+  },
+  "split_group": "https://www.bcg.com/publications/2026/video-gaming-report-revenue-per-hour",
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "human_review": "pending",
+  "training_eligible": false
+}

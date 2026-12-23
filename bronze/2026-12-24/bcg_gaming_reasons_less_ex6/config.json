@@ -1,0 +1,62 @@
+{
+  "THEME": {
+    "source": {
+      "background": "#ffffff",
+      "ink": "#202622",
+      "grid": "#c9ccca",
+      "colors": [
+        "#0c8a42",
+        "#92d6d8"
+      ],
+      "label_colors": [
+        "white",
+        "white",
+        "#222222",
+        "#222222",
+        "white"
+      ]
+    },
+    "neutral": {
+      "background": "#ffffff",
+      "ink": "#202622",
+      "grid": "#c9ccca",
+      "colors": [
+        "#678e84",
+        "#b3c9c1",
+        "#d6d7d4",
+        "#9aa6bd",
+        "#536d89"
+      ],
+      "label_colors": [
+        "white",
+        "#202622",
+        "#202622",
+        "#202622",
+        "white"
+      ]
+    }
+  },
+  "CONTEXT": {
+    "kind": "paired",
+    "title_left": 0.035,
+    "title": "Time is the leading constraint on gaming",
+    "subtitle": "Reasons for playing less (% of respondents expecting to play less)",
+    "unit": "percent",
+    "series": [
+      "2026",
+      "2025"
+    ],
+    "figsize": [
+      9,
+      6.2
+    ],
+    "margins": {
+      "left": 0.32,
+      "right": 0.96,
+      "bottom": 0.16,
+      "top": 0.8
+    },
+    "footnote": "Source: BCG Global Gaming Survey 2025 (n=1,972), 2026 (n=2,850); BCG analysis.",
+    "design": "Horizontal paired bars; 2026 above 2025; dark green and light cyan; original row order; value labels; common zero baseline, row separators, no x ticks."
+  }
+}

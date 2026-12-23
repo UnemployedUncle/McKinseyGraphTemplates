@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "counts": {
-    "bronze": 149,
+    "bronze": 152,
     "silver": 0,
     "gold": 0
   },
@@ -2090,6 +2090,48 @@
       "key_message": "2019년을 100으로 놓으면 2025년 미국은 약 162, 브라질은 약 150으로 상승했으며 영국은 약 120으로 상대적으로 낮다.",
       "historical_agent_status": "verified",
       "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261224_bain_media_ai_polarization_fig1",
+      "tier": "bronze",
+      "path": "bronze/2026-12-24/bain_media_ai_polarization_fig1",
+      "contract": "render-v1",
+      "payload_sha256": "006e63a0a2e9a029fad394baec277957bcb51ae2b4af82f8abb899f3092eb9c2",
+      "human_review": "pending",
+      "source_url": "https://www.bain.com/insights/you-can-trust-us-established-medias-edge-in-the-ai-age/",
+      "figure_ref": "Figure 1, Combined US and UK tab",
+      "key_message": "강한 거부 응답이 27%에서 35%로 늘고 긍정 응답도 9%에서 14%로 증가했으므로, 평균 수용도보다 응답 분포를 확인해야 한다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.71,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261224_bcg_gaming_reasons_less_ex6",
+      "tier": "bronze",
+      "path": "bronze/2026-12-24/bcg_gaming_reasons_less_ex6",
+      "contract": "render-v1",
+      "payload_sha256": "ec743d6c150a7181e365fc4ea665fd7a362ff5ee2686e0373bde896ffe620e28",
+      "human_review": "pending",
+      "source_url": "https://www.bcg.com/publications/2026/video-gaming-report-revenue-per-hour",
+      "figure_ref": "Exhibit 6, quantitative bar panel",
+      "key_message": "이용시간 감소 예상자의 절반이 여가시간 부족을 지목한 만큼, 저가격뿐 아니라 짧은 이용시간에 맞춘 제품 설계를 검토해야 한다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261224_mckinsey_fashion_ai_referrals_p76",
+      "tier": "bronze",
+      "path": "bronze/2026-12-24/mckinsey_fashion_ai_referrals_p76",
+      "contract": "render-v1",
+      "payload_sha256": "d9918c9ade49eff3bfaaf9a8ebedbd0ca0d2ab7ba60db5cd1e2ba1542dbf0260",
+      "human_review": "pending",
+      "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+      "figure_ref": "PDF printed page 76 (zero-based page 75), left AI-referred visits column panel",
+      "key_message": "AI 경유 방문은 2025년 2,900만에서 2026년 약 5,400만으로 늘어날 전망이므로 새로운 유입 채널의 성장 속도를 관찰할 필요가 있다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.71,
       "training_eligible": false
     }
   ]

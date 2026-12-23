@@ -1,0 +1,39 @@
+{
+  "render_passed": true,
+  "data_checks_passed": true,
+  "original_comparison_passed": true,
+  "reuse_test_passed": true,
+  "human_review": "pending",
+  "original_comparison_scope": "PDF printed page 76 (zero-based page 75), left AI-referred visits column panel",
+  "source_inspected": true,
+  "iterations": 2,
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200",
+    "python test_templates.py"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5"
+  },
+  "scores": {
+    "type": 5,
+    "data_order": 5,
+    "axis": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 5,
+    "title_legend": 4,
+    "proportion_margins": 4
+  },
+  "fidelity_score": 4.71,
+  "score_reason": "Target quantitative panel only; exact visible data and ordering, source axis and encodings preserved; titles paraphrased, font/layout/spacing approximate. BCG rounded bar caps approximated. Both generated images visually inspected after second run.",
+  "remaining_differences": "왼쪽 하단 정량 패널만 재현; 전체 페이지의 대형 수치 및 본문 제외. 54는 원문 약수이며 +88%는 공개 주석을 그대로 보존했다. 폰트와 여백 근사.",
+  "image_sha256": {
+    "source": "aed769845a50f87188a101309c64ed8c8dfa1b6a9e6784f04f5d071454255fd2",
+    "neutral": "d9d1bef2ccbc48972421a75a06d79ce3c5ad2f2126568e8ae9b2ec16d75172ed"
+  },
+  "test_result": "3/3 local tests passed: data, render/dpi, reuse; source and neutral inspected.",
+  "status": "verified"
+}

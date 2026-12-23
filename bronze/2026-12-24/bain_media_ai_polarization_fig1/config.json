@@ -1,0 +1,68 @@
+{
+  "THEME": {
+    "source": {
+      "background": "#ffffff",
+      "ink": "#202622",
+      "grid": "#c9ccca",
+      "colors": [
+        "#a40000",
+        "#d00000",
+        "#d0d0ce",
+        "#d4cdfa",
+        "#9f91e8"
+      ],
+      "label_colors": [
+        "white",
+        "white",
+        "#222222",
+        "#222222",
+        "white"
+      ]
+    },
+    "neutral": {
+      "background": "#ffffff",
+      "ink": "#202622",
+      "grid": "#c9ccca",
+      "colors": [
+        "#678e84",
+        "#b3c9c1",
+        "#d6d7d4",
+        "#9aa6bd",
+        "#536d89"
+      ],
+      "label_colors": [
+        "white",
+        "#202622",
+        "#202622",
+        "#202622",
+        "white"
+      ]
+    }
+  },
+  "CONTEXT": {
+    "kind": "stacked",
+    "title": "Consumer attitudes toward AI content are polarizing",
+    "subtitle": "Share of consumers, average across nine media formats (%)",
+    "unit": "percent",
+    "series": [
+      "Would not engage",
+      "Less likely",
+      "Equally likely",
+      "More likely",
+      "Extremely likely"
+    ],
+    "figsize": [
+      11,
+      3.7
+    ],
+    "margins": {
+      "left": 0.075,
+      "right": 0.98,
+      "bottom": 0.25,
+      "top": 0.56
+    },
+    "normalize_widths": true,
+    "footnote": "Source: Bain Media Consumption Surveys, May 2025 and June 2026.\nRounded labels total 99%; widths are normalized to 100% for display only.",
+    "design": "Two horizontal stacked bars, 2025 then 2026, five response levels; red shades for negative, gray neutral, lavender positive; labels inside; full-width composition, no x ticks."
+  }
+}
