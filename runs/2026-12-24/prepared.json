@@ -7,7 +7,7 @@
   "package_finalized_at": "2026-12-24T03:20:28+09:00",
   "package_retrieval_verified_at": "2026-12-24T03:20:55+09:00",
   "prepared_complete": true,
-  "delivery_ready": false,
+  "delivery_ready": true,
   "delivered": false,
   "counts": {
     "bronze": 152,
@@ -21,8 +21,8 @@
   "previous_head": "12337547efcd676d4d127bd984bf9d17e4a070db",
   "ci": {
     "run_id": 51404849428,
-    "status": "in_progress",
-    "conclusion": null,
+    "status": "completed",
+    "conclusion": "success",
     "steps": [
       {
         "name": "Set up job",
@@ -56,25 +56,35 @@
       },
       {
         "name": "Run python scripts/render_all.py",
-        "status": "in_progress",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
       },
       {
         "name": "Run actions/upload-artifact@v4",
-        "status": "pending",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
       },
       {
         "name": "Post Run actions/setup-python@v5",
-        "status": "pending",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
       },
       {
         "name": "Post Run actions/checkout@v4",
-        "status": "pending",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success"
       }
-    ]
+    ],
+    "artifact": {
+      "id": 17694210919,
+      "size_bytes": 36638840,
+      "expired": false
+    }
   },
   "package": {
     "filename": "Consulting_Graph_Template_2026-12-24_PREPARED.zip",
@@ -119,5 +129,20 @@
     "Initial transport call exceeded tool count; retried in batches and remote SHA matched all 24 files.",
     "Initial independent package validation detected test-created __pycache__; removed generated cache and reran with bytecode disabled.",
     "Full CI render/artifact completion must be rechecked at delivery unless already success."
-  ]
+  ],
+  "delivery_verification": {
+    "checked_at": "2026-12-24T07:13:54+09:00",
+    "zip_sha256_matches": true,
+    "zip_integrity_passed": true,
+    "manifest_file_hashes_match": 21,
+    "payload_hashes_match": 3,
+    "remote_manifest_blob_hashes_match": 3,
+    "image_hashes_match": 6,
+    "images_visually_reviewed": 6,
+    "remote_medallion_script_blob_matches": true,
+    "remote_counts_confirmed": true,
+    "ci_success_confirmed": true,
+    "source_comparison": "preparation evidence only; no new rendering or original comparison",
+    "user_receipt_confirmed": false
+  }
 }
