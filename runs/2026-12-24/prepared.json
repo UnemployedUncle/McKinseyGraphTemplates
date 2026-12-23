@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-24",
+  "timezone": "Asia/Seoul",
+  "started_at": "2026-12-24T03:10:41+09:00",
+  "local_validated_at": "2026-12-24T03:15:45+09:00",
+  "independent_package_validated_at": "2026-12-24T03:19:24+09:00",
+  "package_finalized_at": "2026-12-24T03:20:28+09:00",
+  "package_retrieval_verified_at": "2026-12-24T03:20:55+09:00",
+  "prepared_complete": true,
+  "delivery_ready": false,
+  "delivered": false,
+  "counts": {
+    "bronze": 152,
+    "silver": 0,
+    "gold": 0,
+    "original_verified": 85
+  },
+  "new_count": 3,
+  "target_count": 3,
+  "bronze_commit": "83a24f9aa2094de9e6cd887fe1dd629d8e90b08c",
+  "previous_head": "12337547efcd676d4d127bd984bf9d17e4a070db",
+  "ci": {
+    "run_id": 51404849428,
+    "status": "in_progress",
+    "conclusion": null,
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/setup-python@v5",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run python -m pip install -r requirements.txt",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run python -m unittest discover -s tests -v",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run python scripts/medallion.py validate",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run python scripts/render_all.py",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "name": "Run actions/upload-artifact@v4",
+        "status": "pending",
+        "conclusion": null
+      },
+      {
+        "name": "Post Run actions/setup-python@v5",
+        "status": "pending",
+        "conclusion": null
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "pending",
+        "conclusion": null
+      }
+    ]
+  },
+  "package": {
+    "filename": "Consulting_Graph_Template_2026-12-24_PREPARED.zip",
+    "sha256": "2288251ec71f3ee22abfa57a8438fd2baaf72a16f5a998ae15693a6d211384ec",
+    "size_bytes": 727833,
+    "file_count": 40,
+    "persisted": true,
+    "retrieval_verified": true,
+    "zip_integrity_passed": true
+  },
+  "verification": {
+    "local_tests_passed": 3,
+    "independent_tests_passed": 3,
+    "independent_image_sha_matches": 6,
+    "remote_blob_matches": 24,
+    "old_files_preserved": 1301,
+    "original_source_verified": 3,
+    "reported_csv_values": 27,
+    "additional_reported_annotation": 1,
+    "human_review": "pending",
+    "training_eligible": false
+  },
+  "templates": [
+    {
+      "path": "bronze/2026-12-24/mckinsey_fashion_ai_referrals_p76",
+      "payload_sha256": "d9918c9ade49eff3bfaaf9a8ebedbd0ca0d2ab7ba60db5cd1e2ba1542dbf0260",
+      "score": 4.71
+    },
+    {
+      "path": "bronze/2026-12-24/bcg_gaming_reasons_less_ex6",
+      "payload_sha256": "ec743d6c150a7181e365fc4ea665fd7a362ff5ee2686e0373bde896ffe620e28",
+      "score": 4.57
+    },
+    {
+      "path": "bronze/2026-12-24/bain_media_ai_polarization_fig1",
+      "payload_sha256": "006e63a0a2e9a029fad394baec277957bcb51ae2b4af82f8abb899f3092eb9c2",
+      "score": 4.71
+    }
+  ],
+  "limitations": [
+    "Full local clone failed DNS; verified identical remote medallion script and isolated new bundles; whole repository CI validate succeeded.",
+    "Initial transport call exceeded tool count; retried in batches and remote SHA matched all 24 files.",
+    "Initial independent package validation detected test-created __pycache__; removed generated cache and reran with bytecode disabled.",
+    "Full CI render/artifact completion must be rechecked at delivery unless already success."
+  ]
+}
