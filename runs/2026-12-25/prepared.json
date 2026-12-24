@@ -4,7 +4,7 @@
   "started_at": "2026-12-25T03:10:32+09:00",
   "prepared_at": "2026-12-25T03:20:03+09:00",
   "prepared_complete": true,
-  "delivery_ready": false,
+  "delivery_ready": true,
   "delivered": false,
   "bronze_commit": "9f59e270f897f396cdcce5dac90f2a12293fe47b",
   "previous_head": "dcc099d8547174c46e8302ca82e7bdb1510f9249",
@@ -39,11 +39,13 @@
   "ci": {
     "run_id": 51642342626,
     "url": "https://github.com/UnemployedUncle/McKinseyGraphTemplates/actions/runs/51642342626",
-    "status": "in_progress",
+    "status": "completed",
     "unit_tests": "success",
     "medallion_validate": "success",
-    "render_all": "in_progress",
-    "artifact_upload": "pending"
+    "render_all": "success",
+    "artifact_upload": "success",
+    "conclusion": "success",
+    "artifact_id": 17791701013
   },
   "templates": [
     {
@@ -69,5 +71,24 @@
     "Remote CI still running; retrieve package and check CI at delivery."
   ],
   "human_review": "pending",
-  "training_eligible": false
+  "training_eligible": false,
+  "delivery_verification": {
+    "date": "2026-12-25",
+    "package_sha256": "matched",
+    "zip_integrity": "passed_40_files",
+    "manifest_files_sha256": "21/21",
+    "payload_sha256": "3/3",
+    "remote_manifest_blob_sha": "3/3",
+    "remote_medallion_script_blob_sha": "matched",
+    "image_sha256": "6/6",
+    "image_visual_review": "contact_sheet_all_six",
+    "remote_catalog_counts": {
+      "bronze": 155,
+      "silver": 0,
+      "gold": 0
+    },
+    "verified_total": 88,
+    "source_figure_unique": "3/3",
+    "receipt_confirmed": false
+  }
 }
