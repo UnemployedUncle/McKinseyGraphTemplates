@@ -1,0 +1,74 @@
+{
+  "source_url": "https://www.bain.com/insights/you-can-trust-us-established-medias-edge-in-the-ai-age/",
+  "source_title": "You Can Trust Us: Established Media’s Edge in the AI Age",
+  "published_date": "2026-12-21",
+  "collected_date": "2026-12-25",
+  "figure_ref": "Figure 2, Combined US and UK tab",
+  "chart_key": "bain_media_ai_refusal_fig2",
+  "business_context": "미디어 유형별 AI 콘텐츠 거부 의향이 높아졌다. 장편 영상의 증가폭이 가장 크다. AI 활용 범위와 이용자 신뢰를 함께 고려해야 한다.",
+  "key_message": "장편 영상에서 AI 콘텐츠를 거부하겠다는 응답률은 22%에서 36%로 14%p 증가했다.",
+  "chart_type": "dumbbell",
+  "encoding": {
+    "type": "dumbbell",
+    "title": "Refusal of AI-generated content rises across formats",
+    "subtitle": "Weekly users who would not engage with content generated wholly or partly by AI",
+    "figsize": [
+      10,
+      6
+    ],
+    "limits": [
+      0,
+      60
+    ],
+    "tick_step": 10,
+    "labels": [
+      "2025",
+      "2026"
+    ],
+    "footnote": "Source: Bain Media Consumption Surveys, May 2025 and June 2026 (combined US/UK). Unlabeled points estimated ±1 pp."
+  },
+  "data_spec": {
+    "fields": [
+      "category",
+      "prior",
+      "current",
+      "prior_provenance",
+      "current_provenance",
+      "prior_error_pp",
+      "current_error_pp"
+    ],
+    "unit": "percent and percentage point as labeled",
+    "provenance": "reported or digitized_estimate, per numeric field; error_pp is digitization error, not statistical CI",
+    "denominator": "Weekly users who would not engage with content generated wholly or partly by AI",
+    "limitations": "2025년 미국 5,089명·영국 3,071명, 2026년 각 1,000명 전체 조사. 형식별 유효 표본 미공개. 일부 범주 정의 변경. 점의 좌표에서 판독한 수치는 ±1%p 오차(축 0–60%, 약 736px; 1%p≈12.3px, 중심 판독 및 반올림 포함). 개인 변화나 실제 행동이 아님."
+  },
+  "data_recipe": [
+    "연도별 형식별 주간 이용자 모집단을 정의한다.",
+    "AI 생성 콘텐츠 거부 응답자 수를 주간 이용자 수로 나눈다.",
+    "동일 범주의 두 기간 비율을 한 행에 넣고 공통 축에서 연결한다."
+  ],
+  "message_conditions": [
+    "2025년 미국 5,089명·영국 3,071명, 2026년 각 1,000명 전체 조사. 형식별 유효 표본 미공개. 일부 범주 정의 변경. 점의 좌표에서 판독한 수치는 ±1%p 오차(축 0–60%, 약 736px; 1%p≈12.3px, 중심 판독 및 반올림 포함). 개인 변화나 실제 행동이 아님.",
+    "Keep comparison population and definitions stable."
+  ],
+  "design_moves": [
+    "Agent 기능별 자동 실행 거부 응답률을 Sprint별로 비교하고, 분모와 기능 정의를 고정한다.",
+    "Retain original row order and separate source/neutral themes."
+  ],
+  "diff_notes": "Combined 탭만 재현; 8개 점 판독값 ±1%p; hover·탭 미구현, 제목 재서술 및 간격 근사.",
+  "training_pair": {
+    "instruction": "Reproduce the identified quantitative panel with the supplied data, theme and context.",
+    "response": {
+      "code": "chart.py",
+      "data": "data.csv",
+      "config": "config.json",
+      "command": "python chart.py --theme source --output source.png --dpi 200",
+      "input_csv": "category,prior,current,prior_provenance,current_provenance,prior_error_pp,current_error_pp\nPrint and ebooks,43,51,reported,reported,0,0\nMusic,31,43,reported,reported,0,0\n\"News, magazines, and blogs\",36,43,reported,reported,0,0\nPodcasts and talk radio,33,37,digitized_estimate,digitized_estimate,1,1\nLong-form video,22,36,reported,reported,0,0\nSocial text and photos,21,32,digitized_estimate,digitized_estimate,1,1\nShort-form video,21,28,digitized_estimate,digitized_estimate,1,1\nMobile games,18,23,digitized_estimate,reported,1,0\nPC and console games,18,25,digitized_estimate,reported,1,0\n"
+    }
+  },
+  "split_group": "https://www.bain.com/insights/you-can-trust-us-established-medias-edge-in-the-ai-age/",
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "human_review": "pending",
+  "training_eligible": false
+}

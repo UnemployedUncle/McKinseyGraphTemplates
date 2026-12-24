@@ -1,0 +1,53 @@
+{
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "scores": {
+    "type": 5,
+    "data_order": 4,
+    "axes": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 5,
+    "title_legend": 4,
+    "proportions_spacing": 4
+  },
+  "score_basis": "Original visually inspected; generated source and neutral contact sheet inspected. Data/order and chart structure preserved; approximate font/spacing; Bain eight digitized points; no pixel equivalence claimed.",
+  "render_passed": true,
+  "data_checks_passed": true,
+  "original_comparison_passed": true,
+  "iterations": 2,
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3"
+  },
+  "images": {
+    "source": {
+      "sha256": "ed3bfcf86e88ac9266ca18c21b1314c4e3c4cbe1df0c7739238a1f50f0630ae1",
+      "size": [
+        2000,
+        1200
+      ],
+      "dpi": [
+        199.9996,
+        199.9996
+      ]
+    },
+    "neutral": {
+      "sha256": "a01a8d5d3503a38aabe39304ca02ba9619ee64584b72df5cf7b958e5a7918bf5",
+      "size": [
+        2000,
+        1200
+      ],
+      "dpi": [
+        199.9996,
+        199.9996
+      ]
+    }
+  },
+  "diff_notes": "Combined 탭만 재현; 8개 점 판독값 ±1%p; hover·탭 미구현, 제목 재서술 및 간격 근사.",
+  "human_review": "pending"
+}

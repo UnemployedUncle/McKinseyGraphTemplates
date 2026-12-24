@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261225_mckinsey_fashion_brand_trial_p77",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-24T18:15:05.400176+00:00",
+  "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+  "figure_ref": "PDF printed page 77 (zero-based page 76), left new brand trial panel",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "data.csv": "868e5fb2f36f3cff367174ccdd70a0dbf272d71094d5adf0cde3cde913e63b0f",
+    "card.md": "3669c19f3ba37626d5027f220aa2cd2d28496c7871284137c76391eb2ab9b67a",
+    "requirements.txt": "977885e13b189ea9e7a1b185f9eb7bfa710f54368ce819dbda1dc7f2472922fb",
+    "record.json": "3eff1c4ec9d940e95f82731cd7784ff67582b44e1a454729f5c495109affb8ca",
+    "config.json": "517792e1bc90621a07fe5f83d1695529cddfe6450faaf77870dcb7b8e07a2dbf",
+    "chart.py": "9de27cb824bba8d27f4378a89c6175dc9e5309816671b464f2d9714d2eb3138c",
+    "validation.json": "dcd4eed965e8c52ade5877a0463e607f1cd8fb79272cd5e1ab6e744e2bfcbb06"
+  },
+  "payload_sha256": "8db9deda9d1dc5f350a826c54a970bfc568d5ddcb392a7d649ef6561f773b078"
+}

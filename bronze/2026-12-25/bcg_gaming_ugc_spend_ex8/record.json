@@ -1,0 +1,65 @@
+{
+  "source_url": "https://www.bcg.com/publications/2026/video-gaming-report-revenue-per-hour",
+  "source_title": "Global Gaming Report 2027",
+  "published_date": "2026-12-09",
+  "collected_date": "2026-12-25",
+  "figure_ref": "Exhibit 8",
+  "chart_key": "bcg_gaming_ugc_spend_ex8",
+  "business_context": "UGC는 많은 게이머에게 도달한다. 지출의 대부분을 UGC에 사용하는 집단은 작다. 이용시간 증가가 수익으로 연결될지는 추가 검증이 필요하다.",
+  "key_message": "전체 게이머 중 62%가 UGC에 지출의 20% 이하를 배분한 구간에 속한다.",
+  "chart_type": "distribution",
+  "encoding": {
+    "type": "distribution",
+    "title": "UGC reaches many players but captures limited spending",
+    "subtitle": "Global players by share of spending on UGC, 2026 (%)",
+    "figsize": [
+      10,
+      5.7
+    ],
+    "ymax": 46,
+    "xlabel": "Share of spending on UGC (%)",
+    "annotation": "Average UGC spend: $47\nOther gaming: $239\n\n60% play UGC games;\n42% expect to spend\nmore time on them.\n\nFuture monetization depends\non progression to premium.",
+    "footnote": "Source: BCG Global Gaming Survey 2026 (n=2,850); BCG analysis. UGC = user-generated content."
+  },
+  "data_spec": {
+    "fields": [
+      "category",
+      "value",
+      "value_provenance",
+      "value_error_pp"
+    ],
+    "unit": "percent and percentage point as labeled",
+    "provenance": "reported or digitized_estimate, per numeric field; error_pp is digitization error, not statistical CI",
+    "denominator": "Global players by share of spending on UGC, 2026 (%)",
+    "limitations": "조사 전체 n=2,850; 해당 문항 유효 표본 및 무지출 처리, 가중치 미공개. 0–10 구간 안의 0% 비중은 식별 불가. 분포만으로 평균 지출비중을 정확히 계산할 수 없다."
+  },
+  "data_recipe": [
+    "사용자별 전체 지출과 UGC 지출을 집계한다.",
+    "분모가 양수인 대상에 대해 지출 비중을 계산하고 무지출 처리 규칙을 명시한다.",
+    "원본과 동일한 비중 구간별 응답자 비율을 산출한다."
+  ],
+  "message_conditions": [
+    "조사 전체 n=2,850; 해당 문항 유효 표본 및 무지출 처리, 가중치 미공개. 0–10 구간 안의 0% 비중은 식별 불가. 분포만으로 평균 지출비중을 정확히 계산할 수 없다.",
+    "Keep comparison population and definitions stable."
+  ],
+  "design_moves": [
+    "Agent 사용자가 전체 업무시간 또는 전체 실행건수에서 자동화에 배분하는 비중의 분포를 비교한다.",
+    "Retain original row order and separate source/neutral themes."
+  ],
+  "diff_notes": "원본 좌측 분포와 우측 주석 구조 보존; 제목 재서술, 장식 아이콘 제외, 색·여백 근사.",
+  "training_pair": {
+    "instruction": "Reproduce the identified quantitative panel with the supplied data, theme and context.",
+    "response": {
+      "code": "chart.py",
+      "data": "data.csv",
+      "config": "config.json",
+      "command": "python chart.py --theme source --output source.png --dpi 200",
+      "input_csv": "category,value,value_provenance,value_error_pp\n0–10,40,reported,0\n11–20,22,reported,0\n21–30,12,reported,0\n31–40,11,reported,0\n41–50,6,reported,0\n51–60,4,reported,0\n61–70,2,reported,0\n71–80,2,reported,0\n81–90,0,reported,0\n91–100,1,reported,0\n"
+    }
+  },
+  "split_group": "https://www.bcg.com/publications/2026/video-gaming-report-revenue-per-hour",
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "human_review": "pending",
+  "training_eligible": false
+}

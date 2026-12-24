@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261225_bcg_gaming_ugc_spend_ex8",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-24T18:15:06.863711+00:00",
+  "source_url": "https://www.bcg.com/publications/2026/video-gaming-report-revenue-per-hour",
+  "figure_ref": "Exhibit 8",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "data.csv": "428c9a43a0680fb3ce059f74c5add8fb8234175950411a3ca3a986b4de88e5f4",
+    "card.md": "34e0dbf867111c32ba061fc897b8f619c679d4ccf69558176cf440726371b3da",
+    "requirements.txt": "977885e13b189ea9e7a1b185f9eb7bfa710f54368ce819dbda1dc7f2472922fb",
+    "record.json": "d789231383e7148c968df9b410cde335eb2e28aa8d284e1a35d1d04f1bade28c",
+    "config.json": "84a68bdc825104a7c49a5e733a82534bc73a308d40d1e1d20232d267968a5e10",
+    "chart.py": "9de27cb824bba8d27f4378a89c6175dc9e5309816671b464f2d9714d2eb3138c",
+    "validation.json": "1967ba812b39838fb88de1bba4e848503263b21ec5ce70c691f37946e330ce5e"
+  },
+  "payload_sha256": "359a9b25c8efbc447e49a7594cc347e169f068ba837f3fe7f3c3c0b14af196b0"
+}

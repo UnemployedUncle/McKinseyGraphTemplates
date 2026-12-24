@@ -1,0 +1,41 @@
+{
+  "THEME": {
+    "source": {
+      "font_size": 10,
+      "title_size": 17,
+      "ink": "#171717",
+      "grid": "#dedede",
+      "base": "#a5a5a5",
+      "accent": "#cc0000",
+      "panel": "#e5f7df"
+    },
+    "neutral": {
+      "font_size": 10,
+      "title_size": 17,
+      "ink": "#171717",
+      "grid": "#dedede",
+      "base": "#b7c4c1",
+      "accent": "#327d68",
+      "panel": "#edf3ef"
+    }
+  },
+  "CONTEXT": {
+    "type": "dumbbell",
+    "title": "Refusal of AI-generated content rises across formats",
+    "subtitle": "Weekly users who would not engage with content generated wholly or partly by AI",
+    "figsize": [
+      10,
+      6
+    ],
+    "limits": [
+      0,
+      60
+    ],
+    "tick_step": 10,
+    "labels": [
+      "2025",
+      "2026"
+    ],
+    "footnote": "Source: Bain Media Consumption Surveys, May 2025 and June 2026 (combined US/UK). Unlabeled points estimated ±1 pp."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "THEME": {
+    "source": {
+      "font_size": 10,
+      "title_size": 17,
+      "ink": "#171717",
+      "grid": "#dedede",
+      "base": "#d1d2d3",
+      "accent": "#eaa500",
+      "panel": "#e5f7df"
+    },
+    "neutral": {
+      "font_size": 10,
+      "title_size": 17,
+      "ink": "#171717",
+      "grid": "#dedede",
+      "base": "#b7c4c1",
+      "accent": "#83bba7",
+      "panel": "#edf3ef"
+    }
+  },
+  "CONTEXT": {
+    "type": "signed_panels",
+    "title": "Drivers of new brand trial differ by generation",
+    "subtitle": "Top 10 reasons to try a new brand | % of respondents",
+    "figsize": [
+      10.5,
+      7
+    ],
+    "columns": [
+      "overall",
+      "gen_z",
+      "millennials",
+      "gen_x_boomers"
+    ],
+    "labels": [
+      "Overall (%)",
+      "Gen Z",
+      "Millennials",
+      "Gen X & Boomers"
+    ],
+    "limits": [
+      [
+        0,
+        35
+      ],
+      [
+        -8,
+        12
+      ],
+      [
+        -8,
+        12
+      ],
+      [
+        -8,
+        12
+      ]
+    ],
+    "highlight_threshold": 6,
+    "annotation": "Percentage-point difference vs overall average",
+    "footnote": "Source: BoF–McKinsey State of Fashion 2027 Consumer Survey. Differences in percentage points."
+  }
+}

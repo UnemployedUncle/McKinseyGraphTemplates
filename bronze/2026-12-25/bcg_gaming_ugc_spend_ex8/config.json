@@ -1,0 +1,35 @@
+{
+  "THEME": {
+    "source": {
+      "font_size": 10,
+      "title_size": 17,
+      "ink": "#171717",
+      "grid": "#dedede",
+      "base": "#d1d2d3",
+      "accent": "#4541ac",
+      "panel": "#e5f9dc"
+    },
+    "neutral": {
+      "font_size": 10,
+      "title_size": 17,
+      "ink": "#171717",
+      "grid": "#dedede",
+      "base": "#b7c4c1",
+      "accent": "#327d68",
+      "panel": "#edf3ef"
+    }
+  },
+  "CONTEXT": {
+    "type": "distribution",
+    "title": "UGC reaches many players but captures limited spending",
+    "subtitle": "Global players by share of spending on UGC, 2026 (%)",
+    "figsize": [
+      10,
+      5.7
+    ],
+    "ymax": 46,
+    "xlabel": "Share of spending on UGC (%)",
+    "annotation": "Average UGC spend: $47\nOther gaming: $239\n\n60% play UGC games;\n42% expect to spend\nmore time on them.\n\nFuture monetization depends\non progression to premium.",
+    "footnote": "Source: BCG Global Gaming Survey 2026 (n=2,850); BCG analysis. UGC = user-generated content."
+  }
+}

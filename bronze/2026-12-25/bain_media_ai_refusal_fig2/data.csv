@@ -1,0 +1,10 @@
+category,prior,current,prior_provenance,current_provenance,prior_error_pp,current_error_pp
+Print and ebooks,43,51,reported,reported,0,0
+Music,31,43,reported,reported,0,0
+"News, magazines, and blogs",36,43,reported,reported,0,0
+Podcasts and talk radio,33,37,digitized_estimate,digitized_estimate,1,1
+Long-form video,22,36,reported,reported,0,0
+Social text and photos,21,32,digitized_estimate,digitized_estimate,1,1
+Short-form video,21,28,digitized_estimate,digitized_estimate,1,1
+Mobile games,18,23,digitized_estimate,reported,1,0
+PC and console games,18,25,digitized_estimate,reported,1,0

@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261225_bain_media_ai_refusal_fig2",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-24T18:15:07.847349+00:00",
+  "source_url": "https://www.bain.com/insights/you-can-trust-us-established-medias-edge-in-the-ai-age/",
+  "figure_ref": "Figure 2, Combined US and UK tab",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "data.csv": "290b4069033bb8aa5aa358286bb5021a50142075913fa423b482d956f518ba22",
+    "card.md": "bf452438e7c3b12f48a056062ea4215c58fe0f8866a8de63de94927db9c544e9",
+    "requirements.txt": "977885e13b189ea9e7a1b185f9eb7bfa710f54368ce819dbda1dc7f2472922fb",
+    "record.json": "fe50d20fdf9c589ec15a81a59b6871ab7af577f9d463973db458365018c5a0cf",
+    "config.json": "0a0bfdcfdab1782edd4ee78482eabe7f396203d4b153c83052e7929fa78d5ad1",
+    "chart.py": "9de27cb824bba8d27f4378a89c6175dc9e5309816671b464f2d9714d2eb3138c",
+    "validation.json": "955e11b1e8c26d3e8dbd61d5cef239c470382fad37b085decd20e03643240913"
+  },
+  "payload_sha256": "9c2bc9f26ebd7bcf87fde94a2390778a69b3135e5bb3689d2b2d52d758e4010d"
+}

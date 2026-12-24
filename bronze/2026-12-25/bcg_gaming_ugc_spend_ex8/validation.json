@@ -1,0 +1,53 @@
+{
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "scores": {
+    "type": 5,
+    "data_order": 5,
+    "axes": 5,
+    "color_emphasis": 4,
+    "labels_annotations": 5,
+    "title_legend": 4,
+    "proportions_spacing": 4
+  },
+  "score_basis": "Original visually inspected; generated source and neutral contact sheet inspected. Data/order and chart structure preserved; approximate font/spacing; Bain eight digitized points; no pixel equivalence claimed.",
+  "render_passed": true,
+  "data_checks_passed": true,
+  "original_comparison_passed": true,
+  "iterations": 2,
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3"
+  },
+  "images": {
+    "source": {
+      "sha256": "ea5663422db626af8ab50d1f1e4a20e7c28131dbd5b830f440cd85cfe20e3f5c",
+      "size": [
+        2000,
+        1140
+      ],
+      "dpi": [
+        199.9996,
+        199.9996
+      ]
+    },
+    "neutral": {
+      "sha256": "0e7b406e5dea6bf54c26c3ec97f6a1dc198d3fb99ae2e25af879c7cb487b4ea4",
+      "size": [
+        2000,
+        1140
+      ],
+      "dpi": [
+        199.9996,
+        199.9996
+      ]
+    }
+  },
+  "diff_notes": "원본 좌측 분포와 우측 주석 구조 보존; 제목 재서술, 장식 아이콘 제외, 색·여백 근사.",
+  "human_review": "pending"
+}

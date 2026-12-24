@@ -1,0 +1,53 @@
+{
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "scores": {
+    "type": 5,
+    "data_order": 5,
+    "axes": 5,
+    "color_emphasis": 4,
+    "labels_annotations": 5,
+    "title_legend": 4,
+    "proportions_spacing": 4
+  },
+  "score_basis": "Original visually inspected; generated source and neutral contact sheet inspected. Data/order and chart structure preserved; approximate font/spacing; Bain eight digitized points; no pixel equivalence claimed.",
+  "render_passed": true,
+  "data_checks_passed": true,
+  "original_comparison_passed": true,
+  "iterations": 2,
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3"
+  },
+  "images": {
+    "source": {
+      "sha256": "ccbd0879a29ce3b2ae063550e572a86488da55019438d74b0f946d2ddd970c8d",
+      "size": [
+        2100,
+        1400
+      ],
+      "dpi": [
+        199.9996,
+        199.9996
+      ]
+    },
+    "neutral": {
+      "sha256": "3be2bc67ec059690cff93d5fc180763b2036c39615b50bb9bf6885feac64410f",
+      "size": [
+        2100,
+        1400
+      ],
+      "dpi": [
+        199.9996,
+        199.9996
+      ]
+    }
+  },
+  "diff_notes": "원본 패널만 재현; 제목 재서술, 글꼴과 패널 너비 근사, Neutral 강조색 밝게 조정.",
+  "human_review": "pending"
+}
