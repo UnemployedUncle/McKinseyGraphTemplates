@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-25",
+  "timezone": "Asia/Seoul",
+  "started_at": "2026-12-25T03:10:32+09:00",
+  "prepared_at": "2026-12-25T03:20:03+09:00",
+  "prepared_complete": true,
+  "delivery_ready": false,
+  "delivered": false,
+  "bronze_commit": "9f59e270f897f396cdcce5dac90f2a12293fe47b",
+  "previous_head": "dcc099d8547174c46e8302ca82e7bdb1510f9249",
+  "target": 3,
+  "completed": 3,
+  "original_verified": 3,
+  "counts": {
+    "bronze": 155,
+    "silver": 0,
+    "gold": 0
+  },
+  "verified_total": 88,
+  "package": {
+    "filename": "Consulting_Graph_Template_2026-12-25_PREPARED.zip",
+    "sha256": "d5d24489fb1b4ac9dddefe3da2f1b5ed37bf5d9f9a73ff4b6869bbbc6921bcb1",
+    "bytes": 1001225,
+    "files": 40,
+    "library_upload": "succeeded",
+    "zip_test": "passed",
+    "independent_tests": "4/4",
+    "independent_rerender_sha256": "6/6"
+  },
+  "validation": {
+    "local_tests": "4/4",
+    "medallion": "passed",
+    "remote_blob_matches": "24/24",
+    "existing_non_index_blobs_preserved": 1327,
+    "rendered_images": 6,
+    "reported_csv_values": 60,
+    "digitized_estimates": 8
+  },
+  "ci": {
+    "run_id": 51642342626,
+    "url": "https://github.com/UnemployedUncle/McKinseyGraphTemplates/actions/runs/51642342626",
+    "status": "in_progress",
+    "unit_tests": "success",
+    "medallion_validate": "success",
+    "render_all": "in_progress",
+    "artifact_upload": "pending"
+  },
+  "templates": [
+    {
+      "path": "bronze/2026-12-25/mckinsey_fashion_brand_trial_p77",
+      "score": 4.57,
+      "payload_sha256": "8db9deda9d1dc5f350a826c54a970bfc568d5ddcb392a7d649ef6561f773b078"
+    },
+    {
+      "path": "bronze/2026-12-25/bcg_gaming_ugc_spend_ex8",
+      "score": 4.57,
+      "payload_sha256": "359a9b25c8efbc447e49a7594cc347e169f068ba837f3fe7f3c3c0b14af196b0"
+    },
+    {
+      "path": "bronze/2026-12-25/bain_media_ai_refusal_fig2",
+      "score": 4.57,
+      "payload_sha256": "9c2bc9f26ebd7bcf87fde94a2390778a69b3135e5bb3689d2b2d52d758e4010d"
+    }
+  ],
+  "limitations": [
+    "Full git clone DNS failure; validated isolated bundles with matching repository script; merged script-generated catalog entries; full remote medallion validation passed.",
+    "First tool batch exceeded tool-call limit; retried with unchanged HEAD.",
+    "Bain eight points digitized ±1 pp, not confidence intervals; font/spacing approximate; original interactive controls not reproduced.",
+    "Remote CI still running; retrieve package and check CI at delivery."
+  ],
+  "human_review": "pending",
+  "training_eligible": false
+}
