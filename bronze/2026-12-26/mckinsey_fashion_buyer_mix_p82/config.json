@@ -1,0 +1,51 @@
+{
+  "THEME": {
+    "source": {
+      "colors": [
+        "#00754d",
+        "#009c62",
+        "#9ed4ac",
+        "#d9efdb",
+        "#d6d6d6"
+      ],
+      "shade": "#edece7",
+      "callout": "#e4f4d8"
+    },
+    "neutral": {
+      "colors": [
+        "#28586c",
+        "#498aa0",
+        "#a1c6d1",
+        "#d6e6e9",
+        "#d6d6d6"
+      ],
+      "shade": "#edece7",
+      "callout": "#e8eff0"
+    }
+  },
+  "CONTEXT": {
+    "type": "buyer_mix",
+    "title": "Brand licensing firms gain share among major buyers",
+    "subtitle": "Buyer types among the top 200 fashion brand deals in each period (%)",
+    "figsize": [
+      9,
+      6.4
+    ],
+    "periods": [
+      "2016–2020",
+      "2021–2026"
+    ],
+    "columns": [
+      "prior",
+      "current"
+    ],
+    "categories": [
+      "Multi-brand group",
+      "Financial investors",
+      "Brand licensing firm",
+      "Single-brand owner",
+      "Public markets"
+    ],
+    "footnote": "Source: company press, SEC filings, Capital IQ deal database. Rounded shares; bar widths normalized. Change in percentage points."
+  }
+}

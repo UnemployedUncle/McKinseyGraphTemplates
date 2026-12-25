@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261226_mckinsey_fashion_buyer_mix_p82",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-25T18:17:20.154299+00:00",
+  "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+  "figure_ref": "PDF printed page 82 (zero-based page 81), right buyer mix panel",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "card.md": "2d9e72a595854b28d0bbcaae734fe3101aaa92e73d0e94cd75320059cf150aa7",
+    "requirements.txt": "decaf84e71ecdd5e3492b6be604ae24a5af3c59edbdd3bd33f988ec65563fe67",
+    "record.json": "6719232d2b3c0b9880e1dd497d53aa33632f3dda142c21b3d189862545a9d965",
+    "config.json": "cceb13071d738db6d11272a1f36ece8eff96ad77c017cc9ef35498210464db64",
+    "validation.json": "0039df6b6fa1d2b11df59d3ac5e7fcb4256b99547faf1d280ccc0483e51a22db",
+    "data.csv": "995222bb07d2f809ac1558f10d23b9c6cf8de76916a4dda3762f7e119d0b931a",
+    "chart.py": "7188b5ec6b9c9580168ecd33e40d598b657ab103973999132fd58ff8fbce24ef"
+  },
+  "payload_sha256": "17a288010c82f674c61ff535f8eab48ed448f9e86c561aba076c9d20d0555d77"
+}

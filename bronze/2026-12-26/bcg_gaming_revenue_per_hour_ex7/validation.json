@@ -1,0 +1,75 @@
+{
+  "validation_status": "verified",
+  "render_passed": true,
+  "original_comparison_passed": true,
+  "data_checks_passed": true,
+  "human_review": "pending",
+  "fidelity_score": 4.57,
+  "score_dimensions": [
+    "type",
+    "values_order",
+    "axis",
+    "color_emphasis",
+    "labels_annotations",
+    "title_legend",
+    "proportion_whitespace"
+  ],
+  "scores": [
+    5,
+    5,
+    5,
+    4,
+    5,
+    4,
+    4
+  ],
+  "score_reasons": [
+    "vertical columns, arrows, inflation strip and note preserved",
+    "20 published numbers match in year order",
+    "shared zero baseline and hidden ticks preserved",
+    "purple and green approximated; rectangular shading rather than rounded",
+    "all bar/inflation labels, +7/-1 annualized arrows reproduced",
+    "title and note paraphrased; decorative icon removed",
+    "panel arrangement preserved; font and whitespace approximate"
+  ],
+  "iterations": 2,
+  "iteration_notes": [
+    "Initial source and neutral renders inspected on contact sheet.",
+    "Adjusted buyer change/legend alignment using segment centers, gaming inflation strip alignment and dynamic callout; reran both themes for all three. Final six images visually checked."
+  ],
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200",
+    "PYTHONDONTWRITEBYTECODE=1 python test_templates.py"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3"
+  },
+  "checks": {
+    "unit_tests": "4/4 passed",
+    "data_provenance": "checked",
+    "source_visual": "official screenshot or exhibit image directly inspected",
+    "neutral_visual": "inspected",
+    "images": {
+      "source": {
+        "sha256": "5f15e36e78465208d999f1a6c9c5e6dc7b4ff7a1122df444984a056e6b8f6f86",
+        "size": [
+          2000,
+          1360
+        ],
+        "dpi": 200
+      },
+      "neutral": {
+        "sha256": "e35e51f0cbddf38072930b170e43c0bb1c207acd62fd9ff64e0b3c4831501701",
+        "size": [
+          2000,
+          1360
+        ],
+        "dpi": 200
+      }
+    }
+  },
+  "diff_notes": "purple and green approximated; rectangular shading rather than rounded; all bar/inflation labels, +7/-1 annualized arrows reproduced; title and note paraphrased; decorative icon removed; panel arrangement preserved; font and whitespace approximate"
+}

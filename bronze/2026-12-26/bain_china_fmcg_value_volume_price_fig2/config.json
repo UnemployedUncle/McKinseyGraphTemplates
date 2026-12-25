@@ -1,0 +1,57 @@
+{
+  "THEME": {
+    "source": {
+      "colors": [
+        "#cccccc",
+        "#a7a7a7",
+        "#7d7d7d",
+        "#333333",
+        "#c71927"
+      ],
+      "shade": "#edece7",
+      "callout": "#e4f4d8"
+    },
+    "neutral": {
+      "colors": [
+        "#d0d7d9",
+        "#a7b5ba",
+        "#82969b",
+        "#4b636a",
+        "#287b89"
+      ],
+      "shade": "#edece7",
+      "callout": "#e8eff0"
+    }
+  },
+  "CONTEXT": {
+    "type": "value_volume_price",
+    "title": "Volume gains are largely offset by price pressure",
+    "subtitle": "Annual urban FMCG growth by value, volume and average selling price (%)",
+    "figsize": [
+      10,
+      6
+    ],
+    "periods": [
+      "2021–22",
+      "2022–23",
+      "2023–24",
+      "2024–25",
+      "YTD 25Q3–26Q3"
+    ],
+    "columns": [
+      "value",
+      "volume",
+      "asp"
+    ],
+    "panel_titles": [
+      "Value",
+      "Volume",
+      "Average selling price"
+    ],
+    "ylim": [
+      -7,
+      8
+    ],
+    "footnote": "Source: Worldpanel by Numerator; National Bureau of Statistics; Bain analysis. CPI marks digitized (±0.2 pp). YTD comparisons are like-for-like."
+  }
+}

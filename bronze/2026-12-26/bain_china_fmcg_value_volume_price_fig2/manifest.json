@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261226_bain_china_fmcg_value_volume_price_fig2",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-25T18:17:23.093829+00:00",
+  "source_url": "https://www.bain.cn/pdfs/202612090837248635.pdf",
+  "figure_ref": "Figure 2, printed page 5 (zero-based page 6)",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "card.md": "fc5de3baacd79eeea14d515eb9fbce67bdfffb5807ca1ea50cddbafd78b94d13",
+    "requirements.txt": "decaf84e71ecdd5e3492b6be604ae24a5af3c59edbdd3bd33f988ec65563fe67",
+    "record.json": "e91f649e929de87e945e8d803c4756fb98b75c656bb2cb935d151b599bc91f7e",
+    "config.json": "b88f06eb8c6491080bbb3a96e21fa04efa2c1fefb56c6edcb7b9705df27d893b",
+    "validation.json": "d264e5716d1cecfdc15a70da51ce2999aa4e412221bacbd0e0af86b1812968ac",
+    "data.csv": "f256d127b09043584d8dce150bae45057df2c077523f4777439d03542ab1f359",
+    "chart.py": "7188b5ec6b9c9580168ecd33e40d598b657ab103973999132fd58ff8fbce24ef"
+  },
+  "payload_sha256": "a0550117e720721e0ba1e681be9f37473ea67f6aa1a33a33778e3f3384a08a1c"
+}

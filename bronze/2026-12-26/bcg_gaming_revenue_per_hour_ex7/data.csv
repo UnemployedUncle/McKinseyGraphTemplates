@@ -1,0 +1,11 @@
+year,revenue,inflation,status,revenue_provenance,inflation_provenance
+2017,1.38,2.1,actual,reported,reported
+2018,1.47,2.4,actual,reported,reported
+2019,1.76,1.8,actual,reported,reported
+2020,1.51,1.2,actual,reported,reported
+2021,1.81,4.7,actual,reported,reported
+2022,1.50,8.0,actual,reported,reported
+2023,1.55,4.1,actual,reported,reported
+2024,1.58,2.9,actual,reported,reported
+2025,1.45,2.6,actual,reported,reported
+2026,1.44,3.7,forecast,reported,reported

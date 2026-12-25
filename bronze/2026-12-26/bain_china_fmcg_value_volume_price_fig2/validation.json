@@ -1,0 +1,75 @@
+{
+  "validation_status": "verified",
+  "render_passed": true,
+  "original_comparison_passed": true,
+  "data_checks_passed": true,
+  "human_review": "pending",
+  "fidelity_score": 4.57,
+  "score_dimensions": [
+    "type",
+    "values_order",
+    "axis",
+    "color_emphasis",
+    "labels_annotations",
+    "title_legend",
+    "proportion_whitespace"
+  ],
+  "scores": [
+    5,
+    4,
+    5,
+    5,
+    5,
+    4,
+    4
+  ],
+  "score_reasons": [
+    "three signed grouped column panels with CPI horizontal marks",
+    "15 published values exact; 5 CPI marks estimated within ±0.2 pp",
+    "common zero and matched scale across all panels",
+    "four gray levels and latest red preserved",
+    "all 15 labels and legend periods preserved; CPI explicitly estimated",
+    "title paraphrased and legend two rows rather than single row",
+    "panel widths and shared baseline approximate; typography and whitespace differ"
+  ],
+  "iterations": 2,
+  "iteration_notes": [
+    "Initial source and neutral renders inspected on contact sheet.",
+    "Adjusted buyer change/legend alignment using segment centers, gaming inflation strip alignment and dynamic callout; reran both themes for all three. Final six images visually checked."
+  ],
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200",
+    "PYTHONDONTWRITEBYTECODE=1 python test_templates.py"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3"
+  },
+  "checks": {
+    "unit_tests": "4/4 passed",
+    "data_provenance": "checked",
+    "source_visual": "official screenshot or exhibit image directly inspected",
+    "neutral_visual": "inspected",
+    "images": {
+      "source": {
+        "sha256": "ad5aae914ea932faa4119f2ecdbea9f0068478573fb394ad7b2cf88f90b6492b",
+        "size": [
+          2000,
+          1200
+        ],
+        "dpi": 200
+      },
+      "neutral": {
+        "sha256": "d0518291f37fe5944304fe0a76c8e2153d0b362f3f16ea66454659e712a78b8c",
+        "size": [
+          2000,
+          1200
+        ],
+        "dpi": 200
+      }
+    }
+  },
+  "diff_notes": "four gray levels and latest red preserved; all 15 labels and legend periods preserved; CPI explicitly estimated; title paraphrased and legend two rows rather than single row; panel widths and shared baseline approximate; typography and whitespace differ"
+}

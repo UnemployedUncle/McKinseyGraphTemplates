@@ -1,0 +1,6 @@
+period,value,volume,asp,cpi,value_provenance,volume_provenance,asp_provenance,cpi_provenance,cpi_error_pp
+2021–22,1.5,4.1,-2.5,2.0,reported,reported,reported,digitized_estimate,0.2
+2022–23,2.4,2.4,0.0,0.4,reported,reported,reported,digitized_estimate,0.2
+2023–24,0.8,4.4,-3.4,0.4,reported,reported,reported,digitized_estimate,0.2
+2024–25,0.9,3.6,-2.6,0.0,reported,reported,reported,digitized_estimate,0.2
+YTD 25Q3–26Q3,0.1,1.5,-1.4,0.9,reported,reported,reported,digitized_estimate,0.2

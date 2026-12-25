@@ -1,0 +1,79 @@
+{
+  "source_url": "https://www.bcg.com/publications/2026/video-gaming-report-revenue-per-hour",
+  "source_title": "Global Gaming Report 2027",
+  "published_date": "2026-12-09",
+  "collected_date": "2026-12-26",
+  "figure_ref": "Exhibit 7, quantitative column panel and inflation strip",
+  "chart_key": "bcg_gaming_revenue_per_hour_ex7",
+  "business_context": "게임 이용시간은 늘지만 실질 매출은 정체되었다. 시간당 매출은 2021년 정점을 기록했다. 업계는 이용시간이 수익으로 연결되는 구조를 개선해야 한다.",
+  "key_message": "2026년 미국 실질 시간당 게임 매출 전망은 1.44달러로 2021년 1.81달러 대비 약 20% 낮다.",
+  "chart_type": "hourly_revenue",
+  "encoding": {
+    "type": "hourly_revenue",
+    "title": "Real revenue per gaming hour has declined since 2021",
+    "subtitle": "Inflation-adjusted US gaming revenue per gaming hour, 2017–2026E ($/hour)",
+    "figsize": [
+      10,
+      6.8
+    ],
+    "shade": [
+      3,
+      4
+    ],
+    "growth_spans": [
+      [
+        0,
+        4
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "annotation": "Revenue per hour\nhas weakened.\n\nThe series peaked in\n{peak}.\n\n{latest} is about {change:.0f}%\n{direction} {peak}.",
+    "footnote": "Source: BCG Gaming Report 2026 (adjusted revenue, survey hours); BLS ATUS and CPI-U. Real values in 2017 dollars."
+  },
+  "data_spec": {
+    "fields": [
+      "year",
+      "revenue",
+      "inflation",
+      "status",
+      "revenue_provenance",
+      "inflation_provenance"
+    ],
+    "unit": "Inflation-adjusted US gaming revenue per gaming hour, 2017–2026E ($/hour)",
+    "denominator": "2017년 달러 기준 실질 수치; 원본 표기 2026E는 전망이다. 매출 범위 및 이용시간 측정 방법에 의존하며 사업별 인과 기여도를 알려주지 않는다. 표본 수 및 세부 추정 모델 미공개.",
+    "provenance": "per-value CSV columns; reported, digitized_estimate; labels calculated from disclosed values"
+  },
+  "data_recipe": [
+    "연도별 명목 매출과 이용시간을 동일 시장 범위로 집계한다.",
+    "물가 지수로 기준연도 실질 매출을 산정하고 총 이용시간으로 나눈다.",
+    "실적·전망을 구분하고 기간별 CAGR과 물가상승률을 보조 표시한다."
+  ],
+  "message_conditions": [
+    "2017년 달러 기준 실질 수치; 원본 표기 2026E는 전망이다. 매출 범위 및 이용시간 측정 방법에 의존하며 사업별 인과 기여도를 알려주지 않는다. 표본 수 및 세부 추정 모델 미공개.",
+    "Keep period, unit, population and measurement definitions comparable."
+  ],
+  "design_moves": [
+    "연도별 세로 막대, 2020~2021 음영, 기간 CAGR 화살표, 하단 인플레이션 수치 띠, 우측 메시지 패널. 0 기준 막대, 원본 수치 유지.",
+    "Agent 사용시간당 가치 또는 성공 건당 운영비용 추세와 보조 비용지표 비교. 분모는 실제 성공 업무 또는 실제 활동시간으로 정의한다."
+  ],
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "diff_notes": "purple and green approximated; rectangular shading rather than rounded; all bar/inflation labels, +7/-1 annualized arrows reproduced; title and note paraphrased; decorative icon removed; panel arrangement preserved; font and whitespace approximate",
+  "training_pair": {
+    "instruction": "Recreate the identified quantitative panel from supplied data and theme/context, preserving provenance.",
+    "response": {
+      "code": "chart.py",
+      "data": "data.csv",
+      "config": "config.json",
+      "input_csv": "year,revenue,inflation,status,revenue_provenance,inflation_provenance\n2017,1.38,2.1,actual,reported,reported\n2018,1.47,2.4,actual,reported,reported\n2019,1.76,1.8,actual,reported,reported\n2020,1.51,1.2,actual,reported,reported\n2021,1.81,4.7,actual,reported,reported\n2022,1.50,8.0,actual,reported,reported\n2023,1.55,4.1,actual,reported,reported\n2024,1.58,2.9,actual,reported,reported\n2025,1.45,2.6,actual,reported,reported\n2026,1.44,3.7,forecast,reported,reported\n",
+      "command": "python chart.py --theme source --output source.png --dpi 200",
+      "reuse": "Change CSV and config THEME/CONTEXT in a working copy; do not edit Bronze."
+    }
+  },
+  "split_group": "https://www.bcg.com/publications/2026/video-gaming-report-revenue-per-hour",
+  "human_review": "pending",
+  "training_eligible": false
+}

@@ -1,0 +1,78 @@
+{
+  "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+  "source_title": "The State of Fashion 2027",
+  "published_date": "2026-11-30",
+  "collected_date": "2026-12-26",
+  "figure_ref": "PDF printed page 82 (zero-based page 81), right buyer mix panel",
+  "chart_key": "mckinsey_fashion_buyer_mix_p82",
+  "business_context": "패션 업계의 완전 소유 방식은 자본비용과 운영 위험에 직면한다. 상위 거래에서 다브랜드 그룹의 구매 비중은 감소했다. 브랜드 라이선싱 기업의 비중은 증가했다.",
+  "key_message": "상위 200건 기준 브랜드 라이선싱 기업의 구매 비중은 11%에서 19%로 8%p 증가했다.",
+  "chart_type": "buyer_mix",
+  "encoding": {
+    "type": "buyer_mix",
+    "title": "Brand licensing firms gain share among major buyers",
+    "subtitle": "Buyer types among the top 200 fashion brand deals in each period (%)",
+    "figsize": [
+      9,
+      6.4
+    ],
+    "periods": [
+      "2016–2020",
+      "2021–2026"
+    ],
+    "columns": [
+      "prior",
+      "current"
+    ],
+    "categories": [
+      "Multi-brand group",
+      "Financial investors",
+      "Brand licensing firm",
+      "Single-brand owner",
+      "Public markets"
+    ],
+    "footnote": "Source: company press, SEC filings, Capital IQ deal database. Rounded shares; bar widths normalized. Change in percentage points."
+  },
+  "data_spec": {
+    "fields": [
+      "category",
+      "prior",
+      "current",
+      "prior_provenance",
+      "current_provenance"
+    ],
+    "unit": "Buyer types among the top 200 fashion brand deals in each period (%)",
+    "denominator": "기간별 상위 200건(가치 순위) 거래 건수 비중이다. 거래 금액 비중 또는 전체 시장 비중이 아니다. 기간 길이가 다르고 첫 기간 공개 합계 101%는 반올림 차이이다. 브랜드별 여러 건 중복과 표본 정의를 확인해야 한다.",
+    "provenance": "per-value CSV columns; reported, digitized_estimate; labels calculated from disclosed values"
+  },
+  "data_recipe": [
+    "동일 정의의 두 기간별 상위 N 거래를 선정한다.",
+    "구매자 유형을 상호배타적으로 분류하고 거래 건수 비중을 산출한다.",
+    "공개 반올림값은 그대로 기록하고 막대 높이만 정규화하며 변화는 원값 차이로 계산한다."
+  ],
+  "message_conditions": [
+    "기간별 상위 200건(가치 순위) 거래 건수 비중이다. 거래 금액 비중 또는 전체 시장 비중이 아니다. 기간 길이가 다르고 첫 기간 공개 합계 101%는 반올림 차이이다. 브랜드별 여러 건 중복과 표본 정의를 확인해야 한다.",
+    "Keep period, unit, population and measurement definitions comparable."
+  ],
+  "design_moves": [
+    "두 100% 세로 누적막대, 상단부터 다브랜드→금융→라이선싱→단일 브랜드→공개시장, 오른쪽 원형 %p 변화 주석, 왼쪽 색상 범례. 첫 기간 합계 101은 표시 높이만 100으로 환산한다.",
+    "Trading의 거래 구조별 비중 변화, Agent 운영 방식별 구성 비교에 활용. 동일 분모와 배타적 분류가 전제."
+  ],
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "diff_notes": "five green-to-gray categories close to original; all values and deltas match; label anchors separated for legibility; title paraphrased, category legend preserved; portrait panel adapted to landscape, spacing differs",
+  "training_pair": {
+    "instruction": "Recreate the identified quantitative panel from supplied data and theme/context, preserving provenance.",
+    "response": {
+      "code": "chart.py",
+      "data": "data.csv",
+      "config": "config.json",
+      "input_csv": "category,prior,current,prior_provenance,current_provenance\nMulti-brand group,43,40,reported,reported\nFinancial investors,36,35,reported,reported\nBrand licensing firm,11,19,reported,reported\nSingle-brand owner,8,4,reported,reported\nPublic markets,3,2,reported,reported\n",
+      "command": "python chart.py --theme source --output source.png --dpi 200",
+      "reuse": "Change CSV and config THEME/CONTEXT in a working copy; do not edit Bronze."
+    }
+  },
+  "split_group": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+  "human_review": "pending",
+  "training_eligible": false
+}

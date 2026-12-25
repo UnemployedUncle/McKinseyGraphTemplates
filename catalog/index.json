@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "counts": {
-    "bronze": 155,
+    "bronze": 158,
     "silver": 0,
     "gold": 0
   },
@@ -2172,6 +2172,48 @@
       "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
       "figure_ref": "PDF printed page 77 (zero-based page 76), left new brand trial panel",
       "key_message": "Gen Z는 리뷰와 광고를 신규 브랜드 선택 요인으로 전체보다 각각 10%p, 11%p 더 자주 지목했다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261226_bain_china_fmcg_value_volume_price_fig2",
+      "tier": "bronze",
+      "path": "bronze/2026-12-26/bain_china_fmcg_value_volume_price_fig2",
+      "contract": "render-v1",
+      "payload_sha256": "a0550117e720721e0ba1e681be9f37473ea67f6aa1a33a33778e3f3384a08a1c",
+      "human_review": "pending",
+      "source_url": "https://www.bain.cn/pdfs/202612090837248635.pdf",
+      "figure_ref": "Figure 2, printed page 5 (zero-based page 6)",
+      "key_message": "2026년 3분기 누적 판매량 +1.5%가 평균가격 −1.4%에 거의 상쇄되어 시장금액 +0.1%에 그쳤다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261226_bcg_gaming_revenue_per_hour_ex7",
+      "tier": "bronze",
+      "path": "bronze/2026-12-26/bcg_gaming_revenue_per_hour_ex7",
+      "contract": "render-v1",
+      "payload_sha256": "752f859e1d816d031e130f290c26ac9509b623f0310d4750e79108bfb836f437",
+      "human_review": "pending",
+      "source_url": "https://www.bcg.com/publications/2026/video-gaming-report-revenue-per-hour",
+      "figure_ref": "Exhibit 7, quantitative column panel and inflation strip",
+      "key_message": "2026년 미국 실질 시간당 게임 매출 전망은 1.44달러로 2021년 1.81달러 대비 약 20% 낮다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261226_mckinsey_fashion_buyer_mix_p82",
+      "tier": "bronze",
+      "path": "bronze/2026-12-26/mckinsey_fashion_buyer_mix_p82",
+      "contract": "render-v1",
+      "payload_sha256": "17a288010c82f674c61ff535f8eab48ed448f9e86c561aba076c9d20d0555d77",
+      "human_review": "pending",
+      "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+      "figure_ref": "PDF printed page 82 (zero-based page 81), right buyer mix panel",
+      "key_message": "상위 200건 기준 브랜드 라이선싱 기업의 구매 비중은 11%에서 19%로 8%p 증가했다.",
       "historical_agent_status": "verified",
       "historical_agent_score": 4.57,
       "training_eligible": false

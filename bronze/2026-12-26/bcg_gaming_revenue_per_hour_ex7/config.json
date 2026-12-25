@@ -1,0 +1,45 @@
+{
+  "THEME": {
+    "source": {
+      "colors": [
+        "#494bb2",
+        "#173b29"
+      ],
+      "shade": "#edece7",
+      "callout": "#e4f4d8"
+    },
+    "neutral": {
+      "colors": [
+        "#4b7585",
+        "#284e5a"
+      ],
+      "shade": "#edece7",
+      "callout": "#e8eff0"
+    }
+  },
+  "CONTEXT": {
+    "type": "hourly_revenue",
+    "title": "Real revenue per gaming hour has declined since 2021",
+    "subtitle": "Inflation-adjusted US gaming revenue per gaming hour, 2017–2026E ($/hour)",
+    "figsize": [
+      10,
+      6.8
+    ],
+    "shade": [
+      3,
+      4
+    ],
+    "growth_spans": [
+      [
+        0,
+        4
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "annotation": "Revenue per hour\nhas weakened.\n\nThe series peaked in\n{peak}.\n\n{latest} is about {change:.0f}%\n{direction} {peak}.",
+    "footnote": "Source: BCG Gaming Report 2026 (adjusted revenue, survey hours); BLS ATUS and CPI-U. Real values in 2017 dollars."
+  }
+}
