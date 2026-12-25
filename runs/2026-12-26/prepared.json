@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-26",
+  "timezone": "Asia/Seoul",
+  "started_at": "2026-12-26T03:11:24+09:00",
+  "prepared_at": "2026-12-26T03:21:07+09:00",
+  "prepared_complete": true,
+  "delivery_ready": false,
+  "delivered": false,
+  "bronze_commit": "69e1f65c958f233b4fa7965a16ca5da7f62d7030",
+  "previous_head": "a594db604e56fad6d5a3765003332e116de4d0c5",
+  "target": 3,
+  "completed": 3,
+  "original_verified": 3,
+  "counts": {
+    "bronze": 158,
+    "silver": 0,
+    "gold": 0
+  },
+  "verified_total": 91,
+  "package": {
+    "filename": "Consulting_Graph_Template_2026-12-26_PREPARED.zip",
+    "sha256": "17d5b98d5848299049ac26ece3d9aaf4ac8d2a7f6ef8968ab6f684614601ec74",
+    "bytes": 793512,
+    "files": 40,
+    "library_upload": "succeeded",
+    "library_readback_sha256": "matched",
+    "zip_test": "passed",
+    "independent_tests": "4/4",
+    "independent_rerender_sha256": "6/6"
+  },
+  "validation": {
+    "local_tests": "4/4",
+    "medallion": "passed",
+    "remote_blob_matches": "24/24",
+    "existing_non_index_blobs_preserved": 1353,
+    "rendered_images": 6,
+    "reported_csv_values": 45,
+    "digitized_estimates": 5
+  },
+  "ci": {
+    "run_id": 51828092164,
+    "url": "https://github.com/UnemployedUncle/McKinseyGraphTemplates/actions/runs/51828092164",
+    "status": "in_progress",
+    "unit_tests": "success",
+    "medallion_validate": "success",
+    "render_all": "in_progress",
+    "artifact_upload": "pending"
+  },
+  "templates": [
+    {
+      "path": "bronze/2026-12-26/mckinsey_fashion_buyer_mix_p82",
+      "score": 4.57,
+      "payload_sha256": "17a288010c82f674c61ff535f8eab48ed448f9e86c561aba076c9d20d0555d77"
+    },
+    {
+      "path": "bronze/2026-12-26/bcg_gaming_revenue_per_hour_ex7",
+      "score": 4.57,
+      "payload_sha256": "752f859e1d816d031e130f290c26ac9509b623f0310d4750e79108bfb836f437"
+    },
+    {
+      "path": "bronze/2026-12-26/bain_china_fmcg_value_volume_price_fig2",
+      "score": 4.57,
+      "payload_sha256": "a0550117e720721e0ba1e681be9f37473ea67f6aa1a33a33778e3f3384a08a1c"
+    }
+  ],
+  "limitations": [
+    "All three selected from 30-day window; previously unused panels from previously researched reports.",
+    "Full local git clone DNS failure; isolated matching repository medallion script validated new bundles, merged script-generated entries preserving existing remote index; full remote medallion validation succeeded.",
+    "Bain CPI 5 marks digitized ±0.2 percentage points; not statistical confidence intervals. McKinsey 101% raw rounded total normalized for geometry only; BCG 2026E forecast. Typography, layout approximated.",
+    "CI render and artifact upload pending at preparation; recheck package and CI at delivery."
+  ],
+  "human_review": "pending",
+  "training_eligible": false
+}
