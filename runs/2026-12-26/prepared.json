@@ -4,7 +4,7 @@
   "started_at": "2026-12-26T03:11:24+09:00",
   "prepared_at": "2026-12-26T03:21:07+09:00",
   "prepared_complete": true,
-  "delivery_ready": false,
+  "delivery_ready": true,
   "delivered": false,
   "bronze_commit": "69e1f65c958f233b4fa7965a16ca5da7f62d7030",
   "previous_head": "a594db604e56fad6d5a3765003332e116de4d0c5",
@@ -40,11 +40,14 @@
   "ci": {
     "run_id": 51828092164,
     "url": "https://github.com/UnemployedUncle/McKinseyGraphTemplates/actions/runs/51828092164",
-    "status": "in_progress",
+    "status": "completed",
     "unit_tests": "success",
     "medallion_validate": "success",
-    "render_all": "in_progress",
-    "artifact_upload": "pending"
+    "render_all": "success",
+    "artifact_upload": "success",
+    "conclusion": "success",
+    "artifact_id": 17865018837,
+    "artifact_size_bytes": 38059019
   },
   "templates": [
     {
@@ -70,5 +73,25 @@
     "CI render and artifact upload pending at preparation; recheck package and CI at delivery."
   ],
   "human_review": "pending",
-  "training_eligible": false
+  "training_eligible": false,
+  "delivery_verification": {
+    "date": "2026-12-26",
+    "package_sha256": "matched",
+    "zip_integrity": "40/40",
+    "file_sha256": "21/21",
+    "payload_sha256": "3/3",
+    "remote_manifest_blob_sha": "3/3",
+    "image_sha256": "6/6",
+    "image_visual_check": "six images on contact sheet inspected",
+    "remote_medallion_blob_sha": "matched",
+    "remote_counts": {
+      "bronze": 158,
+      "silver": 0,
+      "gold": 0,
+      "verified": 91
+    },
+    "duplicates": "one entry per new source/figure",
+    "user_receipt": "unconfirmed",
+    "new_bronze_created": false
+  }
 }
