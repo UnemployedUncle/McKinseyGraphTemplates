@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261227_mckinsey_china_brand_growth_p94",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-26T18:29:01.417398+00:00",
+  "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+  "figure_ref": "PDF printed page 94 (zero-based page 93), left market growth treemap",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "record.json": "71eb1a997796b4cf11e57d23f2042b6f788b0b1786773c3e4a0c0ee2afe87cfd",
+    "card.md": "315c5a20de35719fe226215feffbd25a2c0cb68c4b24e0805b51d39a125258d3",
+    "requirements.txt": "decaf84e71ecdd5e3492b6be604ae24a5af3c59edbdd3bd33f988ec65563fe67",
+    "validation.json": "d9813d3c0ef5d15045548d7249df7ab142be82bd23ab0ad71c83c839cf35eec5",
+    "data.csv": "540ef9c0f983355c018240e4944921060cbfaf765c79a544078ea8f1e2da5ca4",
+    "config.json": "5d22d63a6ea6f7da69500d2059d70422727df7510cb16689bcd2fb18001ba499",
+    "chart.py": "0bf5e0deadf8e09077af0cc56508f8509c4c16b7b230e2a5125c8e8c6df9f688"
+  },
+  "payload_sha256": "29f6a7d48d3f0069613b8f310f63e933b09af429c2e81b4d77e159b0ed7df72c"
+}

@@ -1,0 +1,67 @@
+{
+  "source_url": "https://www.bcg.com/publications/2026/video-gaming-report-revenue-per-hour",
+  "source_title": "Global Gaming Report 2027",
+  "published_date": "2026-12-09",
+  "collected_date": "2026-12-27",
+  "figure_ref": "Exhibit 15",
+  "chart_key": "bcg_gaming_cloud_adoption_ex15",
+  "key_message": "클라우드 게임을 경험한 이용자는 53%지만 전적으로 이용하는 비중은 3%로, 체험과 완전 전환은 별개다.",
+  "chart_type": "horizontal bar and contextual callout",
+  "insight_type": "Adoption depth",
+  "business_context": "서비스 체험 이후 지속 사용과 완전 전환을 구분한다.",
+  "encoding": {
+    "x": "percent of gamers",
+    "y": "experience stage",
+    "color": "never tried vs tried",
+    "annotation": "context and forecast"
+  },
+  "data_spec": {
+    "unit": "percent of gamers",
+    "period": "July 2026",
+    "denominator": "weighted global survey respondents across 11 markets; n=2,850",
+    "data_source": "BCG Global Gaming Survey 2026; BCG analysis",
+    "sample": "2,850; item nonresponse details unavailable"
+  },
+  "data_recipe": [
+    "사용 경험을 네 개 상호배타적 상태로 정의",
+    "유효 응답자를 분모로 각 상태의 응답률을 계산",
+    "원본 상태 순서와 0 기준 수평 막대를 유지",
+    "미체험 대비 체험 집단을 색으로 구분하고 합계·주석 검산"
+  ],
+  "message_conditions": [
+    "동일 응답자가 한 상태에만 속해야 함",
+    "횡단면 응답이므로 개인의 전환 확률을 의미하지 않음",
+    "전망은 관측값과 구분"
+  ],
+  "design_moves": [
+    "미체험 47%를 색으로 분리",
+    "나머지 세 단계의 이용 깊이를 막대 길이로 표현"
+  ],
+  "decision_question": "체험자의 지속 사용을 늘리는 데 어느 단계에 집중할 것인가?",
+  "candidate_axes": {
+    "adoption_stage": "이용 깊이",
+    "respondent_share": "집단 규모",
+    "usage_frequency": "실제 사용량",
+    "cohort_time": "전환율 추적"
+  },
+  "selected_axes": [
+    "adoption_stage",
+    "respondent_share"
+  ],
+  "alternative": "시간별 코호트 전환 로그가 있으면 funnel 또는 transition matrix, 전체 구성 강조는 100% stacked bar. 원본 재현과 구분.",
+  "diff_notes": [
+    "원본 우측 아이콘 제외",
+    "제목 자체 문구로 축약",
+    "원본 그래픽 해상도 499×281; 폰트와 레이아웃 근사"
+  ],
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "split_group": "https://www.bcg.com/publications/2026/video-gaming-report-revenue-per-hour",
+  "training_eligible": false,
+  "human_review": "pending",
+  "training_pair": {
+    "instruction": "Recreate the four mutually exclusive adoption stages and context panel.",
+    "response": "In this bundle read data.csv using pandas.read_csv and config.json using json.load. Import render from chart.py; call render(data, config[\"THEME\"][\"neutral\"], config[\"CONTEXT\"]). Save with fig.savefig(\"neutral.png\", dpi=200). CLI: python chart.py --theme source --output source.png --dpi 200. Input values and mappings are exactly the accompanying CSV and JSON; do not replace published values with synthetic data."
+  },
+  "original_asset_note": "Official BCG Japanese locale exhibit, same report and exhibit; English canonical article URL retained."
+}

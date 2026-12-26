@@ -1,0 +1,51 @@
+{
+  "THEME": {
+    "source": {
+      "figsize": [
+        10,
+        5.63
+      ],
+      "margins": {
+        "left": 0.19,
+        "right": 0.64,
+        "bottom": 0.14,
+        "top": 0.7
+      },
+      "height": 0.8,
+      "first": "#4345ac",
+      "other": "#8fe8cf",
+      "callout_color": "#e7fce5"
+    },
+    "neutral": {
+      "figsize": [
+        10,
+        5.63
+      ],
+      "margins": {
+        "left": 0.19,
+        "right": 0.64,
+        "bottom": 0.14,
+        "top": 0.7
+      },
+      "height": 0.8,
+      "first": "#64748b",
+      "other": "#83c2ae",
+      "callout_color": "#e5f0ea"
+    }
+  },
+  "CONTEXT": {
+    "chart_type": "adoption_bar",
+    "title": "Cloud gaming: trial is not full adoption",
+    "subtitle": "Experience with cloud gaming, global, 2026 (% of gamers)",
+    "callout": "• {tried}% have tried cloud gaming.\n\n• {trial}% have tried it only once\n   or twice; {repeat}% use it regularly\n   or exclusively.\n\n• 2025–31 forecast: 26% annual\n   growth in cloud gamers, from\n   15.6m to 63m.",
+    "footnote": "Source: BCG Global Gaming Survey 2026 (n = 2,850); BCG analysis.",
+    "forecast_provenance": {
+      "start_year": 2025,
+      "end_year": 2031,
+      "start_million": 15.6,
+      "end_million": 63,
+      "annual_growth_percent": 26,
+      "provenance": "reported forecast annotation"
+    }
+  }
+}

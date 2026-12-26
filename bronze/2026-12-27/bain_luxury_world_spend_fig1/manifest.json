@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261227_bain_luxury_world_spend_fig1",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-26T18:28:59.561065+00:00",
+  "source_url": "https://www.bain.com/insights/holding-ground-shifting-boundaries-luxury-goods-worldwide-market-study/",
+  "figure_ref": "Figure 1",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "record.json": "cd3322f8042a975f50fc978d1a0bff0770fc206962a019695e7b77a49ef650c0",
+    "card.md": "5f2be86a540f9d809ef173da488aecc2a6da8783a6a3fce335adda1e96f7c630",
+    "requirements.txt": "decaf84e71ecdd5e3492b6be604ae24a5af3c59edbdd3bd33f988ec65563fe67",
+    "validation.json": "a06f2b973d8ce7b0250a8c471b84aaadc399b5125938e2c40bc6e111fcfc51db",
+    "data.csv": "2d5f2d1505ea01717de1b4d9750f4580297d9a9560d384893de482a5761c7959",
+    "config.json": "6d4a706e305bfd3af5a3ad06e12baa7778896bc58c74c710c92edc49db680685",
+    "chart.py": "0bf5e0deadf8e09077af0cc56508f8509c4c16b7b230e2a5125c8e8c6df9f688"
+  },
+  "payload_sha256": "1e3881c224f7da35d072aecd947c7c5969694c536928534e752a6d27000c8d9c"
+}

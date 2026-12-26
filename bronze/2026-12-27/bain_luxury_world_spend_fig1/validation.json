@@ -1,0 +1,41 @@
+{
+  "render_passed": true,
+  "data_checks_passed": true,
+  "original_comparison_passed": true,
+  "validation_status": "verified",
+  "fidelity_score": 4.71,
+  "iterations": 2,
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3"
+  },
+  "checks": [
+    "positive finite values",
+    "unique labels",
+    "data counts",
+    "total and growth arithmetic",
+    "PNG dimensions and dpi"
+  ],
+  "diff_notes": [
+    "원본의 가로 공간 비율, 폰트 근사",
+    "원본 축 절단 표시 재현",
+    "성장률은 반올림한 공개값에서 계산"
+  ],
+  "human_review": "pending",
+  "original_visual_inspected": true,
+  "comparison_scores": {
+    "chart_type": 5,
+    "data_order": 5,
+    "axes": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 5,
+    "title_legend": 4,
+    "aspect_margins": 4
+  },
+  "score_basis": "Original quantitative panel visually compared with source render; geometry, order and displayed numbers retained; typography, spacing and paraphrased title approximate. 원본의 가로 공간 비율, 폰트 근사; 원본 축 절단 표시 재현; 성장률은 반올림한 공개값에서 계산"
+}

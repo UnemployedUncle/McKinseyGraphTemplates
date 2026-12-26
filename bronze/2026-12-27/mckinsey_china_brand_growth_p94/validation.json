@@ -1,0 +1,41 @@
+{
+  "render_passed": true,
+  "data_checks_passed": true,
+  "original_comparison_passed": true,
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "iterations": 2,
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3"
+  },
+  "checks": [
+    "positive finite values",
+    "unique labels",
+    "data counts",
+    "total and growth arithmetic",
+    "PNG dimensions and dpi"
+  ],
+  "diff_notes": [
+    "정량 패널만 재현",
+    "폰트·세부 여백 근사",
+    "고정 트리 토폴로지: 그룹 구성과 행 순서를 유지해야 함"
+  ],
+  "human_review": "pending",
+  "original_visual_inspected": true,
+  "comparison_scores": {
+    "chart_type": 5,
+    "data_order": 5,
+    "axes": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 4,
+    "title_legend": 4,
+    "aspect_margins": 4
+  },
+  "score_basis": "Original quantitative panel visually compared with source render; geometry, order and displayed numbers retained; typography, spacing and paraphrased title approximate. 정량 패널만 재현; 폰트·세부 여백 근사; 고정 트리 토폴로지: 그룹 구성과 행 순서를 유지해야 함"
+}

@@ -1,0 +1,85 @@
+{
+  "source_url": "https://www.bain.com/insights/holding-ground-shifting-boundaries-luxury-goods-worldwide-market-study/",
+  "source_title": "Holding Ground, Shifting Boundaries: Luxury Goods Worldwide Market Study",
+  "published_date": "2026-12-21",
+  "figure_ref": "Figure 1",
+  "original_asset_url": "https://www.bain.com/contentassets/3f84f5c6aded440cb8a587b2427c0554/01fig_47220_luxuryreport.gif",
+  "key_message": "세계 럭셔리 지출은 2017년 대비 약 30% 확대되었으나 2026년 추정치는 전년과 거의 동일하다.",
+  "chart_type": "column chart with discontinuous categorical time axis and growth bracket",
+  "business_context": "장기 시장 확대와 최근 정체를 구분",
+  "unit": "EUR billion, current exchange rates",
+  "period": "selected years 2017–2026E",
+  "denominator": "Worldwide luxury spending, nine segments, revised historical perimeter",
+  "data_source": "Bain & Company Luxury Study",
+  "sample": "시장 추정; 세부 모형 미공개",
+  "encoding": {
+    "x": "selected years categorical, breaks for omitted years",
+    "y": "market spending",
+    "color": "single red series",
+    "annotation": "net growth from first to last"
+  },
+  "data_recipe": [
+    "시장 범위 및 통화 고정",
+    "선택 기간 총액 집계",
+    "누락 연도 표시",
+    "최종 추정치 E 표시",
+    "증가율=(last/first-1)*100"
+  ],
+  "message_conditions": [
+    "과거 계열은 동일한 시장 범위로 재산정",
+    "동일 환율 기준",
+    "2026E는 확정 실적 아님",
+    "선택 연도 간 간격은 동일 시간 간격 아님"
+  ],
+  "design_moves": [
+    "막대는 0부터 시작",
+    "장기 증가율을 별도 연결선",
+    "누락 연도를 축 절단 표시로 구별"
+  ],
+  "decision_question": "장기 확대와 최근 정체 중 어떤 현상에 대응할 것인가?",
+  "candidate_axes": {
+    "market_value": "절대 규모",
+    "year": "장기 추세",
+    "status": "실적/추정",
+    "constant_fx_growth": "환율 영향 제거"
+  },
+  "selected_axes": [
+    "market_value",
+    "year",
+    "status"
+  ],
+  "alternative": "매년 자료가 있으면 실제 간격 line chart, 성장 동인 분석은 waterfall. 환율·범위 변경은 별도 패널.",
+  "diff_notes": [
+    "원본의 가로 공간 비율, 폰트 근사",
+    "원본 축 절단 표시 재현",
+    "성장률은 반올림한 공개값에서 계산"
+  ],
+  "scores": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    4,
+    4
+  ],
+  "data_spec": {
+    "unit": "EUR billion, current exchange rates",
+    "period": "selected years 2017–2026E",
+    "denominator": "Worldwide luxury spending, nine segments, revised historical perimeter",
+    "data_source": "Bain & Company Luxury Study",
+    "sample": "시장 추정; 세부 모형 미공개"
+  },
+  "insight_type": "long-term growth vs stagnation",
+  "collected_date": "2026-12-27",
+  "split_group": "https://www.bain.com/insights/holding-ground-shifting-boundaries-luxury-goods-worldwide-market-study/",
+  "training_eligible": false,
+  "human_review": "pending",
+  "chart_key": "bain_luxury_world_spend_fig1",
+  "training_pair": {
+    "instruction": "Recreate the quantitative panel using the original data and reusable render function.",
+    "response": "In this bundle read data.csv using pandas.read_csv and config.json using json.load. Import render from chart.py; call render(data, config[\"THEME\"][\"neutral\"], config[\"CONTEXT\"]). Save with fig.savefig(\"neutral.png\", dpi=200). CLI: python chart.py --theme source --output source.png --dpi 200. Input values and mappings are exactly the accompanying CSV and JSON; do not replace published values with synthetic data."
+  },
+  "validation_status": "verified",
+  "fidelity_score": 4.71
+}
