@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-27",
+  "start_at": "2026-12-27T03:18:34+09:00",
+  "local_ingest_validated_at": "2026-12-27T03:29:06+09:00",
+  "independent_package_validated_at": "2026-12-27T03:31:24+09:00",
+  "bronze_commit": "09fde25cba2027c17052969a6b06a8d94a54a0e9",
+  "bronze_tree": "17f5caee06348a53f168f0792d18c24189841fb1",
+  "prepared_complete": true,
+  "delivery_ready": true,
+  "delivered": false,
+  "delivery_note": "Local package v2 verified and persistent private package upload succeeded; separate preview upload failed, but contact sheet is included in ZIP. Remote full rendering and artifact upload still pending.",
+  "counts": {
+    "bronze": 161,
+    "silver": 0,
+    "gold": 0,
+    "verified": 94
+  },
+  "new_templates": 3,
+  "goal": 3,
+  "new_original_verified": 3,
+  "local_tests": {
+    "passed": 4,
+    "total": 4,
+    "isolated_package_passed": 4,
+    "isolated_package_total": 4,
+    "medallion_validate": "pass",
+    "duplicate_ingest": "idempotent",
+    "remote_file_sha_matches": 24,
+    "remote_file_count": 24
+  },
+  "zip": {
+    "filename": "Consulting_Graph_Template_2026-12-27_PREPARED_v2.zip",
+    "sha256": "3c20ed46739a9b2212da6814d6ecf0e5eb401f7f4dc39a779dab9f07d48cda0a",
+    "size_bytes": 794479,
+    "files": 38,
+    "integrity": "pass"
+  },
+  "png_sha256": {
+    "artifacts/bcg_gaming_cloud_adoption_ex15/source.png": "7e24315f6ad9a46e45fafe01abcca1ed9a122db070aa1c2ac885fc408a967758",
+    "artifacts/bcg_gaming_cloud_adoption_ex15/neutral.png": "a68a7448690d387d70012829984e901725dbf3e3621c9bf0dae3f9b6a51e5d95",
+    "artifacts/bain_luxury_world_spend_fig1/source.png": "5803f4c899855f9015e1633df6b33961c2724005cd445f0720993e7bb24a2ea2",
+    "artifacts/bain_luxury_world_spend_fig1/neutral.png": "52d4cfb75b7358c6923d685bbec5fa37e6a11ddddd4de46e5816ce2382037354",
+    "artifacts/mckinsey_china_brand_growth_p94/source.png": "54300d68847978dc4b2012e8386bcd89fdbbc5717d61af6c943ad2578e36ae76",
+    "artifacts/mckinsey_china_brand_growth_p94/neutral.png": "b6227c7d6a1091401a31ef285897e07680c2ac36e0e37bed0c9cf0fe5157bfcb"
+  },
+  "workflow": {
+    "id": 51990155235,
+    "status": "in_progress",
+    "conclusion": null,
+    "unit_tests": "success",
+    "medallion_validate": "success",
+    "render_all": "in_progress",
+    "artifact_upload": "pending"
+  },
+  "templates": [
+    {
+      "path": "bronze/2026-12-27/mckinsey_china_brand_growth_p94",
+      "score": 4.57,
+      "published_date": "2026-11-30",
+      "figure_ref": "PDF printed page 94, zero-based page 93",
+      "source": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+      "reported_values": 22,
+      "limitations": "Fixed 4/5/1/1 treemap topology; Pelliot different period; typography and margins approximate."
+    },
+    {
+      "path": "bronze/2026-12-27/bcg_gaming_cloud_adoption_ex15",
+      "score": 4.57,
+      "published_date": "2026-12-09",
+      "figure_ref": "Exhibit 15",
+      "source": "https://www.bcg.com/publications/2026/video-gaming-report-revenue-per-hour",
+      "original_asset": "https://web-assets.bcg.com/dims5/strip/true/crop/3600x2024%2B0%2B0/resize/499x281%21/format/webp/quality/80/?sig=ad1392a2137d48cf60b9cd2004dacf1c5b9214763c44d775c6bcb2dca6691955&url=http%3A%2F%2Fboston-consulting-group-brightspot.s3.amazonaws.com%2F9c%2Ff7%2F16ebb4a74eff9d1a9e40e184a2d3%2Fbcg-gaming-report-exhibits-dec-2026-exhibit-15.png",
+      "reported_values": 4,
+      "limitations": "English article access limited; original official Japan locale exhibit inspected. Cross-sectional states, not transitions. Forecast separately in annotation."
+    },
+    {
+      "path": "bronze/2026-12-27/bain_luxury_world_spend_fig1",
+      "score": 4.71,
+      "published_date": "2026-12-21",
+      "figure_ref": "Figure 1",
+      "source": "https://www.bain.com/insights/holding-ground-shifting-boundaries-luxury-goods-worldwide-market-study/",
+      "reported_values": 6,
+      "limitations": "Current exchange rates; revised perimeter; 2026E; selected years with axis breaks."
+    }
+  ],
+  "constraints": [
+    "Local clone DNS failure; isolated same-blob medallion.py run, then merge only newly generated entries into current catalog; remote full validate succeeded.",
+    "McKinsey and BCG extended to 30 days after recent eligible original inaccessible; Bain within 7 days.",
+    "No promotion or user approval; all 3 pending; no personal feedback history in Git.",
+    "Package v2 corrected test fixture path without any Bronze payload change."
+  ]
+}
