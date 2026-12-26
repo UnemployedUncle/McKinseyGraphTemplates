@@ -8,7 +8,7 @@
   "prepared_complete": true,
   "delivery_ready": true,
   "delivered": false,
-  "delivery_note": "Local package v2 verified and persistent private package upload succeeded; separate preview upload failed, but contact sheet is included in ZIP. Remote full rendering and artifact upload still pending.",
+  "delivery_note": "Verified persistent ZIP v2, file hashes, three remote manifests, catalog counts and completed CI; user receipt not confirmed.",
   "counts": {
     "bronze": 161,
     "silver": 0,
@@ -45,12 +45,13 @@
   },
   "workflow": {
     "id": 51990155235,
-    "status": "in_progress",
-    "conclusion": null,
+    "status": "completed",
+    "conclusion": "success",
     "unit_tests": "success",
     "medallion_validate": "success",
-    "render_all": "in_progress",
-    "artifact_upload": "pending"
+    "render_all": "success",
+    "artifact_upload": "success",
+    "artifact_id": 17928852196
   },
   "templates": [
     {
@@ -87,5 +88,23 @@
     "McKinsey and BCG extended to 30 days after recent eligible original inaccessible; Bain within 7 days.",
     "No promotion or user approval; all 3 pending; no personal feedback history in Git.",
     "Package v2 corrected test fixture path without any Bronze payload change."
-  ]
+  ],
+  "delivery_verification": {
+    "date": "2026-12-27",
+    "zip_sha256": "match",
+    "zip_integrity": "pass",
+    "payload_sha256_matches": 3,
+    "payload_file_sha256_matches": 21,
+    "png_sha256_matches": 6,
+    "remote_manifest_blob_matches": 3,
+    "remote_catalog_counts_confirmed": true,
+    "duplicate_source_figure_matches": [
+      1,
+      1,
+      1
+    ],
+    "medallion_script_blob": "match",
+    "ci": "success",
+    "user_receipt_confirmed": false
+  }
 }
