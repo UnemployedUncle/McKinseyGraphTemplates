@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-28",
+  "timezone": "Asia/Seoul",
+  "started_at": "2026-12-28T03:16:16+09:00",
+  "package_completed_at": "2026-12-28T03:27:56+09:00",
+  "prepared_complete": true,
+  "delivery_ready": false,
+  "delivered": false,
+  "delivery_note": "Persistent private ZIP uploaded successfully; local artifacts and remote bundle verified. Full remote CI still running; recheck before delivery.",
+  "counts": {
+    "bronze": 164,
+    "silver": 0,
+    "gold": 0
+  },
+  "verified_count": 97,
+  "new_count": 3,
+  "commit_sha": "595425c174ae324a90eec923d1e5d25f55c23375",
+  "previous_head": "fbd5a8c877c4003fe30ce6e1e1c63b22f2b0c6f3",
+  "package": {
+    "filename": "Consulting_Graph_Template_2026-12-28_PREPARED.zip",
+    "sha256": "5ee5713577a3b2d4a0734d7eeda1061aa595d1ec7b44146a2a992b54263c34ed",
+    "size_bytes": 1342267,
+    "files": 41,
+    "persistent_private_copy": true,
+    "integrity": "pass"
+  },
+  "workflow": {
+    "id": 52152346926,
+    "status": "in_progress",
+    "conclusion": null,
+    "unit_tests": "success",
+    "medallion_validate": "success",
+    "render_all": "in_progress",
+    "artifact_upload": "pending"
+  },
+  "checks": {
+    "new_blob_matches": 24,
+    "old_blobs": 1409,
+    "existing_changed_only": [
+      "catalog/README.md",
+      "catalog/index.json",
+      "dataset/bronze.jsonl"
+    ],
+    "unit_tests": "4/4",
+    "package_test": "4/4",
+    "render_hash_matches": 6,
+    "render_dpi": 200,
+    "medallion_blob_sha": "ff0e1bc76f3b29732134f4e82cea29adb30fc788",
+    "duplicate_ingest_test": "pass",
+    "human_review": "pending"
+  },
+  "templates": [
+    {
+      "template_id": "20261228_bain_china_o2o_platform_mix_fig11",
+      "tier": "bronze",
+      "path": "bronze/2026-12-28/bain_china_o2o_platform_mix_fig11",
+      "contract": "render-v1",
+      "payload_sha256": "517273bddf4c3606bfb374db8f07b66de3729a7bb9679e8e71630dd1a5e15912",
+      "human_review": "pending",
+      "source_url": "https://www.bain.cn/pdfs/202612090837248635.pdf",
+      "figure_ref": "Figure 11, printed page 14 (zero-based page 15)",
+      "key_message": "2026년 3분기 누적 O2O 규모는 48bn 위안, 소매업체 자체 앱 38%가 aggregator 36%를 앞섰다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false,
+      "manifest_blob_sha": "93e6abd150549ed28c0c26d4b841b3a367932b29",
+      "png_sha256": {
+        "source.png": "8ae6c37655aa46dbdedb20d5c2a68071f2fcaf7cc33df7297db6d8a5a7408150",
+        "neutral.png": "f0d2f5b43dfe2ff055c698ead96dbaa6c5dd0c4a80d510e1a362a346c03fbf99"
+      }
+    },
+    {
+      "template_id": "20261228_bcg_gaming_aaa_cost_release_ex16",
+      "tier": "bronze",
+      "path": "bronze/2026-12-28/bcg_gaming_aaa_cost_release_ex16",
+      "contract": "render-v1",
+      "payload_sha256": "d91f4bd69fcb8d3f6fc16e400da53d3f2336be6e5f6565027a5d53a49597596f",
+      "human_review": "pending",
+      "source_url": "https://www.bcg.com/publications/2026/video-gaming-report-revenue-per-hour",
+      "figure_ref": "Exhibit 16, quantitative dual-axis line panel",
+      "key_message": "2026년 AAA 출시 수는 29개, 평균 개발예산은 GTA VI 제외 170m 달러(포함 233m)로, 출시 건수와 단위 투자액이 다른 방향으로 움직인다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false,
+      "manifest_blob_sha": "624a35f7f11531a07b9cdf79e09631824cebff67",
+      "png_sha256": {
+        "source.png": "a0b00102e3f217a037953e9dd980140bc350cd3c9674a1fb51c90b31cdd57a44",
+        "neutral.png": "005755eea0f3392051efc96c05f36bfc183fa4453db3bf4e53ebcfa413ec2610"
+      }
+    },
+    {
+      "template_id": "20261228_mckinsey_fashion_valuation_matrix_p119",
+      "tier": "bronze",
+      "path": "bronze/2026-12-28/mckinsey_fashion_valuation_matrix_p119",
+      "contract": "render-v1",
+      "payload_sha256": "40569c188d843756a8b49b3600c548db0cb28bc412fb780f22930c0dcc5606f6",
+      "human_review": "pending",
+      "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+      "figure_ref": "PDF printed page 119 (zero-based page 118), left performance matrix",
+      "key_message": "스포츠웨어는 매출 CAGR +2.8%에도 TSR −37% 및 EV/EBITA −7.7로, 매출 성장만으로 주주성과를 설명할 수 없다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false,
+      "manifest_blob_sha": "26a0a0559e041a5d725455c71fa04f22e3ddaf34",
+      "png_sha256": {
+        "source.png": "bd323e045ec881092537a3b0fbe2fe411f331a4b88d10def55e261e9c0c8e40a",
+        "neutral.png": "f87e01c210a90e1cd7c420774b0102666ffcbdc105178d7a495eefe8e09b1874"
+      }
+    }
+  ],
+  "limitations": [
+    "All 3 selected within 30 days after 7-day search; simple charts and inaccessible originals excluded.",
+    "Full local clone failed DNS; isolated medallion ingest and validate with exact script; existing catalog rows preserved; full remote validation passed.",
+    "BCG 28 digitized points ±2 releases or ±5 USDm, not confidence intervals. McKinsey break/color bands approximate. Bain rounded amounts and reported growth differ.",
+    "Private feedback and personal learning progress not recorded in Git."
+  ]
+}
