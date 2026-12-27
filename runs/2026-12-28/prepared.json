@@ -4,9 +4,9 @@
   "started_at": "2026-12-28T03:16:16+09:00",
   "package_completed_at": "2026-12-28T03:27:56+09:00",
   "prepared_complete": true,
-  "delivery_ready": false,
+  "delivery_ready": true,
   "delivered": false,
-  "delivery_note": "Persistent private ZIP uploaded successfully; local artifacts and remote bundle verified. Full remote CI still running; recheck before delivery.",
+  "delivery_note": "Prepared ZIP recovered and hash checked; all 21 payload files, 3 payload hashes, 3 remote manifest blobs, 6 PNG hashes and DPI match. Remote catalog counts and source/figure uniqueness confirmed. Full remote CI and artifact upload succeeded. User receipt not confirmed.",
   "counts": {
     "bronze": 164,
     "silver": 0,
@@ -26,12 +26,14 @@
   },
   "workflow": {
     "id": 52152346926,
-    "status": "in_progress",
-    "conclusion": null,
+    "status": "completed",
+    "conclusion": "success",
     "unit_tests": "success",
     "medallion_validate": "success",
-    "render_all": "in_progress",
-    "artifact_upload": "pending"
+    "render_all": "success",
+    "artifact_upload": "success",
+    "artifact_id": 17993019793,
+    "artifact_size_bytes": 39700762
   },
   "checks": {
     "new_blob_matches": 24,
@@ -113,5 +115,18 @@
     "Full local clone failed DNS; isolated medallion ingest and validate with exact script; existing catalog rows preserved; full remote validation passed.",
     "BCG 28 digitized points ±2 releases or ±5 USDm, not confidence intervals. McKinsey break/color bands approximate. Bain rounded amounts and reported growth differ.",
     "Private feedback and personal learning progress not recorded in Git."
-  ]
+  ],
+  "delivery_verification": {
+    "date": "2026-12-28",
+    "zip_sha256_match": true,
+    "zip_integrity": "pass",
+    "payload_files": 21,
+    "payload_hashes": 3,
+    "remote_manifest_blobs": 3,
+    "png_hashes": 6,
+    "visual_preview_checked": true,
+    "remote_catalog_confirmed": true,
+    "remote_medallion_blob_match": true,
+    "user_receipt": "unconfirmed"
+  }
 }
