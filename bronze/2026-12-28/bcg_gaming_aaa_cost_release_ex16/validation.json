@@ -1,0 +1,52 @@
+{
+  "status": "verified",
+  "render_status": "passed",
+  "original_comparison": "passed",
+  "human_review": "pending",
+  "fidelity_score": 4.57,
+  "scores": {
+    "type": 5,
+    "values_order": 4,
+    "axes": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 5,
+    "title_legend": 4,
+    "ratio_margins": 4
+  },
+  "score_reasons": {
+    "type": "dual-axis time series and alternative branch",
+    "values_order": "28 marker estimates from small source image; labeled points preserved",
+    "axes": "separate count and USDm scales",
+    "color_emphasis": "generation bands and line colors approximated",
+    "labels_annotations": "reported annotations and scenario branch retained",
+    "title_legend": "commentary panel omitted, concise title",
+    "ratio_margins": "spacing and proportions approximated"
+  },
+  "rounds": 2,
+  "commands": [
+    "python work/bcg_gaming_aaa_cost_release_ex16/chart.py --theme source --output artifacts/bcg_gaming_aaa_cost_release_ex16/source.png --dpi 200",
+    "python work/bcg_gaming_aaa_cost_release_ex16/chart.py --theme neutral --output artifacts/bcg_gaming_aaa_cost_release_ex16/neutral.png --dpi 200",
+    "PYTHONDONTWRITEBYTECODE=1 MPLBACKEND=Agg python test_charts.py"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5"
+  },
+  "checks": {
+    "render_both": true,
+    "visual_inspection_both": true,
+    "unit_tests_passed": true,
+    "independent_render_hash_match": true,
+    "data_semantics_passed": true
+  },
+  "diff_notes": [
+    "Source image only 499x318; unlabeled markers approximated",
+    "Right commentary panel omitted; fonts and generation shading approximated"
+  ],
+  "png_sha256": {
+    "source.png": "a0b00102e3f217a037953e9dd980140bc350cd3c9674a1fb51c90b31cdd57a44",
+    "neutral.png": "005755eea0f3392051efc96c05f36bfc183fa4453db3bf4e53ebcfa413ec2610"
+  }
+}

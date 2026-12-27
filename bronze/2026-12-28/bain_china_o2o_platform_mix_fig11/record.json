@@ -1,0 +1,59 @@
+{
+  "source_url": "https://www.bain.cn/pdfs/202612090837248635.pdf",
+  "published_date": "2026-12-10",
+  "collected_date": "2026-12-28",
+  "source_title": "China Shopper Report 2026, Vol. 2",
+  "figure_ref": "Figure 11, printed page 14 (zero-based page 15)",
+  "business_context": "# O2O 시장 규모와 플랫폼 구성\n원문 사실: 중국 도시 FMCG의 가정 내 O2O 시장을 3개 연도로 비교한다. 자체 앱은 2026년 38%로 aggregator 36%를 앞섰다. 시장 전체는 공개 기준 전년비 21% 성장했다.",
+  "key_message": "2026년 3분기 누적 O2O 규모는 48bn 위안, 소매업체 자체 앱 38%가 aggregator 36%를 앞섰다.",
+  "chart_type": "absolute stacked column with share labels and growth table",
+  "encoding": {
+    "x": "year",
+    "height": "total market and derived component size",
+    "color": "platform",
+    "label": "reported share",
+    "aligned_text": "reported growth and players"
+  },
+  "data_spec": {
+    "fields": [
+      "year",
+      "platform",
+      "total_rmb_bn",
+      "share_pct",
+      "reported_growth_pct",
+      "provenance"
+    ],
+    "units": "RMB billion total; segment shares %; growth %",
+    "period": "YTD Q3 2024–2026",
+    "denominator": "total urban FMCG in-home O2O value, excluding CGB and gift/work unit channels per report",
+    "provenance": "total, share and reported growth reported; segment amount derived from rounded total × share"
+  },
+  "data_recipe": [
+    "Group unique annual totals and validate shares sum to 100 within rounding",
+    "Compute segment value = total × normalized share",
+    "Accumulate stack bottoms, align growth table to current segment midpoints",
+    "Use reported growth or explicitly derived mode"
+  ],
+  "message_conditions": [
+    "Mutually exclusive platforms and consistent universe",
+    "Rounded inputs do not reproduce reported exact growth",
+    "No causal interpretation"
+  ],
+  "design_moves": [
+    "absolute total height",
+    "stack geometry from share",
+    "reported growth columns aligned to latest stack"
+  ],
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "diff_notes": [
+    "Original chart has beige boxes for players; approximated as text",
+    "Rounding discrepancy in derived vs reported growth; preserved"
+  ],
+  "training_pair": {
+    "instruction": "Recreate the original quantitative chart using Python and reusable CSV and configuration. Preserve units and provenance.",
+    "response": "Use chart.py, data.csv and config.json in this exact bundle. Run python chart.py --theme source --output source.png --dpi 200; render(data, theme, context) returns a Figure."
+  },
+  "split_group": "https://www.bain.cn/pdfs/202612090837248635.pdf",
+  "training_eligible": false
+}

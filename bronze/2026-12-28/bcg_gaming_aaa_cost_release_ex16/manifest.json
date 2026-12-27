@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261228_bcg_gaming_aaa_cost_release_ex16",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-27T18:25:10.590679+00:00",
+  "source_url": "https://www.bcg.com/publications/2026/video-gaming-report-revenue-per-hour",
+  "figure_ref": "Exhibit 16, quantitative dual-axis line panel",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "validation.json": "655585ba9b6decb7fdc8c0f3ace8df4b39e2a509c8018006e0d23dba439e6f8f",
+    "config.json": "23dd90c56d158e92e20d4ee924019217fa22467a24479909863c335814074a11",
+    "data.csv": "fbffd449c0474133b075a18127ee628838e0b417bdfc010a037c18bc9831a932",
+    "chart.py": "4a102c33886359fcf6b0ffa03fa317934614b2c699af64446b06cf68d00c5246",
+    "record.json": "a4566f9fc1ac023546b911f7d47324d7744133c5f235c0a1e1618f1d1cf71d00",
+    "requirements.txt": "decaf84e71ecdd5e3492b6be604ae24a5af3c59edbdd3bd33f988ec65563fe67",
+    "card.md": "5ef567ee4723106d476c9407d5f79be57d5bc31772746d9e02298fd18c99c614"
+  },
+  "payload_sha256": "d91f4bd69fcb8d3f6fc16e400da53d3f2336be6e5f6565027a5d53a49597596f"
+}

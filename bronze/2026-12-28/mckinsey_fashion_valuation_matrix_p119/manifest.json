@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261228_mckinsey_fashion_valuation_matrix_p119",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-27T18:25:11.224811+00:00",
+  "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+  "figure_ref": "PDF printed page 119 (zero-based page 118), left performance matrix",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "validation.json": "06aefe0753d0bc6dca15b9287e5679e2c0d1c3f634e41566b5efa7207e700bca",
+    "config.json": "e71ec5f5d4f16d6b8144ff379b248f3755e9998f0dbf646b4920983e4d943874",
+    "data.csv": "a7a034590c4e86747dc0529564464323f8ba03b19e23c21c1eac3031c8b52228",
+    "chart.py": "b8e68ec779936e2a33a7eae3bf16ce1952f6792cbe34b5b62eba67ba2849ae86",
+    "record.json": "b8772939eb37d576c7e4b8e28803cd0878566971c696b7b2c116606241e6a448",
+    "requirements.txt": "decaf84e71ecdd5e3492b6be604ae24a5af3c59edbdd3bd33f988ec65563fe67",
+    "card.md": "49167d7fc12280190143ba4c85a79623e8ca3c587165ef703a86da226dc0d71f"
+  },
+  "payload_sha256": "40569c188d843756a8b49b3600c548db0cb28bc412fb780f22930c0dcc5606f6"
+}

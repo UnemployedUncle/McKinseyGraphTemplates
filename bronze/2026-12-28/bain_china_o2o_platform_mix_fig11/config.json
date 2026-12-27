@@ -1,0 +1,59 @@
+{
+  "THEME": {
+    "source": {
+      "colors": [
+        "#c5c4e0",
+        "#ef6667",
+        "#bd2026",
+        "#852329"
+      ],
+      "figsize": [
+        12,
+        6
+      ]
+    },
+    "neutral": {
+      "colors": [
+        "#c6d2dd",
+        "#7cb5a3",
+        "#407f75",
+        "#28544e"
+      ],
+      "figsize": [
+        12,
+        6
+      ]
+    }
+  },
+  "CONTEXT": {
+    "chart_type": "absolute stacked column with share labels and growth table",
+    "title": "Retailer apps overtake aggregators in in-home O2O",
+    "subtitle": "FMCG in-home O2O sales by platform, excluding community group buy | RMB billion, YTD Q3",
+    "units": "RMB billion total; segment shares %; growth %",
+    "period": "YTD Q3 2024–2026",
+    "denominator": "total urban FMCG in-home O2O value, excluding CGB and gift/work unit channels per report",
+    "provenance": "total, share and reported growth reported; segment amount derived from rounded total × share",
+    "design_moves": [
+      "absolute total height",
+      "stack geometry from share",
+      "reported growth columns aligned to latest stack"
+    ],
+    "platform_order": [
+      "Other digital platform",
+      "Retailer self-run apps",
+      "Warehouse",
+      "Aggregator"
+    ],
+    "total_growth": {
+      "2025": 2,
+      "2026": 21
+    },
+    "growth_mode": "reported",
+    "players": {
+      "Aggregator": "Meituan; Taobao Shangou Ele.me; JD takeout",
+      "Warehouse": "Xiaoxiang Supermarket; Pupu Supermarket",
+      "Retailer self-run apps": "Freshippo; Sam’s Club; Yonghui Superstores",
+      "Other digital platform": "Douyin Xiaoshida"
+    }
+  }
+}

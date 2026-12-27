@@ -1,0 +1,52 @@
+{
+  "status": "verified",
+  "render_status": "passed",
+  "original_comparison": "passed",
+  "human_review": "pending",
+  "fidelity_score": 4.57,
+  "scores": {
+    "type": 5,
+    "values_order": 5,
+    "axes": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 4,
+    "title_legend": 4,
+    "ratio_margins": 4
+  },
+  "score_reasons": {
+    "type": "absolute stacked column plus aligned table",
+    "values_order": "all published values preserved; amounts derived",
+    "axes": "zero baseline and stack total preserved",
+    "color_emphasis": "source colors approximated",
+    "labels_annotations": "player boxes omitted, text retained",
+    "title_legend": "translated concise title",
+    "ratio_margins": "spacing approximated"
+  },
+  "rounds": 2,
+  "commands": [
+    "python work/bain_china_o2o_platform_mix_fig11/chart.py --theme source --output artifacts/bain_china_o2o_platform_mix_fig11/source.png --dpi 200",
+    "python work/bain_china_o2o_platform_mix_fig11/chart.py --theme neutral --output artifacts/bain_china_o2o_platform_mix_fig11/neutral.png --dpi 200",
+    "PYTHONDONTWRITEBYTECODE=1 MPLBACKEND=Agg python test_charts.py"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5"
+  },
+  "checks": {
+    "render_both": true,
+    "visual_inspection_both": true,
+    "unit_tests_passed": true,
+    "independent_render_hash_match": true,
+    "data_semantics_passed": true
+  },
+  "diff_notes": [
+    "Original chart has beige boxes for players; approximated as text",
+    "Rounding discrepancy in derived vs reported growth; preserved"
+  ],
+  "png_sha256": {
+    "source.png": "8ae6c37655aa46dbdedb20d5c2a68071f2fcaf7cc33df7297db6d8a5a7408150",
+    "neutral.png": "f0d2f5b43dfe2ff055c698ead96dbaa6c5dd0c4a80d510e1a362a346c03fbf99"
+  }
+}

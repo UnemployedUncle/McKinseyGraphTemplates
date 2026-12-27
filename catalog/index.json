@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "counts": {
-    "bronze": 161,
+    "bronze": 164,
     "silver": 0,
     "gold": 0
   },
@@ -2256,6 +2256,48 @@
       "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
       "figure_ref": "PDF printed page 94 (zero-based page 93), left market growth treemap",
       "key_message": "중국 태생 상위 10개 브랜드가 중국 패션·액세서리 시장 증가액의 약 47%를 차지했다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261228_bain_china_o2o_platform_mix_fig11",
+      "tier": "bronze",
+      "path": "bronze/2026-12-28/bain_china_o2o_platform_mix_fig11",
+      "contract": "render-v1",
+      "payload_sha256": "517273bddf4c3606bfb374db8f07b66de3729a7bb9679e8e71630dd1a5e15912",
+      "human_review": "pending",
+      "source_url": "https://www.bain.cn/pdfs/202612090837248635.pdf",
+      "figure_ref": "Figure 11, printed page 14 (zero-based page 15)",
+      "key_message": "2026년 3분기 누적 O2O 규모는 48bn 위안, 소매업체 자체 앱 38%가 aggregator 36%를 앞섰다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261228_bcg_gaming_aaa_cost_release_ex16",
+      "tier": "bronze",
+      "path": "bronze/2026-12-28/bcg_gaming_aaa_cost_release_ex16",
+      "contract": "render-v1",
+      "payload_sha256": "d91f4bd69fcb8d3f6fc16e400da53d3f2336be6e5f6565027a5d53a49597596f",
+      "human_review": "pending",
+      "source_url": "https://www.bcg.com/publications/2026/video-gaming-report-revenue-per-hour",
+      "figure_ref": "Exhibit 16, quantitative dual-axis line panel",
+      "key_message": "2026년 AAA 출시 수는 29개, 평균 개발예산은 GTA VI 제외 170m 달러(포함 233m)로, 출시 건수와 단위 투자액이 다른 방향으로 움직인다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261228_mckinsey_fashion_valuation_matrix_p119",
+      "tier": "bronze",
+      "path": "bronze/2026-12-28/mckinsey_fashion_valuation_matrix_p119",
+      "contract": "render-v1",
+      "payload_sha256": "40569c188d843756a8b49b3600c548db0cb28bc412fb780f22930c0dcc5606f6",
+      "human_review": "pending",
+      "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+      "figure_ref": "PDF printed page 119 (zero-based page 118), left performance matrix",
+      "key_message": "스포츠웨어는 매출 CAGR +2.8%에도 TSR −37% 및 EV/EBITA −7.7로, 매출 성장만으로 주주성과를 설명할 수 없다.",
       "historical_agent_status": "verified",
       "historical_agent_score": 4.57,
       "training_eligible": false

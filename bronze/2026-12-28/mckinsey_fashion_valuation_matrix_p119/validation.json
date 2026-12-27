@@ -1,0 +1,52 @@
+{
+  "status": "verified",
+  "render_status": "passed",
+  "original_comparison": "passed",
+  "human_review": "pending",
+  "fidelity_score": 4.57,
+  "scores": {
+    "type": 5,
+    "values_order": 5,
+    "axes": 5,
+    "color_emphasis": 4,
+    "labels_annotations": 5,
+    "title_legend": 4,
+    "ratio_margins": 4
+  },
+  "score_reasons": {
+    "type": "signed bar and heatmap matrix",
+    "values_order": "30 reported values preserved",
+    "axes": "zero baseline and explicit approximate break",
+    "color_emphasis": "color thresholds inferred",
+    "labels_annotations": "six metrics and latest multiple annotation",
+    "title_legend": "concise title",
+    "ratio_margins": "spacing and proportions approximated"
+  },
+  "rounds": 2,
+  "commands": [
+    "python work/mckinsey_fashion_valuation_matrix_p119/chart.py --theme source --output artifacts/mckinsey_fashion_valuation_matrix_p119/source.png --dpi 200",
+    "python work/mckinsey_fashion_valuation_matrix_p119/chart.py --theme neutral --output artifacts/mckinsey_fashion_valuation_matrix_p119/neutral.png --dpi 200",
+    "PYTHONDONTWRITEBYTECODE=1 MPLBACKEND=Agg python test_charts.py"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5"
+  },
+  "checks": {
+    "render_both": true,
+    "visual_inspection_both": true,
+    "unit_tests_passed": true,
+    "independent_render_hash_match": true,
+    "data_semantics_passed": true
+  },
+  "diff_notes": [
+    "Original color thresholds and break width not disclosed; estimated display geometry",
+    "Original full-page commentary excluded"
+  ],
+  "png_sha256": {
+    "source.png": "bd323e045ec881092537a3b0fbe2fe411f331a4b88d10def55e261e9c0c8e40a",
+    "neutral.png": "f87e01c210a90e1cd7c420774b0102666ffcbdc105178d7a495eefe8e09b1874"
+  }
+}

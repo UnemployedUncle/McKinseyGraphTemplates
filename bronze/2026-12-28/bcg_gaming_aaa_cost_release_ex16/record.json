@@ -1,0 +1,61 @@
+{
+  "source_url": "https://www.bcg.com/publications/2026/video-gaming-report-revenue-per-hour",
+  "published_date": "2026-12-09",
+  "collected_date": "2026-12-28",
+  "source_title": "Global Gaming Report 2027",
+  "figure_ref": "Exhibit 16, quantitative dual-axis line panel",
+  "business_context": "# 출시량과 타이틀당 투자 규모\n원문 사실: AAA 제작비는 장기 증가했고 출시량은 정체되었다. 2026년 GTA VI 포함 여부가 평균 개발비를 크게 바꾼다. BCG는 개발비 공개자료가 없으면 추정치를 이용한다.",
+  "key_message": "2026년 AAA 출시 수는 29개, 평균 개발예산은 GTA VI 제외 170m 달러(포함 233m)로, 출시 건수와 단위 투자액이 다른 방향으로 움직인다.",
+  "chart_type": "dual-axis time series with scenario branch",
+  "encoding": {
+    "x": "year",
+    "left_y": "release_count",
+    "right_y": "budget_usd_m",
+    "dashed": "alternate 2026 budget",
+    "bands": "console generations"
+  },
+  "data_spec": {
+    "fields": [
+      "year",
+      "release_count",
+      "release_provenance",
+      "budget_usd_m",
+      "budget_provenance",
+      "release_error_count",
+      "budget_error_usd_m",
+      "scenario_budget_usd_m",
+      "scenario_provenance"
+    ],
+    "units": "release count (left), nominal USD million/title (right)",
+    "period": "2009–2026; 2026 estimated",
+    "denominator": "AAA game titles released per year; budget average per title, curated list of 140 releases excluding free-to-play",
+    "provenance": "labels reported; other markers read visually from 499×318 image, ±2 releases or ±5 USDm; 2026 including GTA VI reported; not confidence intervals"
+  },
+  "data_recipe": [
+    "Read reported labeled markers and digitize remaining markers against each axis",
+    "Keep separate units, annual observations and scenario flag",
+    "Draw one shared time axis with separate scales and explicit scenario branch"
+  ],
+  "message_conditions": [
+    "Comparable AAA definition",
+    "Scenario includes/excludes one exceptional title; no causal claim",
+    "Estimated points not suitable for precision inference"
+  ],
+  "design_moves": [
+    "two distinct axes",
+    "generation backgrounds",
+    "2026 alternate budget branch"
+  ],
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "diff_notes": [
+    "Source image only 499x318; unlabeled markers approximated",
+    "Right commentary panel omitted; fonts and generation shading approximated"
+  ],
+  "training_pair": {
+    "instruction": "Recreate the original quantitative chart using Python and reusable CSV and configuration. Preserve units and provenance.",
+    "response": "Use chart.py, data.csv and config.json in this exact bundle. Run python chart.py --theme source --output source.png --dpi 200; render(data, theme, context) returns a Figure."
+  },
+  "split_group": "https://www.bcg.com/publications/2026/video-gaming-report-revenue-per-hour",
+  "training_eligible": false
+}

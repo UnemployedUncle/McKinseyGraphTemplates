@@ -1,0 +1,61 @@
+{
+  "THEME": {
+    "source": {
+      "release": "#175c3b",
+      "budget": "#6659b7",
+      "bands": [
+        "#f8e5a9",
+        "#d9f2db",
+        "#d8edf2"
+      ],
+      "figsize": [
+        10,
+        6
+      ]
+    },
+    "neutral": {
+      "release": "#236c60",
+      "budget": "#506d91",
+      "bands": [
+        "#f5ebd8",
+        "#e0eee7",
+        "#e2eaf0"
+      ],
+      "figsize": [
+        10,
+        6
+      ]
+    }
+  },
+  "CONTEXT": {
+    "chart_type": "dual-axis time series with scenario branch",
+    "title": "AAA development budgets rise as release volumes flatten",
+    "subtitle": "Annual AAA releases and average development budget per title, 2009–2026",
+    "units": "release count (left), nominal USD million/title (right)",
+    "period": "2009–2026; 2026 estimated",
+    "denominator": "AAA game titles released per year; budget average per title, curated list of 140 releases excluding free-to-play",
+    "provenance": "labels reported; other markers read visually from 499×318 image, ±2 releases or ±5 USDm; 2026 including GTA VI reported; not confidence intervals",
+    "design_moves": [
+      "two distinct axes",
+      "generation backgrounds",
+      "2026 alternate budget branch"
+    ],
+    "generations": [
+      [
+        2009,
+        2013,
+        "Gen 7"
+      ],
+      [
+        2014,
+        2020,
+        "Gen 8"
+      ],
+      [
+        2021,
+        2026,
+        "Gen 9"
+      ]
+    ]
+  }
+}

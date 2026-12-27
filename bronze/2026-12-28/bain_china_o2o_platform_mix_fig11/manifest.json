@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261228_bain_china_o2o_platform_mix_fig11",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-27T18:25:09.953338+00:00",
+  "source_url": "https://www.bain.cn/pdfs/202612090837248635.pdf",
+  "figure_ref": "Figure 11, printed page 14 (zero-based page 15)",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "validation.json": "1e07620840834b28f554f44182710c2f8bdfcf040c7ea2bb4f4333232a1419bf",
+    "config.json": "b25774177d82073df74185f637ab56db8937ae1fd04dccb80b988a2c3d86e685",
+    "data.csv": "1076e315fdd5609e3f7ffc9912dedfab047b81001f7c852da45831892bf143df",
+    "chart.py": "a3b2bf076a7e4668aafb574be5edc38c8da74caea00bbb970e8d133ab361605f",
+    "record.json": "07727fb5a52c9f9133f6667b24f990d644e71858b779137a449ffb10d290d3b8",
+    "requirements.txt": "decaf84e71ecdd5e3492b6be604ae24a5af3c59edbdd3bd33f988ec65563fe67",
+    "card.md": "27c4a2911c5b529685eb3cbc2ce9aff884638c9eb0b2585b48413456c8be9a05"
+  },
+  "payload_sha256": "517273bddf4c3606bfb374db8f07b66de3729a7bb9679e8e71630dd1a5e15912"
+}

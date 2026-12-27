@@ -1,0 +1,59 @@
+{
+  "THEME": {
+    "source": {
+      "positive": "#009c64",
+      "positive_light": "#bde9cb",
+      "positive_mid": "#d9eee2",
+      "negative": "#bdbdbd",
+      "negative_light": "#eeeeee",
+      "text": "#171717",
+      "line": "#b7b7b7",
+      "figsize": [
+        11,
+        6
+      ]
+    },
+    "neutral": {
+      "positive": "#236c60",
+      "positive_light": "#bfe0d6",
+      "positive_mid": "#d9eee8",
+      "negative": "#b9b7b4",
+      "negative_light": "#efeeec",
+      "text": "#202b2b",
+      "line": "#d0d4d2",
+      "figsize": [
+        11,
+        6
+      ]
+    }
+  },
+  "CONTEXT": {
+    "chart_type": "signed bar and metric heatmap table",
+    "title": "Returns and valuations diverge across fashion segments",
+    "subtitle": "Operating metrics, 2023–2026 | 2026: LTM as of October",
+    "units": "TSR/CAGR %, margin changes pp, EV/EBITA multiple absolute",
+    "period": "2023–2026; latest multiple 2026 vs 2025",
+    "denominator": "Market-cap weighted TSR within segment; other segment aggregates, detailed weights not published",
+    "provenance": "reported for all numeric fields; display break and color thresholds approximated",
+    "design_moves": [
+      "signed TSR bar, explicit axis break",
+      "per-metric ordered positive/negative shade",
+      "latest multiple change in smaller text"
+    ],
+    "break_at": 38,
+    "break_skip": 18,
+    "thresholds": [
+      3,
+      2,
+      2.5
+    ],
+    "headers": [
+      "Segment",
+      "Cumulative TSR\ngrowth (%)",
+      "Revenue growth\nCAGR (%)",
+      "EBITA margin\nchange (pp)",
+      "ROIC margin\nchange (pp)",
+      "EV/EBITA\nchange"
+    ]
+  }
+}
