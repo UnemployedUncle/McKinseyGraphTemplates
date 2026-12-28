@@ -77,7 +77,33 @@
   "local_validation": "Exact remote medallion.py used for isolated ingest and validation. Existing catalog merged with script-generated daily entries preserving all prior rows; full repository CI pending. DNS prevented full clone. Initial blob upload loop hit tool-call limit; no ref mutation, retried with tree contents.",
   "human_review": "pending",
   "training_eligible": false,
-  "ci_status": "pending",
+  "ci_status": "success",
   "exclusions": "7-day search insufficient; 30-day extension used; simple charts, inaccessible originals and overlapping unreadable points excluded.",
-  "feedback_applied": "Require code-worthy coordinate transformation and a distinct decision insight; align geometry and interpretation; no changes to learning progress."
+  "feedback_applied": "Require code-worthy coordinate transformation and a distinct decision insight; align geometry and interpretation; no changes to learning progress.",
+  "delivery_report_generated": true,
+  "delivery_verification": {
+    "date": "2026-12-29",
+    "run_started_at": "2026-12-29T07:10:41+09:00",
+    "verified_commit": "89f90e1b5ace6900c1a8c7e22f0800201dc6a885",
+    "counts": {
+      "bronze": 167,
+      "silver": 0,
+      "gold": 0
+    },
+    "original_self_verified": 100,
+    "package_sha256_match": true,
+    "zip_file_count": 42,
+    "local_payload_files_match": 21,
+    "local_payloads_match": 3,
+    "remote_manifest_blob_matches": 3,
+    "remote_medallion_blob_match": true,
+    "images_sha256_match": 6,
+    "images_dpi_200": 6,
+    "contact_sheet_inspected": true,
+    "ci_run_id": 52357962942,
+    "ci_conclusion": "success",
+    "artifact_id": 18075373583,
+    "receipt": "unconfirmed",
+    "new_bronze_created_during_delivery": 0
+  }
 }
