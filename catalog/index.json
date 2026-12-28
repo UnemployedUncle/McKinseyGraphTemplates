@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "counts": {
-    "bronze": 164,
+    "bronze": 167,
     "silver": 0,
     "gold": 0
   },
@@ -2298,6 +2298,48 @@
       "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
       "figure_ref": "PDF printed page 119 (zero-based page 118), left performance matrix",
       "key_message": "스포츠웨어는 매출 CAGR +2.8%에도 TSR −37% 및 EV/EBITA −7.7로, 매출 성장만으로 주주성과를 설명할 수 없다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261229_bain_china_ecommerce_platform_rank_fig9",
+      "tier": "bronze",
+      "path": "bronze/2026-12-29/bain_china_ecommerce_platform_rank_fig9",
+      "contract": "render-v1",
+      "payload_sha256": "422280773039e5c27e1d641d479f9df3e0dcba5c205ad74c34f28b24c72afd2f",
+      "human_review": "pending",
+      "source_url": "https://www.bain.cn/pdfs/202612111127251677.pdf",
+      "figure_ref": "Figure 9, printed page 12 (zero-based page 13)",
+      "key_message": "2026년 3분기 누적 Douyin은 점유율 30%로 선두, PDD는 플랫폼 매출 성장률 32%로 가장 빠르다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.71,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261229_bcg_gaming_budget_mix_ex17",
+      "tier": "bronze",
+      "path": "bronze/2026-12-29/bcg_gaming_budget_mix_ex17",
+      "contract": "render-v1",
+      "payload_sha256": "95b82ea34f56f1ad63d93753858e5079bbb8bb53310d9dda6560c0bba490d4db",
+      "human_review": "pending",
+      "source_url": "https://www.bcg.com/publications/2026/video-gaming-report-revenue-per-hour",
+      "figure_ref": "Exhibit 17",
+      "key_message": "AAA 게임 제작 중 예산의 라이브 운영형 비중은 18%, 신규 IP 비중은 16%이며 투자 구조는 기존 모델에 집중된다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261229_mckinsey_fashion_country_association_p97",
+      "tier": "bronze",
+      "path": "bronze/2026-12-29/mckinsey_fashion_country_association_p97",
+      "contract": "render-v1",
+      "payload_sha256": "aa1aec58aa23b742ef69f3595060dfacb2b7fbb3ca9603d4cf480886a885a7c4",
+      "human_review": "pending",
+      "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+      "figure_ref": "PDF printed page 97 (zero-based page 96), country-association dot plot",
+      "key_message": "국가별 브랜드 인식에서 중국의 가격 연상은 높지만 품질·프리미엄 연상은 이탈리아보다 낮다.",
       "historical_agent_status": "verified",
       "historical_agent_score": 4.57,
       "training_eligible": false

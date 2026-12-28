@@ -1,0 +1,90 @@
+{
+  "THEME": {
+    "source": {
+      "ink": "#253039",
+      "muted": "#657078",
+      "grid": "#d6d9da",
+      "callout": "#f1e4df",
+      "colors": {
+        "Single player": "#a1e4cb",
+        "Live ops": "#00a980",
+        "Existing IP": "#9a9bd2",
+        "New IP": "#34369c"
+      },
+      "dot_size": 135,
+      "label_colors": {
+        "Single player": "#253039",
+        "Live ops": "white",
+        "Existing IP": "#253039",
+        "New IP": "white"
+      }
+    },
+    "neutral": {
+      "ink": "#253039",
+      "muted": "#657078",
+      "grid": "#d6d9da",
+      "callout": "#f1e4df",
+      "colors": {
+        "Single player": "#adccc3",
+        "Live ops": "#587b73",
+        "Existing IP": "#bec9de",
+        "New IP": "#627ba6"
+      },
+      "dot_size": 135,
+      "label_colors": {
+        "Single player": "#253039",
+        "Live ops": "white",
+        "Existing IP": "#253039",
+        "New IP": "white"
+      }
+    }
+  },
+  "CONTEXT": {
+    "kind": "allocation",
+    "figsize": [
+      15,
+      7.5
+    ],
+    "title": "AAA development budgets are concentrated in established models",
+    "subtitle": "Share of total development budget by game model and IP type; rounded total above each bar",
+    "periods": [
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "In production"
+    ],
+    "period_labels": [
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "In\nproduction"
+    ],
+    "panels": {
+      "experience": [
+        "Single player",
+        "Live ops"
+      ],
+      "ip": [
+        "Existing IP",
+        "New IP"
+      ]
+    },
+    "panel_titles": {
+      "experience": "Game model",
+      "ip": "IP type"
+    },
+    "callout_header": "Production pipeline",
+    "callout_note": "Separate distributions;\nno joint share disclosed.",
+    "footnote": "Source: BCG Global Gaming Report 2027, Exhibit 17. 2026 includes scheduled Q4 releases; excludes GTA VI. Pipeline is not a calendar year."
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "render_passed": true,
+  "data_checks_passed": true,
+  "original_comparison_passed": true,
+  "fidelity_score": 4.57,
+  "scores": {
+    "type": 5,
+    "data_order": 4,
+    "axes": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 5,
+    "title_legend": 4,
+    "proportion_spacing": 4
+  },
+  "score_reasons": [
+    "same five-series dot layout",
+    "all points digitized ±1.5 pp; x retained",
+    "common 0–75% axis",
+    "country colors closely approximated",
+    "row labels and young-consumer note retained; equal x offsets",
+    "title paraphrased, legend placed above",
+    "panel proportions and font approximate"
+  ],
+  "source_opened": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+  "figure_ref": "PDF printed page 97 (zero-based page 96), country-association dot plot",
+  "source_checked_on": "2026-12-29",
+  "visual_review": "both generated themes inspected after final render; original PDF screenshots and official BCG image inspected",
+  "human_review": "pending",
+  "rounds": 3,
+  "round_notes": [
+    "initial render; source colors/layout and annotation needed adjustment",
+    "source palette and layout corrected, annotation moved",
+    "overlap handling and dynamic pipeline annotation; generator escaping error corrected before final successful render"
+  ],
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200",
+    "python -B finalize.py"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5"
+  },
+  "test_count": 6,
+  "diff_notes": "40개 도형 판독 추정값; 같은 x의 중첩 점은 y만 미세 이동. 제목/주석/여백 근사. 원본 글꼴 미사용.",
+  "image_hashes": {
+    "source": {
+      "sha256": "45f7addcf666247a4d0026b3d0c61b510948f60cd9eca4e7d540456c19394bd8",
+      "dpi": 200
+    },
+    "neutral": {
+      "sha256": "cf4bfa057855f8c6fec21bf56a493584093db52e30a60f4d510ab74ab02228c4",
+      "dpi": 200
+    }
+  }
+}

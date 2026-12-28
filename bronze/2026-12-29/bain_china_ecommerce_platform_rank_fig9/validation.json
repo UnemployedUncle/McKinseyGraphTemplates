@@ -1,0 +1,58 @@
+{
+  "render_passed": true,
+  "data_checks_passed": true,
+  "original_comparison_passed": true,
+  "fidelity_score": 4.71,
+  "scores": {
+    "type": 5,
+    "data_order": 5,
+    "axes": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 5,
+    "title_legend": 4,
+    "proportion_spacing": 4
+  },
+  "score_reasons": [
+    "ranked stacked columns plus aligned growth table",
+    "all 30 shares and 18 growth values retained",
+    "100% height normalized; no false total",
+    "source red and gray/lavender palette approximated",
+    "table labels align to last midpoint, growth labels retained",
+    "title paraphrased and table headings condensed",
+    "font and spacing approximate"
+  ],
+  "source_opened": "https://www.bain.cn/pdfs/202612111127251677.pdf",
+  "figure_ref": "Figure 9, printed page 12 (zero-based page 13)",
+  "source_checked_on": "2026-12-29",
+  "visual_review": "both generated themes inspected after final render; original PDF screenshots and official BCG image inspected",
+  "human_review": "pending",
+  "rounds": 3,
+  "round_notes": [
+    "initial render; source colors/layout and annotation needed adjustment",
+    "source palette and layout corrected, annotation moved",
+    "overlap handling and dynamic pipeline annotation; generator escaping error corrected before final successful render"
+  ],
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200",
+    "python -B finalize.py"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5"
+  },
+  "test_count": 6,
+  "diff_notes": "같은 보고서 PDF 대체 URL 사용; split_group은 기존 동일 보고서 URL로 유지. 반올림 표시 정규화 및 레이블/색/간격 근사.",
+  "image_hashes": {
+    "source": {
+      "sha256": "e7373e0107d7ad49b6378ce009e8a3a69c121a7157d99164a39cbfde36ff6c16",
+      "dpi": 200
+    },
+    "neutral": {
+      "sha256": "e0cab4582949807048b4a078de17e6c6036d3058d1f9bbde315bd62e8200df9c",
+      "dpi": 200
+    }
+  }
+}

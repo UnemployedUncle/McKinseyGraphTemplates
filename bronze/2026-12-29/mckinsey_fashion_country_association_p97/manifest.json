@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261229_mckinsey_fashion_country_association_p97",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-28T18:22:17.827324+00:00",
+  "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+  "figure_ref": "PDF printed page 97 (zero-based page 96), country-association dot plot",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "config.json": "7996718cad5246bc41c172420b83d30ce0dab92bf1dafe591786e7caceaa4be3",
+    "card.md": "d34733b2decf377a7276d2604bac190582479897b606468c790e61456f2d0e1b",
+    "data.csv": "4bed2a21a5ed02d37ab68280a5fe83e66b83101d8c9122384c5534e9831605e9",
+    "record.json": "7925454bfebead8a280de19ee3138da7d4e94da5ecac5e79df217fdc81e24372",
+    "validation.json": "6d4cda5940a909be9a48fa2ba940ba55ea396f2f3e4a5d09a2c5b1789149c993",
+    "requirements.txt": "f6b8f6d7a84b6d2019acc12cc2ea22028fd5636bac2675aa774d1c9c304ed537",
+    "chart.py": "c93f52c58c0c25434f57f497b50317967527cf0f39b3ac20a37882b4dc41bac2"
+  },
+  "payload_sha256": "aa1aec58aa23b742ef69f3595060dfacb2b7fbb3ca9603d4cf480886a885a7c4"
+}

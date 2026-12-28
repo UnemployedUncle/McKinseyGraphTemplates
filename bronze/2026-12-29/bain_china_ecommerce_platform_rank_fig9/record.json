@@ -1,0 +1,56 @@
+{
+  "source_url": "https://www.bain.cn/pdfs/202612111127251677.pdf",
+  "source_title": "China Shopper Report 2026 Vol. 2",
+  "published_date": "2026-12-10",
+  "collected_date": "2026-12-29",
+  "figure_ref": "Figure 9, printed page 12 (zero-based page 13)",
+  "chart_key": "bain_china_ecommerce_platform_rank_fig9",
+  "split_group": "https://www.bain.cn/pdfs/202612090837248635.pdf",
+  "business_context": "중국 도시 FMCG 전자상거래 채널의 구성은 이동하고 있다. Douyin이 Taobao/Tmall을 앞서지만 최근 매출 성장률은 PDD가 더 높다. 점유율 변화와 절대 매출 성장률은 다른 지표다.",
+  "key_message": "2026년 3분기 누적 Douyin은 점유율 30%로 선두, PDD는 플랫폼 매출 성장률 32%로 가장 빠르다.",
+  "chart_type": "기간마다 명명 플랫폼을 점유율 내림차순으로 재배치하는 누적 막대, Other는 항상 상단, 최신 중심점에 성장률 표 정렬.",
+  "insight_type": "채널 배분 시 현재 규모와 성장 속도를 구분하여 우선순위를 정한다.",
+  "encoding": "기간마다 명명 플랫폼을 점유율 내림차순으로 재배치하는 누적 막대, Other는 항상 상단, 최신 중심점에 성장률 표 정렬.",
+  "data_spec": {
+    "source_and_denominator": "Worldpanel by Numerator, Bain 분석. 도시 FMCG 전자상거래 매출 분모; 2022–24 연간, 2025/26 Q3 누적. 2023 소비자 모집단 갱신, 표본·가중치 미공개.",
+    "calculation": "원문 점유율 반올림합 100/101/101/100/100. 높이만 100으로 정규화하고 공개 레이블 유지. 매출 성장률은 별도 공개값이며 점유율 차이로 추정하지 않음.",
+    "fields": [
+      "period",
+      "platform",
+      "share_pct",
+      "share_provenance",
+      "growth_2023_24",
+      "growth_ytd_2024_25",
+      "growth_ytd_2025_26",
+      "growth_provenance"
+    ]
+  },
+  "data_recipe": [
+    "period,platform,share_pct와 최신 행 growth_* 공개값을 교체하고 config 기간 및 범주를 맞춘다.",
+    "Validate definitions, run geometry, render both themes."
+  ],
+  "message_conditions": [
+    "Comparable definitions and periods",
+    "No causal interpretation from descriptive data"
+  ],
+  "design_moves": [
+    "기간·플랫폼·점유율·매출성장률·절대매출 5개 후보 중 기간·점유율·매출성장률을 채택하고 플랫폼은 계열로 구분. 절대매출 미공개.",
+    "순위 교체로 누적 시작점과 표 정렬을 수동 반복 수정하기 어렵다; 시장 선두와 성장 선두가 다른 질문을 놓친다; CSV 변경 시 순서·높이·중심점이 자동 재계산된다.",
+    "순위 하나만 중요하면 정렬 막대; 절대 성장 기여 분해는 기준 매출 원자료가 있을 때 워터폴."
+  ],
+  "diff_notes": "같은 보고서 PDF 대체 URL 사용; split_group은 기존 동일 보고서 URL로 유지. 반올림 표시 정규화 및 레이블/색/간격 근사.",
+  "training_pair": {
+    "instruction": "Reproduce the published chart using the exact disclosed/digitized inputs and preserve provenance.",
+    "response": {
+      "code_file": "chart.py",
+      "input_file": "data.csv",
+      "config_file": "config.json",
+      "command": "python chart.py --theme source --output source.png --dpi 200",
+      "construction": "period,platform,share_pct와 최신 행 growth_* 공개값을 교체하고 config 기간 및 범주를 맞춘다."
+    }
+  },
+  "validation_status": "verified",
+  "fidelity_score": 4.71,
+  "training_eligible": false,
+  "validation_status_detail": "agent comparison, not human approval"
+}

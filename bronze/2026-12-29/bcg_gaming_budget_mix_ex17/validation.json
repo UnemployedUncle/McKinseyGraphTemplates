@@ -1,0 +1,58 @@
+{
+  "render_passed": true,
+  "data_checks_passed": true,
+  "original_comparison_passed": true,
+  "fidelity_score": 4.57,
+  "scores": {
+    "type": 5,
+    "data_order": 5,
+    "axes": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 4,
+    "title_legend": 4,
+    "proportion_spacing": 4
+  },
+  "score_reasons": [
+    "two marginal 100% stacks and total labels",
+    "36 percentage labels, nine total labels repeated",
+    "equal-height bars and order retained",
+    "source green and purple series reproduced",
+    "pipeline box regenerated from data, 3% segment small",
+    "title paraphrased and panel subtitles shortened",
+    "spacing and callout footprint approximate"
+  ],
+  "source_opened": "https://www.bcg.com/publications/2026/video-gaming-report-revenue-per-hour",
+  "figure_ref": "Exhibit 17",
+  "source_checked_on": "2026-12-29",
+  "visual_review": "both generated themes inspected after final render; original PDF screenshots and official BCG image inspected",
+  "human_review": "pending",
+  "rounds": 3,
+  "round_notes": [
+    "initial render; source colors/layout and annotation needed adjustment",
+    "source palette and layout corrected, annotation moved",
+    "overlap handling and dynamic pipeline annotation; generator escaping error corrected before final successful render"
+  ],
+  "commands": [
+    "python chart.py --theme source --output source.png --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --dpi 200",
+    "python -B finalize.py"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5"
+  },
+  "test_count": 6,
+  "diff_notes": "원문 주변분포만 재현, 우측 설명 박스의 문구 및 제목/색/여백 근사. 가격 기준 미확인.",
+  "image_hashes": {
+    "source": {
+      "sha256": "fda6c90eebd4c1fe86b9f53e857092a74aa208a02df5789e780e0315b4c29d03",
+      "dpi": 200
+    },
+    "neutral": {
+      "sha256": "3e656f996ad6ecfd641ba90df242b757b31d71f0e8fead14f4f431f0fc6b6cad",
+      "dpi": 200
+    }
+  }
+}

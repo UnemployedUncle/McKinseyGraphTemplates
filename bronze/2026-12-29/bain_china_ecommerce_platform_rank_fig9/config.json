@@ -1,0 +1,94 @@
+{
+  "THEME": {
+    "source": {
+      "ink": "#253039",
+      "muted": "#657078",
+      "grid": "#d6d9da",
+      "callout": "#f1e4df",
+      "colors": {
+        "Taobao/Tmall": "#d0d0d0",
+        "JD": "#777777",
+        "PDD": "#a6a6a6",
+        "Douyin": "#cc0000",
+        "Kuaishou": "#333333",
+        "Other": "#d6d4fc"
+      },
+      "dot_size": 135,
+      "label_colors": {
+        "Taobao/Tmall": "#253039",
+        "JD": "white",
+        "PDD": "#253039",
+        "Douyin": "white",
+        "Kuaishou": "white",
+        "Other": "#253039"
+      }
+    },
+    "neutral": {
+      "ink": "#253039",
+      "muted": "#657078",
+      "grid": "#d6d9da",
+      "callout": "#f1e4df",
+      "colors": {
+        "Taobao/Tmall": "#667785",
+        "JD": "#929da5",
+        "PDD": "#acb5b9",
+        "Douyin": "#bd4b45",
+        "Kuaishou": "#d0d3d5",
+        "Other": "#d9d9e5"
+      },
+      "dot_size": 135,
+      "label_colors": {
+        "Taobao/Tmall": "white",
+        "JD": "#253039",
+        "PDD": "#253039",
+        "Douyin": "white",
+        "Kuaishou": "#253039",
+        "Other": "#253039"
+      }
+    }
+  },
+  "CONTEXT": {
+    "kind": "ranked_stack",
+    "figsize": [
+      12,
+      6.8
+    ],
+    "title": "Douyin leads share while PDD records the fastest recent growth",
+    "subtitle": "Urban FMCG e-commerce sales share by platform (%) and reported platform sales growth (%)",
+    "periods": [
+      "2022",
+      "2023",
+      "2024",
+      "2025YTDQ3",
+      "2026YTDQ3"
+    ],
+    "period_labels": [
+      "2022",
+      "2023",
+      "2024",
+      "2025\nYTD Q3",
+      "2026\nYTD Q3"
+    ],
+    "platforms": [
+      "Taobao/Tmall",
+      "JD",
+      "PDD",
+      "Douyin",
+      "Kuaishou",
+      "Other"
+    ],
+    "other": "Other",
+    "highlight": "Douyin",
+    "growth_columns": [
+      "growth_2023_24",
+      "growth_ytd_2024_25",
+      "growth_ytd_2025_26"
+    ],
+    "growth_labels": [
+      "23–24",
+      "YTD 24–25",
+      "YTD 25–26"
+    ],
+    "footnote": "Source: Worldpanel by Numerator; Bain China Shopper Report 2026 Vol. 2, Fig. 9. Reported shares rounded; displayed stacks normalized to 100%."
+  }
+}

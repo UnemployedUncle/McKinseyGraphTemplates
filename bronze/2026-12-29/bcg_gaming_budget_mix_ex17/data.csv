@@ -1,0 +1,37 @@
+panel,period,category,value_pct,share_provenance,total_usd_bn,total_provenance
+experience,2019,Single player,71,reported,7,reported
+experience,2019,Live ops,29,reported,7,reported
+ip,2019,Existing IP,84,reported,7,reported
+ip,2019,New IP,16,reported,7,reported
+experience,2020,Single player,79,reported,8,reported
+experience,2020,Live ops,21,reported,8,reported
+ip,2020,Existing IP,91,reported,8,reported
+ip,2020,New IP,9,reported,8,reported
+experience,2021,Single player,62,reported,6,reported
+experience,2021,Live ops,38,reported,6,reported
+ip,2021,Existing IP,77,reported,6,reported
+ip,2021,New IP,23,reported,6,reported
+experience,2022,Single player,69,reported,7,reported
+experience,2022,Live ops,31,reported,7,reported
+ip,2022,Existing IP,92,reported,7,reported
+ip,2022,New IP,8,reported,7,reported
+experience,2023,Single player,73,reported,9,reported
+experience,2023,Live ops,27,reported,9,reported
+ip,2023,Existing IP,85,reported,9,reported
+ip,2023,New IP,15,reported,9,reported
+experience,2024,Single player,65,reported,8,reported
+experience,2024,Live ops,35,reported,8,reported
+ip,2024,Existing IP,85,reported,8,reported
+ip,2024,New IP,15,reported,8,reported
+experience,2025,Single player,73,reported,8,reported
+experience,2025,Live ops,27,reported,8,reported
+ip,2025,Existing IP,97,reported,8,reported
+ip,2025,New IP,3,reported,8,reported
+experience,2026,Single player,74,reported,8,reported
+experience,2026,Live ops,26,reported,8,reported
+ip,2026,Existing IP,91,reported,8,reported
+ip,2026,New IP,9,reported,8,reported
+experience,In production,Single player,82,reported,11,reported
+experience,In production,Live ops,18,reported,11,reported
+ip,In production,Existing IP,84,reported,11,reported
+ip,In production,New IP,16,reported,11,reported

@@ -1,0 +1,78 @@
+{
+  "THEME": {
+    "source": {
+      "ink": "#253039",
+      "muted": "#657078",
+      "grid": "#d6d9da",
+      "callout": "#f1e4df",
+      "colors": {
+        "China": "#c93335",
+        "Japan": "#efdb8f",
+        "Italy": "#d1d2d3",
+        "Korea": "#efa57a",
+        "France": "#e6a400"
+      },
+      "dot_size": 135,
+      "label_colors": {
+        "China": "white",
+        "Japan": "#253039",
+        "Italy": "#253039",
+        "Korea": "#253039",
+        "France": "#253039"
+      }
+    },
+    "neutral": {
+      "ink": "#253039",
+      "muted": "#657078",
+      "grid": "#d6d9da",
+      "callout": "#f1e4df",
+      "colors": {
+        "China": "#ad4b4b",
+        "Japan": "#d6ac62",
+        "Italy": "#657c96",
+        "Korea": "#e4b9a8",
+        "France": "#b6a17a"
+      },
+      "dot_size": 135,
+      "label_colors": {
+        "China": "white",
+        "Japan": "#253039",
+        "Italy": "white",
+        "Korea": "#253039",
+        "France": "#253039"
+      }
+    }
+  },
+  "CONTEXT": {
+    "kind": "dots",
+    "figsize": [
+      12,
+      7
+    ],
+    "title": "Brand associations differ substantially by country of origin",
+    "subtitle": "Share of surveyed US and UK shoppers associating attributes with brands from each country",
+    "attributes": [
+      "Low price / affordable",
+      "Great value for money",
+      "Versatile / practical",
+      "Modern",
+      "Unique designs",
+      "Stylish / fashionable",
+      "Excellent quality",
+      "Premium / luxurious"
+    ],
+    "countries": [
+      "China",
+      "Japan",
+      "Italy",
+      "Korea",
+      "France"
+    ],
+    "xlim": [
+      0,
+      75
+    ],
+    "annotation": "Younger shoppers more often associate\nChinese brands with quality and style\nthan older shoppers (reported: 14–16 pp).",
+    "footnote": "Source: BoF–McKinsey State of Fashion 2027 Consumer Survey, p. 97. Dots digitized (±1.5 pp); not confidence intervals."
+  }
+}
