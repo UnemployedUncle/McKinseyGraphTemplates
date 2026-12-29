@@ -3,7 +3,7 @@
   "started_at": "2026-12-30T03:15:27+09:00",
   "local_verified_at": "2026-12-30T03:26:03.863261+09:00",
   "prepared": true,
-  "delivery_report_generated": false,
+  "delivery_report_generated": true,
   "package_filename": "Consulting_Graph_Template_2026-12-30_PREPARED.zip",
   "package_sha256": "874eac3126ca917329485394a4590cce5c9313442c509581174535141c6c106e",
   "package_file_count": 46,
@@ -60,6 +60,30 @@
   "exclusions": "McKinsey no qualifying verified new chart: original customer-care visuals inaccessible, fashion candidate values not readable or simple/existing. 7 then 30 day search.",
   "human_review": "pending",
   "training_eligible": false,
-  "ci_status": "pending",
-  "delivery_status": "not_delivered"
+  "ci_status": "success",
+  "delivery_status": "report_generated_receipt_unconfirmed",
+  "ci_run_id": 52585728233,
+  "delivery_started_at": "2026-12-30T07:17:12+09:00",
+  "delivery_verification": {
+    "package_sha256_match": true,
+    "zip_file_count": 46,
+    "zip_integrity": "pass",
+    "manifest_file_hash_matches": 14,
+    "payload_hash_matches": 2,
+    "remote_bundle_blob_matches": 16,
+    "remote_catalog_counts": {
+      "bronze": 169,
+      "silver": 0,
+      "gold": 0
+    },
+    "remote_original_self_verified": 102,
+    "new_source_figure_duplicates": 0,
+    "artifact_sha256_matches": 6,
+    "images_viewed": 4,
+    "medallion_blob_match": true,
+    "ci_run_id": 52585728233,
+    "ci_conclusion": "success",
+    "original_recheck": "BCG page 17 screenshot inspected; Bain publication date confirmed, page screenshot unavailable in delivery; use preparation record.",
+    "user_review_changed": false
+  }
 }
