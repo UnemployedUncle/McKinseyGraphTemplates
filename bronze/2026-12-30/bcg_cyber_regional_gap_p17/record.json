@@ -1,0 +1,29 @@
+{
+  "source_url": "https://web-assets.bcg.com/d5/dc/5206179d46da972c2994f411bc10/2026-cs-ai-report-dec-2026.pdf",
+  "source_title": "BCG Cyber x AI Report 2026",
+  "publication_date": "2026-12-08",
+  "collection_date": "2026-12-30",
+  "figure_ref": "PDF p.17 (zero-based page 16), regional offense-defense gap",
+  "chart_key": "bcg_cyber_regional_gap_p17",
+  "business_context": "Regional investment readiness",
+  "key_message": "아시아태평양은 2026년 방어-공격 격차 -45%p로 가장 크고, 중동은 +48%p 개선했지만 모든 지역은 여전히 음수다.",
+  "chart_type": "diverging connected-dot comparison",
+  "encoding": {
+    "geometry": "See geometry() in chart.py; exact input in data.csv",
+    "theme": "config.json THEME"
+  },
+  "data_spec": "Region and year; rates have distinct survey denominators; gaps in percentage points",
+  "data_recipe": "Reported positions; optional derived defense minus offense; plot_y collision handling",
+  "message_conditions": "Stable definitions; noncausal and distinct denominators",
+  "design_moves": "Data-driven coordinates, explicit denominator and period; see card.md.",
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "diff_notes": "APAC points slightly vertically offset; typeface, gradient, title and footnote approximated",
+  "training_pair": {
+    "instruction": "Recreate diverging connected-dot comparison using the provided CSV and theme/context; preserve original data and denominator.",
+    "response": "Use chart.py with data.csv and config.json in the same directory; install requirements.txt; run python chart.py --theme source --output source.png --geometry geometry.csv --dpi 200. Actual complete input is data.csv, not synthetic; geometry() computes coordinates and render(data,theme,context) returns Figure."
+  },
+  "split_group": "https://web-assets.bcg.com/d5/dc/5206179d46da972c2994f411bc10/2026-cs-ai-report-dec-2026.pdf",
+  "training_eligible": false,
+  "human_review": "pending"
+}

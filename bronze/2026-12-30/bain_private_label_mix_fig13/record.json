@@ -1,0 +1,29 @@
+{
+  "source_url": "https://www.bain.cn/pdfs/202612111127251677.pdf",
+  "source_title": "China Shopper Report 2026 Vol. 2",
+  "publication_date": "2026-12-10",
+  "collection_date": "2026-12-30",
+  "figure_ref": "Figure 13, printed p.17 (zero-based page 18)",
+  "chart_key": "bain_private_label_mix_fig13",
+  "business_context": "Retailer private-label portfolio",
+  "key_message": "Sam’s Club 점유율은 43%에서 31%로 줄었지만 전체 시장 증가로 추정 판매액은 늘었다.",
+  "chart_type": "dynamic ranked 100% stack with aligned penetration table",
+  "encoding": {
+    "geometry": "See geometry() in chart.py; exact input in data.csv",
+    "theme": "config.json THEME"
+  },
+  "data_spec": "Market total RMB million; market share and own-sales penetration % have different denominators; Q3 YTD",
+  "data_recipe": "Sort by share, normalize display heights, cumulative positions, table midpoint, estimated amounts",
+  "message_conditions": "Comparable market scope and periods; rounded data; missing retailers not zero",
+  "design_moves": "Data-driven coordinates, explicit denominator and period; see card.md.",
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "diff_notes": "Font, headline, annotation arrow instead of bracket and margins approximated; normalized heights",
+  "training_pair": {
+    "instruction": "Recreate dynamic ranked 100% stack with aligned penetration table using the provided CSV and theme/context; preserve original data and denominator.",
+    "response": "Use chart.py with data.csv and config.json in the same directory; install requirements.txt; run python chart.py --theme source --output source.png --geometry geometry.csv --dpi 200. Actual complete input is data.csv, not synthetic; geometry() computes coordinates and render(data,theme,context) returns Figure."
+  },
+  "split_group": "https://www.bain.cn/pdfs/202612111127251677.pdf",
+  "training_eligible": false,
+  "human_review": "pending"
+}

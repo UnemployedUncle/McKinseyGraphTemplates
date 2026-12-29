@@ -1,0 +1,50 @@
+{
+  "THEME": {
+    "source": {
+      "background": "#faf9f7",
+      "ink": "#102b1d",
+      "start": "#00694f",
+      "end": "#00b68c",
+      "left": "#f0a56e",
+      "mid": "#f1ede8",
+      "right": "#8cebd1"
+    },
+    "neutral": {
+      "background": "#ffffff",
+      "ink": "#182c40",
+      "start": "#345875",
+      "end": "#008b93",
+      "left": "#ecd3bc",
+      "mid": "#f3f4f5",
+      "right": "#b9dfdf"
+    }
+  },
+  "CONTEXT": {
+    "title": "The regional gap narrowed, but funded defenses still lag",
+    "subtitle": "Defense share minus offense share (percentage points)",
+    "regions": [
+      "North America",
+      "Europe",
+      "Middle East",
+      "Asia-Pacific",
+      "Africa",
+      "Latin America"
+    ],
+    "years": [
+      2025,
+      2026
+    ],
+    "xlim": [
+      -100,
+      100
+    ],
+    "figsize": [
+      14,
+      8
+    ],
+    "left_label": "Offense: attacked organizations reporting possible AI involvement (%)",
+    "right_label": "Defense: organizations with funded active programs (%)",
+    "note": "Source: BCG Cyber x AI Reports 2025 and 2026, p.17 of PDF. Different denominators; 2025 regional samples are small. Published gaps use unrounded shares.",
+    "gap_mode": "reported"
+  }
+}

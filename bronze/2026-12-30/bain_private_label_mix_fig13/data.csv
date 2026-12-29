@@ -1,0 +1,19 @@
+period,retailer,share_pct,total_rmb_m,penetration_start_pct,penetration_end_pct,provenance
+YTD 24Q3,Sam’s Club,43,13924,,,reported
+YTD 24Q3,Freshippo,19,13924,,,reported
+YTD 24Q3,Metro,4,13924,,,reported
+YTD 24Q3,Yonghui,4,13924,,,reported
+YTD 24Q3,RI-Mart,4,13924,,,reported
+YTD 24Q3,Other,27,13924,,,reported
+YTD 25Q3,Sam’s Club,40,21566,,,reported
+YTD 25Q3,Freshippo,20,21566,,,reported
+YTD 25Q3,Pangdonglai,6,21566,,,reported
+YTD 25Q3,Walmart,4,21566,,,reported
+YTD 25Q3,Metro,3,21566,,,reported
+YTD 25Q3,Other,27,21566,,,reported
+YTD 26Q3,Sam’s Club,31,36201,33,34,reported
+YTD 26Q3,Freshippo,23,36201,28,44,reported
+YTD 26Q3,Walmart,12,36201,1,22,reported
+YTD 26Q3,Pangdonglai,6,36201,9,28,reported
+YTD 26Q3,Xiaoxiang,3,36201,5,20,reported
+YTD 26Q3,Other,25,36201,,,reported

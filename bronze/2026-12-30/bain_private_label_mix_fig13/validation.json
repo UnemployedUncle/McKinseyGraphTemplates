@@ -1,0 +1,44 @@
+{
+  "original_inspected": true,
+  "original_pdf_page_zero_based": 18,
+  "render_passed": true,
+  "status": "verified",
+  "fidelity_score": 4.57,
+  "scores": {
+    "type": 5,
+    "values_order": 5,
+    "axes": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 4,
+    "title_legend": 4,
+    "proportions_margins": 4
+  },
+  "score_basis": [
+    "same original chart structure",
+    "reported values and source ordering preserved",
+    "same axis semantics and normalization",
+    "approximate source palette, semantic direction retained",
+    "labels readable, original annotations approximated",
+    "paraphrased title and generic typography",
+    "approximate panel proportions and whitespace"
+  ],
+  "diff_notes": "Font, headline, annotation arrow instead of bracket and margins approximated; normalized heights",
+  "iterations_successful": 2,
+  "initial_failure": "first shell attempt referenced missing candidate directory; corrected before successful renders",
+  "commands": [
+    "python chart.py --theme source --output source.png --geometry geometry.csv --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --geometry geometry.csv --dpi 200",
+    "PYTHONDONTWRITEBYTECODE=1 python -m unittest discover -s checks -v"
+  ],
+  "environment": {
+    "python": "3.13.5",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5"
+  },
+  "unit_tests": "6 passed (both candidates); test.log in package",
+  "image_inspection": "both themes inspected via contact sheet after rerender",
+  "data_checks": "geometry, bounds, duplicate, input change and totals tested; missing values retained",
+  "human_review": "pending",
+  "training_eligible": false
+}

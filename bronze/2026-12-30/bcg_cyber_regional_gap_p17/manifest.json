@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261230_bcg_cyber_regional_gap_p17",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-29T18:25:02.957599+00:00",
+  "source_url": "https://web-assets.bcg.com/d5/dc/5206179d46da972c2994f411bc10/2026-cs-ai-report-dec-2026.pdf",
+  "figure_ref": "PDF p.17 (zero-based page 16), regional offense-defense gap",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "card.md": "525a7d7bb72c2e36bc267ca91c4457ac6cce88eac89e939064697b09deee7375",
+    "config.json": "c134c0e3745b8d2e95eeb9ab7b57f8e44a242bdf120381ae2b386e76ab509ac8",
+    "record.json": "a0bca85191b64da1bf0d6994ad9c8a23b17b229aac8acea42594f0f2e8f9ff82",
+    "validation.json": "51b4f717008c7b34aa95e1b8f76a8dec2636f0029b23c3e60c22ae424e0bd65d",
+    "chart.py": "1eadc66f8cdbe6435b659fc623bee6ec75a9ce203342708fe253aa676f1feb18",
+    "data.csv": "73643136c9c9954549e97a6bc4a4a0b87cee28ff97ae8c4c14d7db1b7d024cd1",
+    "requirements.txt": "982c24839a17e4ed89742eb74690aca75fbf40aeb1247d88bd456aa37e2f1be2"
+  },
+  "payload_sha256": "1aaaa2c71bb4f12e0f49a3856c61c0da176c2bf26a9f9360da24c4f7e878025a"
+}

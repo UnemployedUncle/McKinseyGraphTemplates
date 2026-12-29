@@ -1,0 +1,53 @@
+{
+  "THEME": {
+    "source": {
+      "background": "#ffffff",
+      "ink": "#161616",
+      "colors": {
+        "Sam’s Club": "#f46768",
+        "Freshippo": "#ce1c24",
+        "Walmart": "#941b21",
+        "Pangdonglai": "#d3cfe9",
+        "Xiaoxiang": "#9990c5",
+        "Metro": "#5a53a5",
+        "Yonghui": "#b0b0ab",
+        "RI-Mart": "#81817f",
+        "Other": "#d1d1d1"
+      }
+    },
+    "neutral": {
+      "background": "#ffffff",
+      "ink": "#182c40",
+      "colors": {
+        "Sam’s Club": "#4b799d",
+        "Freshippo": "#286680",
+        "Walmart": "#164961",
+        "Pangdonglai": "#bfcee0",
+        "Xiaoxiang": "#838eb6",
+        "Metro": "#6b78a0",
+        "Yonghui": "#b0b7bc",
+        "RI-Mart": "#7f8b94",
+        "Other": "#d8dce0"
+      }
+    }
+  },
+  "CONTEXT": {
+    "title": "Private-label sales grew as retailer strategies diverged",
+    "subtitle": "Private-label sales by retailer (RMB million)",
+    "right_title": "Private label as a share of each retailer’s sales (%)",
+    "periods": [
+      "YTD 24Q3",
+      "YTD 25Q3",
+      "YTD 26Q3"
+    ],
+    "figsize": [
+      11,
+      8
+    ],
+    "other": "Other",
+    "note": "Source: Worldpanel by Numerator; Bain analysis, Figure 13. Display heights normalize rounded shares. Retailer share of market and own-sales penetration have different denominators.",
+    "reported_cagr": 61,
+    "growth_mode": "reported",
+    "year_span": 2
+  }
+}
