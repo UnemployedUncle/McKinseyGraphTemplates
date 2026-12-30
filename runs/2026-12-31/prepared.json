@@ -3,8 +3,8 @@
   "started_at": "2026-12-31T03:12:29+09:00",
   "local_verified_at": "2026-12-31T03:21:21.989247+09:00",
   "prepared": true,
-  "delivery_report_generated": false,
-  "delivery_status": "not_delivered",
+  "delivery_report_generated": true,
+  "delivery_status": "report_generated_receipt_unconfirmed",
   "package_filename": "Consulting_Graph_Template_2026-12-31_PREPARED.zip",
   "package_sha256": "b0ef3005d8c46794a42d649c7110481443bc85b87ffbf22f178653bd03589988",
   "package_file_count": 32,
@@ -55,12 +55,30 @@
     "gold": 0
   },
   "expected_original_self_verified": 104,
-  "ci_status": "pending",
+  "ci_status": "queued",
   "human_review": "pending",
   "training_eligible": false,
   "exclusions": "McKinsey: original SVGZ inaccessible for UK waterfall and China trade chart; economic outlook tables without visual verification; no qualifying candidate in 7/30 day searches.",
   "feedback": "Prior coding-value criterion applied; quarter vs accumulated benchmark and group-specific denominators explicit; no new confirmed personal feedback or learning progress.",
   "local_tests": "5/5 pass; source and neutral visually checked for both",
-  "remote_publish_status": "commit_contains_preparation",
-  "catalog_merge_method": "New entries generated with repository medallion.py in isolated checkout; exact prior catalog/JSONL/Markdown verified and preserved; full repository validation deferred to CI."
+  "remote_publish_status": "verified_main",
+  "catalog_merge_method": "New entries generated with repository medallion.py in isolated checkout; exact prior catalog/JSONL/Markdown verified and preserved; full repository validation deferred to CI.",
+  "ci_run_id": 52812414834,
+  "commit_sha": "066dd0f9c5e679d878444d8235e1140f994a9d0d",
+  "delivery_verification": {
+    "date": "2026-12-31",
+    "remote_blob_matches": 16,
+    "package_hash_match": true,
+    "payload_hash_matches": 2,
+    "artifact_hash_matches": 6,
+    "original_screenshots_rechecked": 2,
+    "catalog_counts": {
+      "bronze": 171,
+      "silver": 0,
+      "gold": 0
+    },
+    "original_self_verified": 104,
+    "ci_conclusion": null,
+    "user_receipt_confirmed": false
+  }
 }
