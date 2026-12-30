@@ -1,0 +1,39 @@
+{
+  "validation_status": "verified",
+  "render_passed": true,
+  "original_comparison_passed": true,
+  "human_review": "pending",
+  "fidelity_score": 4.57,
+  "original_ref": "PDF page 23 (zero-based 22), Security Vetting of AI",
+  "source_url": "https://web-assets.bcg.com/d5/dc/5206179d46da972c2994f411bc10/2026-cs-ai-report-dec-2026.pdf",
+  "render_iterations": 4,
+  "revision_count": 3,
+  "commands": [
+    "python chart.py --theme source --output source.png --geometry geometry.csv --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --geometry geometry.csv --dpi 200",
+    "PYTHONDONTWRITEBYTECODE=1 python -m unittest discover -s checks -v"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5"
+  },
+  "checks": {
+    "semantic": "pass: reported values, sample sizes or annual reference; no fabricated Q4; geometry and reuse tests",
+    "unit_tests": "5/5 across two templates",
+    "images": "both themes visually inspected, 200dpi"
+  },
+  "scores": {
+    "chart_type": 5,
+    "data_and_order": 5,
+    "axes": 5,
+    "color_and_emphasis": 5,
+    "labels_and_annotations": 4,
+    "title_and_legend": 4,
+    "aspect_and_spacing": 4
+  },
+  "score_basis": "PDF screenshot observed; quantitative panel only, same values and structure, approximate text sizes and layout, paraphrased labels. Quarterly reference labels moved outside bars for clarity; BCG abbreviated descriptions. Shared renderer changed 3 times for quarterly label collisions and both themes rerun each time.",
+  "limitations": "Exact fonts, title wording, margins not replicated. BCG identical/near-identical endpoint collision not tested; source axis starts at 40%; item-specific bases differ. Bain annual rates not calculated from quarters, weights undisclosed.",
+  "verified_at": "2026-12-31T03:19:52.215504+09:00"
+}

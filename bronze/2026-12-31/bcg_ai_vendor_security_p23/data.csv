@@ -1,0 +1,5 @@
+label,description,mid_pct,best_pct,mid_n,best_n,provenance
+Provider security,Assess vendor AI safeguards,69,93,398,119,reported
+Change detection,Detect changes to embedded AI,50,69,476,150,reported
+Third-party risk coverage,Review AI systems and connectors,64,81,497,155,reported
+Embedded AI review,Review built-in AI features,71,85,513,157,reported

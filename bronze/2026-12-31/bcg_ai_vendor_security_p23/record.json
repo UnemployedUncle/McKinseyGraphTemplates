@@ -1,0 +1,53 @@
+{
+  "source_url": "https://web-assets.bcg.com/d5/dc/5206179d46da972c2994f411bc10/2026-cs-ai-report-dec-2026.pdf",
+  "source_title": "Attackers Have Found a New Target: Your Own AI",
+  "publication_date": "2026-12-08",
+  "collected_date": "2026-12-31",
+  "figure_ref": "PDF page 23 (zero-based 22), Security Vetting of AI",
+  "chart_key": "bcg_ai_vendor_security_p23",
+  "business_context": "AI vendor security: gaps between readiness groups",
+  "key_message": "공급자 보안 평가에서 선도 집단과 중간 집단의 격차가 24%p로 가장 크다.",
+  "chart_type": "dumbbell",
+  "encoding": {
+    "kind": "dumbbell",
+    "figsize": [
+      12,
+      7.2
+    ],
+    "title": "AI vendor security practices differ by readiness",
+    "subtitle": "Share of organizations reporting each practice, by group (%)",
+    "xlim": [
+      40,
+      100
+    ],
+    "series": [
+      "Mid-tier",
+      "Best-in-class"
+    ],
+    "footnote": "Source: BCG Cyber x AI Report 2026. Survey Aug 27–Oct 5, 2026; item-specific sample sizes in CSV. Axis starts at 40%. Association, not causation."
+  },
+  "data_spec": {
+    "columns": [
+      "label",
+      "description",
+      "mid_pct",
+      "best_pct",
+      "mid_n",
+      "best_n",
+      "provenance"
+    ],
+    "provenance": "reported"
+  },
+  "data_recipe": "1. 동일 문항과 대상별 유효 표본 확보 2. 응답률=선택자/유효 응답자×100 3. 두 집단의 차이 계산 4. 행별 연결점, 격차표 생성 5. 표본 차이와 위험 노출 검토. `geometry`는 행 번호와 gap_pp 계산; `linspace`와 LineCollection은 색이 이어지는 연결선을 생성; `annotate`는 방향에 맞게 값 표시. CSV와 config 수정 후 `python chart.py --theme neutral --output neutral.png --geometry geometry.csv --dpi 200`. 단위·표본 동일성 확인. 원본 그림 전체가 아닌 정량 패널 재현, 제목/문안·폰트 근사. 코드 재사용 시 Agent 도구 공급자 평가나 기능별 승인 정책 비교에 적용 가능. 개인 검토나 학습 완료 아님.",
+  "message_conditions": "Comparable populations/periods; reported rounded values; no causal claim.",
+  "design_moves": "Data-driven geometry, explicit reference and labels; source vs neutral themes.",
+  "diff_notes": "Quantitative panel only; paraphrased titles and notes, approximate typography and spacing.",
+  "training_pair": {
+    "instruction": "Reproduce the quantitative panel using reported data and configurable geometry.",
+    "response": "Use the accompanying chart.py, data.csv and config.json exactly; run python chart.py --theme source --output source.png --geometry geometry.csv --dpi 200."
+  },
+  "split_group": "https://web-assets.bcg.com/d5/dc/5206179d46da972c2994f411bc10/2026-cs-ai-report-dec-2026.pdf",
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "training_eligible": false
+}

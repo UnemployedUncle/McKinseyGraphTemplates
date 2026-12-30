@@ -1,0 +1,42 @@
+{
+  "THEME": {
+    "source": {
+      "bg": "#faf9f7",
+      "ink": "#102c20",
+      "grid": "#dedbd5",
+      "box": "#d8faf1",
+      "colors": [
+        "#dcd5ca",
+        "#00cfa0"
+      ]
+    },
+    "neutral": {
+      "bg": "#ffffff",
+      "ink": "#243244",
+      "grid": "#e1e6eb",
+      "box": "#e4eef7",
+      "colors": [
+        "#9ca9b5",
+        "#2677a5"
+      ]
+    }
+  },
+  "CONTEXT": {
+    "kind": "dumbbell",
+    "figsize": [
+      12,
+      7.2
+    ],
+    "title": "AI vendor security practices differ by readiness",
+    "subtitle": "Share of organizations reporting each practice, by group (%)",
+    "xlim": [
+      40,
+      100
+    ],
+    "series": [
+      "Mid-tier",
+      "Best-in-class"
+    ],
+    "footnote": "Source: BCG Cyber x AI Report 2026. Survey Aug 27–Oct 5, 2026; item-specific sample sizes in CSV. Axis starts at 40%. Association, not causation."
+  }
+}

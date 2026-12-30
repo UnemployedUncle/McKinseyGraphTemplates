@@ -1,0 +1,42 @@
+{
+  "THEME": {
+    "source": {
+      "bg": "#ffffff",
+      "ink": "#202020",
+      "grid": "#dedbd5",
+      "box": "#d8faf1",
+      "colors": [
+        "#f35f62",
+        "#c91824",
+        "#981b20",
+        "#63100d"
+      ]
+    },
+    "neutral": {
+      "bg": "#ffffff",
+      "ink": "#243244",
+      "grid": "#e1e6eb",
+      "box": "#e4eef7",
+      "colors": [
+        "#a6c4d8",
+        "#6495b6",
+        "#376e96",
+        "#1b4965"
+      ]
+    }
+  },
+  "CONTEXT": {
+    "kind": "quarterly",
+    "figsize": [
+      11,
+      6.4
+    ],
+    "title": "Price deflation eased by Q3 2026",
+    "subtitle": "Urban FMCG average selling price, year-over-year change (%)",
+    "ylim": [
+      -5.25,
+      1.7
+    ],
+    "footnote": "Source: Worldpanel by Numerator; Bain analysis. Q1 2022–Q3 2026. Annual rates and 2026 YTD are reported, not arithmetic averages. Missing Q4 2026 is not zero."
+  }
+}

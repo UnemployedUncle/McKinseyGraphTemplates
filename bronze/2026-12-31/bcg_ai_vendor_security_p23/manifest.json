@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20261231_bcg_ai_vendor_security_p23",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-30T18:19:55.350660+00:00",
+  "source_url": "https://web-assets.bcg.com/d5/dc/5206179d46da972c2994f411bc10/2026-cs-ai-report-dec-2026.pdf",
+  "figure_ref": "PDF page 23 (zero-based 22), Security Vetting of AI",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "config.json": "2598cbf0285cfb7cd41a63b1971c87aab727d2107fcfce6d462adc0e0e682833",
+    "data.csv": "11ddf41c46031f4a94f2d892a305c614a65bd316633c6f3e0125f1a00ea36e64",
+    "validation.json": "ba480056860f69ed043ecafabc37fcdf1bb01195100a9bce573a55d34b40b030",
+    "requirements.txt": "432389967a6db7a3fbab1b876619743b7746959a080a9265d323d04df2f30f3b",
+    "record.json": "9554028c050b1d1abdb0b77ca8575013626e9441b0a90d16ea89a7071cb36203",
+    "chart.py": "50d6aac0810dc21f7f35e213c62d5ea93971ef7beb1ed8b31ce48c875986264d",
+    "card.md": "b9fbb50e88083ef7ac02e45564eee664e5f2ce1e55a2ecb5f1d73c40df0c43d2"
+  },
+  "payload_sha256": "8707f1db16aa7d7e9c408351a7385c0322a66dddd9e617cbb12cd8bc6c178723"
+}

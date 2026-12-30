@@ -1,0 +1,48 @@
+{
+  "source_url": "https://www.bain.cn/pdfs/202612111127251677.pdf",
+  "source_title": "Navigating China’s New Retail and AI Realities — China Shopper Report 2026, Vol. 2",
+  "publication_date": "2026-12-10",
+  "collected_date": "2026-12-31",
+  "figure_ref": "Figure 6, printed p.9 (zero-based 10)",
+  "chart_key": "bain_quarterly_asp_reference_fig6",
+  "business_context": "Quarterly price changes with annual benchmarks",
+  "key_message": "2026년 3분기 평균판매가격 하락폭은 -0.2%로 1분기 -2.5%보다 완화됐으나 YTD는 -1.4%다.",
+  "chart_type": "quarterly",
+  "encoding": {
+    "kind": "quarterly",
+    "figsize": [
+      11,
+      6.4
+    ],
+    "title": "Price deflation eased by Q3 2026",
+    "subtitle": "Urban FMCG average selling price, year-over-year change (%)",
+    "ylim": [
+      -5.25,
+      1.7
+    ],
+    "footnote": "Source: Worldpanel by Numerator; Bain analysis. Q1 2022–Q3 2026. Annual rates and 2026 YTD are reported, not arithmetic averages. Missing Q4 2026 is not zero."
+  },
+  "data_spec": {
+    "columns": [
+      "year",
+      "quarter",
+      "yoy_pct",
+      "annual_pct",
+      "yoy_provenance",
+      "annual_provenance"
+    ],
+    "provenance": "reported"
+  },
+  "data_recipe": "1. 일치하는 분기/전년 비교 기간 정의 2. ASP=매출/수량, YoY=(현재ASP/전년ASP-1)×100 3. 연간/YTD ASP는 해당 기간 매출·수량 총합으로 별도 산출 4. `geometry`는 연도 블록과 분기 좌표를 배정하고 부호별 높이 계산 5. `hlines`는 실제 존재하는 분기 범위에만 기준선 표시. CSV/config 수정 후 `python chart.py --theme neutral --output neutral.png --geometry geometry.csv --dpi 200`. 제품 믹스 변화에 따른 ASP와 개별 가격 변화 구분. 원본 정량 패널 재현이며 제목, 폰트, 라벨 배치는 근사. Trading 상품별 분기 가격/마진과 누적 기준을 구분하는 데 재사용 가능. 개인 검토나 학습 완료 아님.",
+  "message_conditions": "Comparable populations/periods; reported rounded values; no causal claim.",
+  "design_moves": "Data-driven geometry, explicit reference and labels; source vs neutral themes.",
+  "diff_notes": "Quantitative panel only; paraphrased titles and notes, approximate typography and spacing.",
+  "training_pair": {
+    "instruction": "Reproduce the quantitative panel using reported data and configurable geometry.",
+    "response": "Use the accompanying chart.py, data.csv and config.json exactly; run python chart.py --theme source --output source.png --geometry geometry.csv --dpi 200."
+  },
+  "split_group": "https://www.bain.cn/pdfs/202612111127251677.pdf",
+  "validation_status": "verified",
+  "fidelity_score": 4.57,
+  "training_eligible": false
+}

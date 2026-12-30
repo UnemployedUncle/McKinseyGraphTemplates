@@ -173,5 +173,7 @@
 | bronze | [20261229_mckinsey_fashion_country_association_p97](../bronze/2026-12-29/mckinsey_fashion_country_association_p97) | pending | verified |
 | bronze | [20261230_bain_private_label_mix_fig13](../bronze/2026-12-30/bain_private_label_mix_fig13) | pending | verified |
 | bronze | [20261230_bcg_cyber_regional_gap_p17](../bronze/2026-12-30/bcg_cyber_regional_gap_p17) | pending | verified |
+| bronze | [20261231_bain_quarterly_asp_reference_fig6](../bronze/2026-12-31/bain_quarterly_asp_reference_fig6) | pending | verified |
+| bronze | [20261231_bcg_ai_vendor_security_p23](../bronze/2026-12-31/bcg_ai_vendor_security_p23) | pending | verified |
 
 검수할 정확한 payload_sha256은 각 manifest.json과 index.json에서 확인합니다.

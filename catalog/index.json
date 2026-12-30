@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "counts": {
-    "bronze": 169,
+    "bronze": 171,
     "silver": 0,
     "gold": 0
   },
@@ -2368,6 +2368,34 @@
       "source_url": "https://web-assets.bcg.com/d5/dc/5206179d46da972c2994f411bc10/2026-cs-ai-report-dec-2026.pdf",
       "figure_ref": "PDF p.17 (zero-based page 16), regional offense-defense gap",
       "key_message": "아시아태평양은 2026년 방어-공격 격차 -45%p로 가장 크고, 중동은 +48%p 개선했지만 모든 지역은 여전히 음수다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261231_bain_quarterly_asp_reference_fig6",
+      "tier": "bronze",
+      "path": "bronze/2026-12-31/bain_quarterly_asp_reference_fig6",
+      "contract": "render-v1",
+      "payload_sha256": "20bfdb5528d443431caacf87f4b16bc58c85523b143561c37f1f065654243b41",
+      "human_review": "pending",
+      "source_url": "https://www.bain.cn/pdfs/202612111127251677.pdf",
+      "figure_ref": "Figure 6, printed p.9 (zero-based 10)",
+      "key_message": "2026년 3분기 평균판매가격 하락폭은 -0.2%로 1분기 -2.5%보다 완화됐으나 YTD는 -1.4%다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20261231_bcg_ai_vendor_security_p23",
+      "tier": "bronze",
+      "path": "bronze/2026-12-31/bcg_ai_vendor_security_p23",
+      "contract": "render-v1",
+      "payload_sha256": "8707f1db16aa7d7e9c408351a7385c0322a66dddd9e617cbb12cd8bc6c178723",
+      "human_review": "pending",
+      "source_url": "https://web-assets.bcg.com/d5/dc/5206179d46da972c2994f411bc10/2026-cs-ai-report-dec-2026.pdf",
+      "figure_ref": "PDF page 23 (zero-based 22), Security Vetting of AI",
+      "key_message": "공급자 보안 평가에서 선도 집단과 중간 집단의 격차가 24%p로 가장 크다.",
       "historical_agent_status": "verified",
       "historical_agent_score": 4.57,
       "training_eligible": false
