@@ -1,0 +1,53 @@
+{
+  "validation_status": "verified",
+  "render_passed": true,
+  "data_checks_passed": true,
+  "reuse_test_passed": true,
+  "original_comparison_passed": true,
+  "fidelity_score": 4.71,
+  "scores": {
+    "chart_type": 5,
+    "values_order": 5,
+    "axes": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 5,
+    "title_legend": 4,
+    "proportions_margins": 4
+  },
+  "score_reasons": {
+    "chart_type": "Original lower panel grouped threshold bars maintained",
+    "values_order": "All 12 displayed values match screenshot in original order",
+    "axes": "Zero baseline and categorical threshold positions",
+    "color_emphasis": "Two red series approximate",
+    "labels_annotations": "All percentages including zero and threshold labels",
+    "title_legend": "Original chart title paraphrased, legend retained",
+    "proportions_margins": "Whitespace/font differ; lower panel only"
+  },
+  "original_inspected": true,
+  "original_ref": "Figure 14 lower panel, printed p.18 (zero-based 19)",
+  "scope": "chart panel only; no original image stored",
+  "render_iterations": 2,
+  "actual_revision_count": 1,
+  "execution_commands": [
+    "python chart.py --theme source --output source.png --geometry geometry.csv --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --geometry geometry.csv --dpi 200",
+    "PYTHONDONTWRITEBYTECODE=1 python -m unittest discover -s checks -v"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5"
+  },
+  "reported_value_count": 12,
+  "digitized_estimate_count": 0,
+  "tests": "7/7 passed across package; mutation and invalid-input checks; PNG dpi check",
+  "human_review": "pending",
+  "training_eligible": false,
+  "diff_notes": [
+    "All percentages including zero and threshold labels",
+    "Original chart title paraphrased, legend retained",
+    "Whitespace/font differ; lower panel only"
+  ],
+  "validated_at": "2027-01-01T03:18:43.968990+09:00"
+}

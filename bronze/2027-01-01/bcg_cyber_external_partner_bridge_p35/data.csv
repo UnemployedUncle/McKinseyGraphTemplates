@@ -1,0 +1,12 @@
+label,role,order,value_pct,provenance
+In-house,inside,0,47,reported
+External partners,total,0,53,reported
+"Specialist
+cyber vendors",component,1,19,reported
+"AI, tech or
+cloud providers",component,2,13,reported
+"Managed
+security",component,3,10,reported
+"External
+consultants",component,4,8,reported
+Others,component,5,1,reported

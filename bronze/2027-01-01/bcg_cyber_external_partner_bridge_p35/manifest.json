@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20270101_bcg_cyber_external_partner_bridge_p35",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2026-12-31T18:18:46.802088+00:00",
+  "source_url": "https://web-assets.bcg.com/d5/dc/5206179d46da972c2994f411bc10/2026-cs-ai-report-dec-2026.pdf",
+  "figure_ref": "PDF p.35 (zero-based 34), External Partners",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "chart.py": "dbc437e4a5b166ede20c871213ceff20bf1e1efafc08f698a1fffca24fd4737f",
+    "record.json": "8dd48727baa08a00597e8f7e8d77873773b380f0660a9726d125e5a8ed378aed",
+    "card.md": "e5a1010e43d665c55bb0b4f74b2577a508e8cc0ba9c7d5083e486ef3e5c9b599",
+    "config.json": "6c8c872788c1e22eb8a43081256d52c737c325023ecf040145d7003f3dddc16d",
+    "requirements.txt": "432389967a6db7a3fbab1b876619743b7746959a080a9265d323d04df2f30f3b",
+    "data.csv": "56406fafdc15920774d7a24926a7d29a41a0d9aef876a95e6896e3f49f6c0693",
+    "validation.json": "ee51bd8139eade0bf063015b1fdd5bc87306a677836d7d4be3fd539ed44b8f76"
+  },
+  "payload_sha256": "1053ec85ea0d5ee69c953c0ef5ec85be50968cd44cb24a4ff9f18a775fa01ff6"
+}

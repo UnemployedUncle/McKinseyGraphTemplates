@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "counts": {
-    "bronze": 171,
+    "bronze": 173,
     "silver": 0,
     "gold": 0
   },
@@ -2396,6 +2396,34 @@
       "source_url": "https://web-assets.bcg.com/d5/dc/5206179d46da972c2994f411bc10/2026-cs-ai-report-dec-2026.pdf",
       "figure_ref": "PDF page 23 (zero-based 22), Security Vetting of AI",
       "key_message": "공급자 보안 평가에서 선도 집단과 중간 집단의 격차가 24%p로 가장 크다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20270101_bain_sku_penetration_threshold_fig14",
+      "tier": "bronze",
+      "path": "bronze/2027-01-01/bain_sku_penetration_threshold_fig14",
+      "contract": "render-v1",
+      "payload_sha256": "ed3c77519d6a62dc3ed9d128324028337bec4ec348f5669cfae26e097858c627",
+      "human_review": "pending",
+      "source_url": "https://www.bain.cn/pdfs/202612111127251677.pdf",
+      "figure_ref": "Figure 14 lower panel, printed p.18 (zero-based 19)",
+      "key_message": "출시 1년 후 침투율 1% 이상을 달성한 신규 SKU 비중은 2024P6 4%에서 2026P6 3%로 감소했다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.71,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20270101_bcg_cyber_external_partner_bridge_p35",
+      "tier": "bronze",
+      "path": "bronze/2027-01-01/bcg_cyber_external_partner_bridge_p35",
+      "contract": "render-v1",
+      "payload_sha256": "1053ec85ea0d5ee69c953c0ef5ec85be50968cd44cb24a4ff9f18a775fa01ff6",
+      "human_review": "pending",
+      "source_url": "https://web-assets.bcg.com/d5/dc/5206179d46da972c2994f411bc10/2026-cs-ai-report-dec-2026.pdf",
+      "figure_ref": "PDF p.35 (zero-based 34), External Partners",
+      "key_message": "AI·보안 대응의 주된 의존 대상은 외부 파트너 53%, 내부 47%이며 외부 세부 유형 중 전문 보안 공급자가 가장 크다.",
       "historical_agent_status": "verified",
       "historical_agent_score": 4.57,
       "training_eligible": false

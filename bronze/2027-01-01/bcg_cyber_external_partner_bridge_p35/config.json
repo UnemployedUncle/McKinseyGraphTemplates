@@ -1,0 +1,42 @@
+{
+  "THEME": {
+    "source": {
+      "accent": "#00b58b",
+      "dark": "#00634f",
+      "component": "#dcd5ca",
+      "background": "#faf9f7",
+      "text": "#103322",
+      "figsize": [
+        13.5,
+        7.7
+      ],
+      "title_size": 19
+    },
+    "neutral": {
+      "accent": "#355f82",
+      "dark": "#18354c",
+      "component": "#c6d2dd",
+      "background": "#ffffff",
+      "text": "#172b3a",
+      "figsize": [
+        13.5,
+        7.7
+      ],
+      "title_size": 19
+    }
+  },
+  "CONTEXT": {
+    "kind": "bridge",
+    "title": "External partners are the primary resource for 53% of respondents",
+    "subtitle": "Primary resource for AI and cybersecurity challenges (% of respondents)",
+    "footer": "Source: BCG Cyber x AI Report 2026, p.35; n=989, excluding seven “no one in particular” responses.",
+    "margins": {
+      "left": 0.045,
+      "right": 0.97,
+      "top": 0.73,
+      "bottom": 0.2
+    },
+    "rounding_tolerance_pp": 2,
+    "bar_width": 0.62
+  }
+}

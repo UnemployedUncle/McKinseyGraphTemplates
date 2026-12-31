@@ -1,0 +1,47 @@
+{
+  "THEME": {
+    "source": {
+      "colors": [
+        "#ef6265",
+        "#cc1e25"
+      ],
+      "background": "#ffffff",
+      "text": "#191919",
+      "figsize": [
+        10.5,
+        5.5
+      ],
+      "title_size": 17
+    },
+    "neutral": {
+      "colors": [
+        "#9cabb8",
+        "#365d7d"
+      ],
+      "background": "#ffffff",
+      "text": "#152b3a",
+      "figsize": [
+        10.5,
+        5.5
+      ],
+      "title_size": 17
+    }
+  },
+  "CONTEXT": {
+    "kind": "threshold",
+    "title": "New products reach penetration thresholds less often",
+    "subtitle": "Share of new SKUs reaching each penetration threshold one year after launch",
+    "footer": "Source: Worldpanel by Numerator; Bain analysis, Figure 14 lower panel. Thresholds overlap; do not sum. Sample size not disclosed.",
+    "margins": {
+      "left": 0.045,
+      "right": 0.97,
+      "top": 0.72,
+      "bottom": 0.2
+    },
+    "periods": [
+      "2024P6",
+      "2026P6"
+    ],
+    "bar_width": 0.38
+  }
+}

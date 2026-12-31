@@ -1,0 +1,13 @@
+period,threshold_pct,value_pct,provenance
+2024P6,0.2,30,reported
+2024P6,0.3,19,reported
+2024P6,0.5,10,reported
+2024P6,1.0,4,reported
+2024P6,2.0,1,reported
+2024P6,3.0,1,reported
+2026P6,0.2,23,reported
+2026P6,0.3,15,reported
+2026P6,0.5,8,reported
+2026P6,1.0,3,reported
+2026P6,2.0,1,reported
+2026P6,3.0,0,reported

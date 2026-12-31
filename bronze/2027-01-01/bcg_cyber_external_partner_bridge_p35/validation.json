@@ -1,0 +1,53 @@
+{
+  "validation_status": "verified",
+  "render_passed": true,
+  "data_checks_passed": true,
+  "reuse_test_passed": true,
+  "original_comparison_passed": true,
+  "fidelity_score": 4.57,
+  "scores": {
+    "chart_type": 5,
+    "values_order": 4,
+    "axes": 5,
+    "color_emphasis": 5,
+    "labels_annotations": 5,
+    "title_legend": 4,
+    "proportions_margins": 4
+  },
+  "score_reasons": {
+    "chart_type": "100% stacked overview and descending component bridge preserved",
+    "values_order": "All 7 reported values preserved, 2 pp rounding gap allocated proportionally for display; raw exact component geometry not known",
+    "axes": "Zero baseline and bridge shared scale; overview uses own 100% denominator",
+    "color_emphasis": "Green/cream emphasis matches approximately",
+    "labels_annotations": "All numbers, roles and rounding disclosure",
+    "title_legend": "Heading paraphrased and font differs",
+    "proportions_margins": "Original gray container and spacing simplified"
+  },
+  "original_inspected": true,
+  "original_ref": "PDF p.35 (zero-based 34), External Partners",
+  "scope": "chart panel only; no original image stored",
+  "render_iterations": 2,
+  "actual_revision_count": 1,
+  "execution_commands": [
+    "python chart.py --theme source --output source.png --geometry geometry.csv --dpi 200",
+    "python chart.py --theme neutral --output neutral.png --geometry geometry.csv --dpi 200",
+    "PYTHONDONTWRITEBYTECODE=1 python -m unittest discover -s checks -v"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5"
+  },
+  "reported_value_count": 7,
+  "digitized_estimate_count": 0,
+  "tests": "7/7 passed across package; mutation and invalid-input checks; PNG dpi check",
+  "human_review": "pending",
+  "training_eligible": false,
+  "diff_notes": [
+    "All numbers, roles and rounding disclosure",
+    "Heading paraphrased and font differs",
+    "Original gray container and spacing simplified"
+  ],
+  "validated_at": "2027-01-01T03:18:45.546436+09:00"
+}

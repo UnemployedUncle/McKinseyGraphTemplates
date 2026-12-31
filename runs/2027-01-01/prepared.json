@@ -1,0 +1,69 @@
+{
+  "date": "2027-01-01",
+  "started_at": "2027-01-01T03:11:49+09:00",
+  "local_verified_at": "2027-01-01T03:18:51.711503+09:00",
+  "prepared": true,
+  "delivery_report_generated": false,
+  "delivery_status": "not_delivered",
+  "package_filename": "Consulting_Graph_Template_2027-01-01_PREPARED.zip",
+  "package_sha256": "093a2a447800b2411abc5451ba8b08443f8eff466dbbc40cb449866ac951c03c",
+  "package_file_count": 32,
+  "base_head": "8be8f3714cbed11c8ee7cff088814bfb4fbd5131",
+  "new_templates": [
+    {
+      "template_id": "20270101_bain_sku_penetration_threshold_fig14",
+      "tier": "bronze",
+      "path": "bronze/2027-01-01/bain_sku_penetration_threshold_fig14",
+      "contract": "render-v1",
+      "payload_sha256": "ed3c77519d6a62dc3ed9d128324028337bec4ec348f5669cfae26e097858c627",
+      "human_review": "pending",
+      "source_url": "https://www.bain.cn/pdfs/202612111127251677.pdf",
+      "figure_ref": "Figure 14 lower panel, printed p.18 (zero-based 19)",
+      "key_message": "출시 1년 후 침투율 1% 이상을 달성한 신규 SKU 비중은 2024P6 4%에서 2026P6 3%로 감소했다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.71,
+      "training_eligible": false
+    },
+    {
+      "template_id": "20270101_bcg_cyber_external_partner_bridge_p35",
+      "tier": "bronze",
+      "path": "bronze/2027-01-01/bcg_cyber_external_partner_bridge_p35",
+      "contract": "render-v1",
+      "payload_sha256": "1053ec85ea0d5ee69c953c0ef5ec85be50968cd44cb24a4ff9f18a775fa01ff6",
+      "human_review": "pending",
+      "source_url": "https://web-assets.bcg.com/d5/dc/5206179d46da972c2994f411bc10/2026-cs-ai-report-dec-2026.pdf",
+      "figure_ref": "PDF p.35 (zero-based 34), External Partners",
+      "key_message": "AI·보안 대응의 주된 의존 대상은 외부 파트너 53%, 내부 47%이며 외부 세부 유형 중 전문 보안 공급자가 가장 크다.",
+      "historical_agent_status": "verified",
+      "historical_agent_score": 4.57,
+      "training_eligible": false
+    }
+  ],
+  "expected_catalog_counts": {
+    "bronze": 173,
+    "silver": 0,
+    "gold": 0
+  },
+  "expected_original_self_verified": 106,
+  "human_review": "pending",
+  "training_eligible": false,
+  "remote_publish_status": "commit_contains_preparation",
+  "ci_status": "pending",
+  "local_tests": "7/7",
+  "exclusions": "McKinsey original SVGZ inaccessible; report PDF link returned HTML; no qualifying candidate after 7/30-day search",
+  "artifacts": {
+    "artifacts/bain_sku_penetration_threshold_fig14/geometry.csv": "8246a8d5edec6acfdc6da6a9664385e6af6963973556795a3cf4aba8d2deab82",
+    "artifacts/bain_sku_penetration_threshold_fig14/source.png": "dd64442bf4ed5350502a8a1fce293d6a856f940dec365a192f2ea3eb24f96168",
+    "artifacts/bain_sku_penetration_threshold_fig14/neutral.png": "ccda1c79e1bd77c3f28e8af82fbcba26a21a5eb65de320a78f460bb9a7dfe35f",
+    "artifacts/bcg_cyber_external_partner_bridge_p35/geometry.csv": "ed012a2b35b497faa53498f23635fd447f948f4181c82be99c6da3184c743932",
+    "artifacts/bcg_cyber_external_partner_bridge_p35/source.png": "7caccb035ce389ad820687192d2301970a4477002006b45d9e409bf82aecc8e2",
+    "artifacts/bcg_cyber_external_partner_bridge_p35/neutral.png": "6af9625c06fc89afeb33202650bf49873f55c51b2c081259ce919e0c9a7de6a3"
+  },
+  "catalog_merge_method": "Isolated exact medallion.py ingest and validation, merged generated entries with verified existing index, Markdown and JSONL. Full repository CI pending.",
+  "expected_counts": {
+    "bronze": 173,
+    "silver": 0,
+    "gold": 0
+  },
+  "package_saved": true
+}
