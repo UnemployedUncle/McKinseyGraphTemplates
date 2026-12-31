@@ -3,8 +3,8 @@
   "started_at": "2027-01-01T03:11:49+09:00",
   "local_verified_at": "2027-01-01T03:18:51.711503+09:00",
   "prepared": true,
-  "delivery_report_generated": false,
-  "delivery_status": "not_delivered",
+  "delivery_report_generated": true,
+  "delivery_status": "report_generated_receipt_unconfirmed",
   "package_filename": "Consulting_Graph_Template_2027-01-01_PREPARED.zip",
   "package_sha256": "093a2a447800b2411abc5451ba8b08443f8eff466dbbc40cb449866ac951c03c",
   "package_file_count": 32,
@@ -47,8 +47,8 @@
   "expected_original_self_verified": 106,
   "human_review": "pending",
   "training_eligible": false,
-  "remote_publish_status": "commit_contains_preparation",
-  "ci_status": "pending",
+  "remote_publish_status": "verified_main",
+  "ci_status": "success",
   "local_tests": "7/7",
   "exclusions": "McKinsey original SVGZ inaccessible; report PDF link returned HTML; no qualifying candidate after 7/30-day search",
   "artifacts": {
@@ -65,5 +65,31 @@
     "silver": 0,
     "gold": 0
   },
-  "package_saved": true
+  "package_saved": true,
+  "commit_sha": "123acfde5584c3ffc259f322630531f66624b94d",
+  "ci_run_id": 53016093352,
+  "previous_ci": {
+    "run_id": 52812414834,
+    "conclusion": "success"
+  },
+  "delivery_verified_at": "2027-01-01T07:17:15+09:00",
+  "delivery_checks": {
+    "zip_sha256_match": true,
+    "zip_file_count": 32,
+    "bundle_files_sha256_match": 14,
+    "payload_sha256_match": 2,
+    "remote_git_blob_match": 16,
+    "medallion_script_match": true,
+    "artifact_sha256_match": 6,
+    "png_dpi_200": 4,
+    "original_pages_rechecked": 2,
+    "counts": {
+      "bronze": 173,
+      "silver": 0,
+      "gold": 0
+    },
+    "original_self_verified": 106,
+    "ci_conclusion": "success",
+    "new_material_or_rerender": false
+  }
 }
