@@ -1,0 +1,14 @@
+{
+  "THEME": {
+    "source": {"figsize":[12,7.125],"background":"#faf9f7","ink":"#102f1c","rule":"#ddd6cc","colors":["#00664f","#00b58b","#ddd6cc","#e7a900","#c65b10"],"label_colors":["white","white","black","white","white"],"title_size":23,"label_size":13,"left":0.30},
+    "neutral": {"figsize":[12,7.125],"background":"#ffffff","ink":"#1f2937","rule":"#e5e7eb","colors":["#255d76","#578ca5","#d8dce1","#b46d2a","#833a23"],"label_colors":["white","white","black","white","white"],"title_size":23,"label_size":13,"left":0.30}
+  },
+  "CONTEXT": {
+    "title":"Unapproved AI use takes several forms",
+    "subtitle":"How frequently respondents observe each practice (% of valid respondents)",
+    "levels":["Never","Rarely","Sometimes","Usually","Always"],
+    "labels":{"Unapproved tools":"Staff use unapproved AI\nfor work","Uncontrolled information":"Company information enters\nuncontrolled AI tools","Unapproved integrations":"Teams build or connect AI\nwithout approval"},
+    "rounding_tolerance_pp":2,
+    "footnote":"Source: BCG Cyber x AI Report 2026, PDF p.33. Bases: {bases}. Published shares; display widths normalized."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "validation_status":"verified",
+  "render_passed":true,
+  "data_checks_passed":true,
+  "reuse_test_passed":true,
+  "original_comparison_passed":true,
+  "human_review":"pending",
+  "fidelity_score":4.57,
+  "scores":{"type":5,"data_order":5,"axis":5,"color_emphasis":5,"labels_annotations":4,"title_legend":4,"ratio_spacing":4},
+  "score_basis":"PDF page 33 screenshot directly inspected; both final 200dpi PNGs inspected. Same stacked rows, order, values, common scale and approximate colors; text paraphrased and typography, margins, legend spacing differ.",
+  "original_url":"https://web-assets.bcg.com/d5/dc/5206179d46da972c2994f411bc10/2026-cs-ai-report-dec-2026.pdf#page=33",
+  "render_rounds":2,
+  "revision_count":1,
+  "versions":{"python":"3.13.5","matplotlib":"3.10.8","pandas":"2.2.3","numpy":"2.3.5"},
+  "commands":["python candidate/chart.py --theme source --output artifacts/source.png --geometry artifacts/geometry.csv --dpi 200","python candidate/chart.py --theme neutral --output artifacts/neutral.png --dpi 200","PYTHONDONTWRITEBYTECODE=1 python -m unittest discover -s checks -v"],
+  "checks":{"unit_tests":"5/5 pass","row_totals_reported":[100,100,101],"display_closure":"100 each","usually_or_more_reported_sum":[31,26,16],"invalid_inputs_rejected":true,"reuse_changed_coordinates":true,"png_dpi":200},
+  "revision_reason":"Distinguish reported tail sums from normalized display sums; calculate sample-base footnote from input.",
+  "limits":"Original rounding, differing question bases, no cross-tabs or impact data; very narrow segments and larger row counts not visually tested."
+}

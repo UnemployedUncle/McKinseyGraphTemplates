@@ -1,0 +1,16 @@
+event,frequency,share_pct,base_n,provenance
+Unapproved tools,Never,12,991,reported
+Unapproved tools,Rarely,19,991,reported
+Unapproved tools,Sometimes,38,991,reported
+Unapproved tools,Usually,20,991,reported
+Unapproved tools,Always,11,991,reported
+Uncontrolled information,Never,16,983,reported
+Uncontrolled information,Rarely,25,983,reported
+Uncontrolled information,Sometimes,33,983,reported
+Uncontrolled information,Usually,18,983,reported
+Uncontrolled information,Always,8,983,reported
+Unapproved integrations,Never,34,985,reported
+Unapproved integrations,Rarely,29,985,reported
+Unapproved integrations,Sometimes,22,985,reported
+Unapproved integrations,Usually,12,985,reported
+Unapproved integrations,Always,4,985,reported

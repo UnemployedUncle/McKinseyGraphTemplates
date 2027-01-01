@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "20270102_bcg_cyber_shadow_ai_frequency_p33",
+  "tier": "bronze",
+  "contract": "render-v1",
+  "ingested_at": "2027-01-01T18:19:49.571455+00:00",
+  "source_url": "https://web-assets.bcg.com/d5/dc/5206179d46da972c2994f411bc10/2026-cs-ai-report-dec-2026.pdf",
+  "figure_ref": "PDF p.33 (zero-based page 32), Shadow AI frequency",
+  "human_review": {
+    "status": "pending",
+    "reviewer": null
+  },
+  "parent": null,
+  "files": {
+    "record.json": "1cb0c69b99a69b757ff7ee74d75becbaaba160c63990f198886938218a89ba72",
+    "config.json": "383764b2f3b146e8d4018ac4dc257c2166dc782e2072654561a71ab5e4866380",
+    "chart.py": "267a533e0268bc138a01e84491142fcc2fe21e3a5634948d58a766c2581309b8",
+    "requirements.txt": "f6b8f6d7a84b6d2019acc12cc2ea22028fd5636bac2675aa774d1c9c304ed537",
+    "card.md": "cb2fdba4a8a3394da3fcf0bec64c79d233a09f50945bb059bc1c5a75667ad764",
+    "validation.json": "e3c9a44a2d5be30c43ecefd6696dc1bdd8942ab470dec41d386141ffdd1625a2",
+    "data.csv": "83afe434c92fa9c9e5eafe510c103734f836c40ab6177a63c8497c12e0b46c01"
+  },
+  "payload_sha256": "c6ba3e85fcc77b297046ecd4d938b0ac076dfb2b5261ba429b48952689f5be3d"
+}

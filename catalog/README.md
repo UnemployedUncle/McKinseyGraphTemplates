@@ -177,5 +177,6 @@
 | bronze | [20261231_bcg_ai_vendor_security_p23](../bronze/2026-12-31/bcg_ai_vendor_security_p23) | pending | verified |
 | bronze | [20270101_bain_sku_penetration_threshold_fig14](../bronze/2027-01-01/bain_sku_penetration_threshold_fig14) | pending | verified |
 | bronze | [20270101_bcg_cyber_external_partner_bridge_p35](../bronze/2027-01-01/bcg_cyber_external_partner_bridge_p35) | pending | verified |
+| bronze | [20270102_bcg_cyber_shadow_ai_frequency_p33](../bronze/2027-01-02/bcg_cyber_shadow_ai_frequency_p33) | pending | verified |
 
 검수할 정확한 payload_sha256은 각 manifest.json과 index.json에서 확인합니다.
