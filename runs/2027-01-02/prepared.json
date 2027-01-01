@@ -3,8 +3,8 @@
   "started_at": "2027-01-02T03:14:03+09:00",
   "local_verified_at": "2027-01-02T03:19:49.571455+09:00",
   "prepared": true,
-  "delivery_report_generated": false,
-  "delivery_status": "not_delivered",
+  "delivery_report_generated": true,
+  "delivery_status": "report_generated_receipt_unconfirmed",
   "package_filename": "Consulting_Graph_Template_2027-01-02_PREPARED.zip",
   "package_sha256": "67eff67cf97a2ed49cd4d8c88fc4634601dcb51103ea56e8e042a7102c690c60",
   "package_file_count": 21,
@@ -33,8 +33,8 @@
   "expected_original_self_verified": 107,
   "human_review": "pending",
   "training_eligible": false,
-  "remote_publish_status": "commit_contains_preparation",
-  "ci_status": "pending",
+  "remote_publish_status": "verified",
+  "ci_status": "success",
   "local_tests": "5/5",
   "exclusions": "McKinsey SVGZ inaccessible and PDF link HTML; no verified complex candidate. Bain overlapping/ambiguous scatter marks, chart scaling ambiguity, repeated structures or simple charts; no suitable candidate within 7/30-day bounded search.",
   "artifacts": {
@@ -43,5 +43,29 @@
     "artifacts/bcg_cyber_shadow_ai_frequency_p33/source.png": "7630b25c7a2b22cda64b6aa8c0ae63397d4fee5a7f9315039f9add7169173415"
   },
   "catalog_merge_method": "Exact medallion.py isolated ingest and validation; append generated entry to consistent verified remote indexes; full CI pending.",
-  "package_saved": true
+  "package_saved": true,
+  "delivery_verification": {
+    "date": "2027-01-02",
+    "preparation_commit": "d47bdf7e34a5cd1b07f23d61520e8f5f781e2685",
+    "catalog_counts": {
+      "bronze": 174,
+      "silver": 0,
+      "gold": 0
+    },
+    "original_self_verified": 107,
+    "package_sha256_match": true,
+    "zip_file_count": 21,
+    "zip_integrity_passed": true,
+    "manifest_files_match": "7/7",
+    "payload_sha256_match": true,
+    "remote_bundle_blob_sha_match": "8/8",
+    "medallion_blob_sha_match": true,
+    "artifact_hashes_match": "3/3",
+    "png_dpi": 200,
+    "original_pdf_page_rechecked": 33,
+    "generated_preview_inspected": true,
+    "ci_run_id": 53180221047,
+    "ci_conclusion": "success",
+    "user_receipt_confirmed": false
+  }
 }
